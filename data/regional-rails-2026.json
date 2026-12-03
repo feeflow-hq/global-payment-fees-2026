@@ -1,0 +1,1219 @@
+{
+  "dataset": "regional-rails-2026",
+  "license": "CC-BY-4.0",
+  "attribution": "https://feeflowcalculator.com",
+  "updatedAt": "2026-12-03",
+  "count": 121,
+  "rows": [
+    {
+      "provider": "GoCardless",
+      "regionOrCountry": "UK Bacs Direct Debit",
+      "currency": "GBP",
+      "railOrMethod": "uk_bacs",
+      "ratePct": 0.01,
+      "fixedFeeLocal": 0.2,
+      "capLocal": 4,
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+    },
+    {
+      "provider": "GoCardless",
+      "regionOrCountry": "EU SEPA Direct Debit",
+      "currency": "EUR",
+      "railOrMethod": "eu_sepa",
+      "ratePct": 0.01,
+      "fixedFeeLocal": 0.2,
+      "capLocal": 5,
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+    },
+    {
+      "provider": "GoCardless",
+      "regionOrCountry": "US ACH Debit",
+      "currency": "USD",
+      "railOrMethod": "us_ach",
+      "ratePct": 0.01,
+      "fixedFeeLocal": 0.25,
+      "capLocal": 2.5,
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+    },
+    {
+      "provider": "Interac",
+      "regionOrCountry": "Canada",
+      "currency": "CAD",
+      "railOrMethod": "Interac e-Transfer® for Business",
+      "ratePct": 0,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/interac"
+    },
+    {
+      "provider": "Interac",
+      "regionOrCountry": "Canada",
+      "currency": "CAD",
+      "railOrMethod": "Interac e-Transfer® Request Money",
+      "ratePct": 0,
+      "fixedFeeLocal": 0.5,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/interac"
+    },
+    {
+      "provider": "Interac",
+      "regionOrCountry": "Canada",
+      "currency": "CAD",
+      "railOrMethod": "Interac® Debit (In-App / POS)",
+      "ratePct": 0.001,
+      "fixedFeeLocal": 0.05,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/interac"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Standard UPI (Bank P2M / GPay / PhonePe / BHIM)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "RuPay Credit Card on UPI (> ₹2,000)",
+      "ratePct": 0.02,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "UPI via PPI Wallets (Paytm / Amazon Pay > ₹2,000)",
+      "ratePct": 0.011,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Domestic Debit & Credit Cards (Visa / Mastercard / RuPay)",
+      "ratePct": 0.02,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Netbanking (58+ Major Indian Banks)",
+      "ratePct": 0.02,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Corporate Cards, Amex & Diners Club",
+      "ratePct": 0.03,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Razorpay",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "International Cards (Cross-Border)",
+      "ratePct": 0.03,
+      "fixedFeeLocal": 3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Standard UPI (QR / Soundbox / Bank P2M)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "RuPay Credit Card on UPI (> ₹2,000)",
+      "ratePct": 0.0199,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Paytm Wallet / PPI on QR (> ₹2,000)",
+      "ratePct": 0.011,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "RuPay Domestic Debit Cards",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Visa & Mastercard Credit / Debit Cards",
+      "ratePct": 0.0199,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Netbanking (Major Indian Banks)",
+      "ratePct": 0.0199,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "Paytm",
+      "regionOrCountry": "India",
+      "currency": "INR",
+      "railOrMethod": "Corporate Cards & American Express",
+      "ratePct": 0.0299,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytm-fee-calculator"
+    },
+    {
+      "provider": "PayFast",
+      "regionOrCountry": "South Africa",
+      "currency": "ZAR",
+      "railOrMethod": "Credit & Debit Cards (Visa / Mastercard)",
+      "ratePct": 0.035,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+    },
+    {
+      "provider": "PayFast",
+      "regionOrCountry": "South Africa",
+      "currency": "ZAR",
+      "railOrMethod": "Instant EFT (Capitec Pay / Ozow / SiD)",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+    },
+    {
+      "provider": "PayFast",
+      "regionOrCountry": "South Africa",
+      "currency": "ZAR",
+      "railOrMethod": "SnapScan / Zapper QR / Masterpass",
+      "ratePct": 0.035,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+    },
+    {
+      "provider": "PayFast",
+      "regionOrCountry": "South Africa",
+      "currency": "ZAR",
+      "railOrMethod": "Debit Order & Recurring Subscriptions",
+      "ratePct": 0.035,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+    },
+    {
+      "provider": "M-Pesa",
+      "regionOrCountry": "Kenya",
+      "currency": "KES",
+      "railOrMethod": "Lipa Na M-PESA: Buy Goods (Till)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+    },
+    {
+      "provider": "M-Pesa",
+      "regionOrCountry": "Kenya",
+      "currency": "KES",
+      "railOrMethod": "Lipa Na M-PESA: Paybill Business",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+    },
+    {
+      "provider": "M-Pesa",
+      "regionOrCountry": "Kenya",
+      "currency": "KES",
+      "railOrMethod": "PayPal to M-PESA Withdrawal",
+      "ratePct": 0,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+    },
+    {
+      "provider": "Swish Företag & Handel",
+      "regionOrCountry": "Sweden",
+      "currency": "SEK",
+      "railOrMethod": "Swish Handel (E-Commerce / API)",
+      "ratePct": 0,
+      "fixedFeeLocal": 2.5,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/swish"
+    },
+    {
+      "provider": "Swish Företag & Handel",
+      "regionOrCountry": "Sweden",
+      "currency": "SEK",
+      "railOrMethod": "Swish Företag (In-Store / Small Biz)",
+      "ratePct": 0,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/swish"
+    },
+    {
+      "provider": "Vipps MobilePay Norway",
+      "regionOrCountry": "Norway",
+      "currency": "NOK",
+      "railOrMethod": "Vipps på nett (E-Commerce Standard)",
+      "ratePct": 0.0249,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/vipps"
+    },
+    {
+      "provider": "Vipps MobilePay Norway",
+      "regionOrCountry": "Norway",
+      "currency": "NOK",
+      "railOrMethod": "Vipps Bedrift (High Volume)",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/vipps"
+    },
+    {
+      "provider": "MobilePay Denmark",
+      "regionOrCountry": "Denmark",
+      "currency": "DKK",
+      "railOrMethod": "MobilePay Online / App Switch",
+      "ratePct": 0.0125,
+      "fixedFeeLocal": 0.5,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mobilepay"
+    },
+    {
+      "provider": "MobilePay Denmark",
+      "regionOrCountry": "Denmark",
+      "currency": "DKK",
+      "railOrMethod": "MobilePay Point of Sale (MyShop)",
+      "ratePct": 0.0099,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mobilepay"
+    },
+    {
+      "provider": "Colombia PSE & PayU",
+      "regionOrCountry": "Colombia",
+      "currency": "COP",
+      "railOrMethod": "PSE (Pagos Seguros en Línea) Bank Transfer",
+      "ratePct": 0,
+      "fixedFeeLocal": 2500,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Colombia PSE & PayU",
+      "regionOrCountry": "Colombia",
+      "currency": "COP",
+      "railOrMethod": "PayU Colombia Credit Cards",
+      "ratePct": 0.0349,
+      "fixedFeeLocal": 900,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Colombia PSE & PayU",
+      "regionOrCountry": "Colombia",
+      "currency": "COP",
+      "railOrMethod": "Efecty / SuRed Cash Network",
+      "ratePct": 0.0349,
+      "fixedFeeLocal": 900,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Peru PagoEfectivo & Yape",
+      "regionOrCountry": "Peru",
+      "currency": "PEN",
+      "railOrMethod": "PagoEfectivo (CIP Voucher & Online Banking)",
+      "ratePct": 0.038,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Peru PagoEfectivo & Yape",
+      "regionOrCountry": "Peru",
+      "currency": "PEN",
+      "railOrMethod": "Yape / Plin QR Commercial Rail",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Peru PagoEfectivo & Yape",
+      "regionOrCountry": "Peru",
+      "currency": "PEN",
+      "railOrMethod": "Culqi / Niubiz Visa & Mastercard",
+      "ratePct": 0.0399,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Chile Webpay Plus (Transbank)",
+      "regionOrCountry": "Chile",
+      "currency": "CLP",
+      "railOrMethod": "Redcompra / Webpay Debit Cards",
+      "ratePct": 0.0149,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Chile Webpay Plus (Transbank)",
+      "regionOrCountry": "Chile",
+      "currency": "CLP",
+      "railOrMethod": "Webpay Plus Credit Cards (Visa/MC)",
+      "ratePct": 0.0249,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Chile Webpay Plus (Transbank)",
+      "regionOrCountry": "Chile",
+      "currency": "CLP",
+      "railOrMethod": "MACH / Klap Digital Wallets",
+      "ratePct": 0.0179,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "Regular Marketplace Seller (4.48% Comm + 2.24% Txn)",
+      "ratePct": 0.06,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/ph"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Malaysia",
+      "currency": "MYR",
+      "railOrMethod": "Marketplace Non-Mall Seller (4.32% Comm + 2.16% Txn)",
+      "ratePct": 0.06,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/my"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Indonesia",
+      "currency": "IDR",
+      "railOrMethod": "Penjual Non-Star (Biaya Administrasi 4.0% + Txn 1.0%)",
+      "ratePct": 0.05,
+      "fixedFeeLocal": 1000,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/id"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Thailand",
+      "currency": "THB",
+      "railOrMethod": "General Marketplace Seller (4.28% Comm + 3.21% Txn)",
+      "ratePct": 0.07,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/th"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Vietnam",
+      "currency": "VND",
+      "railOrMethod": "Nguoi Ban Thuong (Phi Co Dinh 4.0% + Phi Thanh Toan 4.0%)",
+      "ratePct": 0.08,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/vn"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Singapore",
+      "currency": "SGD",
+      "railOrMethod": "Marketplace Seller (5.45% Comm + 2.18% Txn)",
+      "ratePct": 0.07,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/sg"
+    },
+    {
+      "provider": "Shopee",
+      "regionOrCountry": "Brazil",
+      "currency": "BRL",
+      "railOrMethod": "Vendedor Padrão Sem Frete Grátis (14.0% + R$ 4,00)",
+      "ratePct": 0.14,
+      "fixedFeeLocal": 4,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/br"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "Marketplace Seller (2.5% - 5.0% Comm + 2.24% Payment Fee)",
+      "ratePct": 0.06,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/ph"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Malaysia",
+      "currency": "MYR",
+      "railOrMethod": "Marketplace Seller (3.0% - 5.0% Comm + 2.16% Payment Fee)",
+      "ratePct": 0.06,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/my"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Indonesia",
+      "currency": "IDR",
+      "railOrMethod": "Penjual Marketplace (Komisi 3.5% - 5.0% + Payment Fee 1.8%)",
+      "ratePct": 0.058,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/id"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Thailand",
+      "currency": "THB",
+      "railOrMethod": "Marketplace Seller (3.0% - 5.0% Comm + 3.21% Payment Fee)",
+      "ratePct": 0.07,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/th"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Vietnam",
+      "currency": "VND",
+      "railOrMethod": "Nguoi Ban Marketplace (Phi Co Dinh 3.0% + Phi Thanh Toan 3.5%)",
+      "ratePct": 0.065,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/vn"
+    },
+    {
+      "provider": "Lazada",
+      "regionOrCountry": "Singapore",
+      "currency": "SGD",
+      "railOrMethod": "Marketplace Seller (4.0% - 6.0% Comm + 2.18% Payment Fee)",
+      "ratePct": 0.07,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/sg"
+    },
+    {
+      "provider": "Mercado Libre",
+      "regionOrCountry": "México",
+      "currency": "MXN",
+      "railOrMethod": "Publicación Clásica (13.0% + $25 MXN si < $299)",
+      "ratePct": 0.13,
+      "fixedFeeLocal": 25,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/mx"
+    },
+    {
+      "provider": "Mercado Libre",
+      "regionOrCountry": "Brasil",
+      "currency": "BRL",
+      "railOrMethod": "Anúncio Clássico (12.0% + R$ 6,00 se < R$ 79)",
+      "ratePct": 0.12,
+      "fixedFeeLocal": 6,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/br"
+    },
+    {
+      "provider": "Mercado Libre",
+      "regionOrCountry": "Argentina",
+      "currency": "ARS",
+      "railOrMethod": "Publicación Clásica (14.0% + $800 ARS si < $30.000)",
+      "ratePct": 0.14,
+      "fixedFeeLocal": 800,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/ar"
+    },
+    {
+      "provider": "Mercado Libre",
+      "regionOrCountry": "Colombia",
+      "currency": "COP",
+      "railOrMethod": "Publicación Clásica (13.5% + $2.500 COP si < $90.000)",
+      "ratePct": 0.135,
+      "fixedFeeLocal": 2500,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/co"
+    },
+    {
+      "provider": "Mercado Libre",
+      "regionOrCountry": "Chile",
+      "currency": "CLP",
+      "railOrMethod": "Publicación Clásica (11.5% + $600 CLP si < $19.990)",
+      "ratePct": 0.115,
+      "fixedFeeLocal": 600,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/cl"
+    },
+    {
+      "provider": "Mercado Pago",
+      "regionOrCountry": "Brazil",
+      "currency": "BRL",
+      "railOrMethod": "Credit Card (with Settlement Speed Toggle)",
+      "ratePct": 0.0499,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/brazil"
+    },
+    {
+      "provider": "Mercado Pago",
+      "regionOrCountry": "Mexico",
+      "currency": "MXN",
+      "railOrMethod": "Credit & Debit Cards (3.49% + $4.00 MXN + 16% IVA)",
+      "ratePct": 0.0349,
+      "fixedFeeLocal": 4,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/mexico"
+    },
+    {
+      "provider": "Paystack",
+      "regionOrCountry": "Nigeria",
+      "currency": "NGN",
+      "railOrMethod": "Local Transactions (1.50% + ₦100 · Capped at ₦2,000)",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 100,
+      "capLocal": 2000,
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/nigeria"
+    },
+    {
+      "provider": "Paystack",
+      "regionOrCountry": "Ghana",
+      "currency": "GHS",
+      "railOrMethod": "Mobile Money & Local Cards (1.95%)",
+      "ratePct": 0.0195,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/ghana"
+    },
+    {
+      "provider": "Paystack",
+      "regionOrCountry": "South Africa",
+      "currency": "ZAR",
+      "railOrMethod": "Local Debit & Credit Cards (2.90% + R1.00)",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/south-africa"
+    },
+    {
+      "provider": "Paystack",
+      "regionOrCountry": "Kenya",
+      "currency": "KES",
+      "railOrMethod": "M-PESA & Local Cards (2.90%)",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/kenya"
+    },
+    {
+      "provider": "MENA (Saudi Arabia)",
+      "regionOrCountry": "Saudi Arabia",
+      "currency": "SAR",
+      "railOrMethod": "Mada Debit Network (0.80% · Capped at 40 SAR)",
+      "ratePct": 0.008,
+      "fixedFeeLocal": 0,
+      "capLocal": 40,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Saudi Arabia)",
+      "regionOrCountry": "Saudi Arabia",
+      "currency": "SAR",
+      "railOrMethod": "STC Pay / Telecom Wallet (1.75% + 1 SAR)",
+      "ratePct": 0.0175,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (United Arab Emirates)",
+      "regionOrCountry": "United Arab Emirates",
+      "currency": "AED",
+      "railOrMethod": "Stripe UAE Domestic Cards (2.90% + 1.00 AED)",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (United Arab Emirates)",
+      "regionOrCountry": "United Arab Emirates",
+      "currency": "AED",
+      "railOrMethod": "PayTabs / Amazon Payment Services (2.80% + 1.00 AED)",
+      "ratePct": 0.028,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Kuwait)",
+      "regionOrCountry": "Kuwait",
+      "currency": "KWD",
+      "railOrMethod": "KNET Debit Network (0.50% / Flat ~0.100 KWD)",
+      "ratePct": 0.005,
+      "fixedFeeLocal": 0.1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Kuwait)",
+      "regionOrCountry": "Kuwait",
+      "currency": "KWD",
+      "railOrMethod": "MyFatoorah / Tap KNET (Flat 0.150 KWD)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0.15,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Qatar)",
+      "regionOrCountry": "Qatar",
+      "currency": "QAR",
+      "railOrMethod": "QPay / QNB National Debit (1.50% + 1.00 QAR)",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Qatar)",
+      "regionOrCountry": "Qatar",
+      "currency": "QAR",
+      "railOrMethod": "Visa & Mastercard (2.50% + 1.00 QAR)",
+      "ratePct": 0.025,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Bahrain)",
+      "regionOrCountry": "Bahrain",
+      "currency": "BHD",
+      "railOrMethod": "BenefitPay / EFTS (0.50% / Flat ~0.100 BHD)",
+      "ratePct": 0.005,
+      "fixedFeeLocal": 0.1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Bahrain)",
+      "regionOrCountry": "Bahrain",
+      "currency": "BHD",
+      "railOrMethod": "Visa & Mastercard (2.50% + 0.100 BHD)",
+      "ratePct": 0.025,
+      "fixedFeeLocal": 0.1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Oman)",
+      "regionOrCountry": "Oman",
+      "currency": "OMR",
+      "railOrMethod": "OmanNet Debit Switch (1.25% · Flat ~0.050 OMR)",
+      "ratePct": 0.0125,
+      "fixedFeeLocal": 0.05,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Oman)",
+      "regionOrCountry": "Oman",
+      "currency": "OMR",
+      "railOrMethod": "Thawani Pay (2.25% + 0.100 OMR)",
+      "ratePct": 0.0225,
+      "fixedFeeLocal": 0.1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Egypt)",
+      "regionOrCountry": "Egypt",
+      "currency": "EGP",
+      "railOrMethod": "Fawry Cash / Mobile Wallets (1.50% + 2.00 EGP)",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "MENA (Egypt)",
+      "regionOrCountry": "Egypt",
+      "currency": "EGP",
+      "railOrMethod": "Meeza National Debit Card (0.75% + 2.00 EGP)",
+      "ratePct": 0.0075,
+      "fixedFeeLocal": 2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paytabs-fee-calculator"
+    },
+    {
+      "provider": "Conekta",
+      "regionOrCountry": "Mexico",
+      "currency": "MXN",
+      "railOrMethod": "OXXO Pay Cash (3.90% + $4.00 MXN + 16% IVA)",
+      "ratePct": 0.039,
+      "fixedFeeLocal": 4,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+    },
+    {
+      "provider": "Conekta",
+      "regionOrCountry": "Mexico",
+      "currency": "MXN",
+      "railOrMethod": "Credit & Debit Cards (2.90% + $2.50 MXN + 16% IVA)",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 2.5,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+    },
+    {
+      "provider": "Conekta",
+      "regionOrCountry": "Mexico",
+      "currency": "MXN",
+      "railOrMethod": "SPEI Interbank Transfer (Flat $8.00 MXN + 16% IVA)",
+      "ratePct": 0,
+      "fixedFeeLocal": 8,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+    },
+    {
+      "provider": "KOMOJU",
+      "regionOrCountry": "Japan",
+      "currency": "JPY",
+      "railOrMethod": "Konbini Convenience Store Cash (2.75% Flat)",
+      "ratePct": 0.0275,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+    },
+    {
+      "provider": "KOMOJU",
+      "regionOrCountry": "Japan",
+      "currency": "JPY",
+      "railOrMethod": "PayPay & Merpay Digital Wallets (3.24%)",
+      "ratePct": 0.0324,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+    },
+    {
+      "provider": "KOMOJU",
+      "regionOrCountry": "Japan",
+      "currency": "JPY",
+      "railOrMethod": "Japanese Domestic Credit Cards (2.75% Flat)",
+      "ratePct": 0.0275,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+    },
+    {
+      "provider": "KOMOJU",
+      "regionOrCountry": "Japan",
+      "currency": "JPY",
+      "railOrMethod": "Pay-easy & Bank Transfer (2.75% + ¥100)",
+      "ratePct": 0.0275,
+      "fixedFeeLocal": 100,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+    },
+    {
+      "provider": "PayMongo",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "GCash & GrabPay (2.23% · VAT Inclusive)",
+      "ratePct": 0.0223,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+    },
+    {
+      "provider": "PayMongo",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "QR Ph National Standard (1.34%)",
+      "ratePct": 0.0134,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+    },
+    {
+      "provider": "PayMongo",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "Visa & Mastercard Credit/Debit (3.125% + ₱15.00)",
+      "ratePct": 0.03125,
+      "fixedFeeLocal": 15,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+    },
+    {
+      "provider": "PayMongo",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "Maya Wallet (1.79%)",
+      "ratePct": 0.0179,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+    },
+    {
+      "provider": "PayMongo",
+      "regionOrCountry": "Philippines",
+      "currency": "PHP",
+      "railOrMethod": "BillEase BNPL (4.00%)",
+      "ratePct": 0.04,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+    },
+    {
+      "provider": "Xendit",
+      "regionOrCountry": "Indonesia / SEA",
+      "currency": "IDR",
+      "railOrMethod": "QRIS National Standard (0.70% Flat)",
+      "ratePct": 0.007,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+    },
+    {
+      "provider": "Xendit",
+      "regionOrCountry": "Indonesia / SEA",
+      "currency": "IDR",
+      "railOrMethod": "Virtual Account (Flat Rp 4,500 · 0.00% Percentage)",
+      "ratePct": 0,
+      "fixedFeeLocal": 4500,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+    },
+    {
+      "provider": "Xendit",
+      "regionOrCountry": "Indonesia / SEA",
+      "currency": "IDR",
+      "railOrMethod": "E-Wallets (OVO, DANA, ShopeePay) (1.50%)",
+      "ratePct": 0.015,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+    },
+    {
+      "provider": "Xendit",
+      "regionOrCountry": "Indonesia / SEA",
+      "currency": "IDR",
+      "railOrMethod": "Credit & Debit Cards (2.90% + Rp 2,000)",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 2000,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+    },
+    {
+      "provider": "Przelewy24",
+      "regionOrCountry": "Poland",
+      "currency": "PLN",
+      "railOrMethod": "BLIK Mobile Code (1.20% + 0.30 PLN)",
+      "ratePct": 0.012,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+    },
+    {
+      "provider": "Przelewy24",
+      "regionOrCountry": "Poland",
+      "currency": "PLN",
+      "railOrMethod": "e-Przelew Online Bank Transfer (1.20% + 0.30 PLN)",
+      "ratePct": 0.012,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+    },
+    {
+      "provider": "Przelewy24",
+      "regionOrCountry": "Poland",
+      "currency": "PLN",
+      "railOrMethod": "Visa & Mastercard Debit/Credit (1.20% + 0.30 PLN)",
+      "ratePct": 0.012,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+    },
+    {
+      "provider": "Przelewy24",
+      "regionOrCountry": "Poland",
+      "currency": "PLN",
+      "railOrMethod": "PayPo / Twisto BNPL (2.00% Flat)",
+      "ratePct": 0.02,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Netherlands",
+      "currency": "EUR",
+      "railOrMethod": "iDEAL (Fixed €0.29 · 0.00% Percentage Cut)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0.29,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Netherlands",
+      "currency": "EUR",
+      "railOrMethod": "EU Consumer Credit & Debit Cards (1.80% + €0.25)",
+      "ratePct": 0.018,
+      "fixedFeeLocal": 0.25,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Belgium",
+      "currency": "EUR",
+      "railOrMethod": "Bancontact (Fixed €0.39 · 0.00% Rate)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0.39,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Belgium",
+      "currency": "EUR",
+      "railOrMethod": "EU Consumer Cards (1.80% + €0.25)",
+      "ratePct": 0.018,
+      "fixedFeeLocal": 0.25,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Germany",
+      "currency": "EUR",
+      "railOrMethod": "EU Consumer Credit & Debit Cards (1.80% + €0.25)",
+      "ratePct": 0.018,
+      "fixedFeeLocal": 0.25,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany"
+    },
+    {
+      "provider": "Mollie",
+      "regionOrCountry": "Germany",
+      "currency": "EUR",
+      "railOrMethod": "SEPA Direct Debit (Fixed €0.25)",
+      "ratePct": 0,
+      "fixedFeeLocal": 0.25,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "United States",
+      "currency": "USD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.0259,
+      "fixedFeeLocal": 0.49,
+      "capLocal": 5,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/us"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Canada",
+      "currency": "CAD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.0259,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/ca"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "United Kingdom",
+      "currency": "GBP",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/uk"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Germany",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/de"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "France",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/fr"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Spain",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/es"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Italy",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/it"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Netherlands",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/nl"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Ireland",
+      "currency": "EUR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.019,
+      "fixedFeeLocal": 0.2,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/ie"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Australia",
+      "currency": "AUD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.0175,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/au"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Japan",
+      "currency": "JPY",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.036,
+      "fixedFeeLocal": 0,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/jp"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Singapore",
+      "currency": "SGD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.034,
+      "fixedFeeLocal": 0.5,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/sg"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Hong Kong",
+      "currency": "HKD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.034,
+      "fixedFeeLocal": 2.35,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/hk"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "New Zealand",
+      "currency": "NZD",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/nz"
+    },
+    {
+      "provider": "Braintree",
+      "regionOrCountry": "Malaysia",
+      "currency": "MYR",
+      "railOrMethod": "Card Processing",
+      "ratePct": 0.03,
+      "fixedFeeLocal": 1,
+      "capLocal": null,
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/my"
+    }
+  ]
+}

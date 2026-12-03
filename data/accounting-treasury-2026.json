@@ -1,0 +1,539 @@
+{
+  "dataset": "accounting-treasury-2026",
+  "license": "CC-BY-4.0",
+  "attribution": "https://feeflowcalculator.com",
+  "updatedAt": "2026-12-03",
+  "count": 53,
+  "rows": [
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "United States",
+      "currency": "USD",
+      "primaryRatePct": 0.0299,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.01,
+      "feeNote": "$10.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/us"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "United Kingdom",
+      "currency": "GBP",
+      "primaryRatePct": 0.0145,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0.01,
+      "feeNote": "£4.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/uk"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Canada",
+      "currency": "CAD",
+      "primaryRatePct": 0.0299,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Flat CA$ 1.00 Fee",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ca"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Australia",
+      "currency": "AUD",
+      "primaryRatePct": 0.0175,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "A$ 3.50 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/au"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "New Zealand",
+      "currency": "NZD",
+      "primaryRatePct": 0.027,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "NZ$ 4.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/nz"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Ireland / Europe",
+      "currency": "EUR",
+      "primaryRatePct": 0.014,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0.01,
+      "feeNote": "€5.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ie"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Singapore",
+      "currency": "SGD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Low-Rate Transfer",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/sg"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "South Africa",
+      "currency": "ZAR",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 2,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Low-Fee Bank Debit",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/za"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "India",
+      "currency": "INR",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Zero-MDR & Flat Rail",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/in"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Mexico",
+      "currency": "MXN",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 2.5,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Flat MX$ 8.00 Fee",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/mx"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "Brazil",
+      "currency": "BRL",
+      "primaryRatePct": 0.0299,
+      "fixedFeeLocal": 0.39,
+      "fxOrAltPct": 0.01,
+      "feeNote": "0.99% Flat Instant Rail",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/br"
+    },
+    {
+      "provider": "QuickBooks Payments",
+      "scope": "United Arab Emirates",
+      "currency": "AED",
+      "primaryRatePct": 0.025,
+      "fixedFeeLocal": 1,
+      "fxOrAltPct": 0.01,
+      "feeNote": "Direct Invoicing",
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ae"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "New Zealand",
+      "currency": "NZD",
+      "primaryRatePct": 0.027,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0,
+      "feeNote": "NZ$ 4.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/nz"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "Australia",
+      "currency": "AUD",
+      "primaryRatePct": 0.0175,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0,
+      "feeNote": "A$ 4.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/au"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "United Kingdom",
+      "currency": "GBP",
+      "primaryRatePct": 0.015,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0,
+      "feeNote": "£4.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/uk"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "United States",
+      "currency": "USD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0,
+      "feeNote": "$5.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/us"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "Canada",
+      "currency": "CAD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0,
+      "feeNote": "CA$ 5.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/ca"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "Singapore",
+      "currency": "SGD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0,
+      "feeNote": "Instant Bank Rail",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/sg"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "South Africa",
+      "currency": "ZAR",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 2,
+      "fxOrAltPct": 0,
+      "feeNote": "Direct EFT Rail",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/za"
+    },
+    {
+      "provider": "Xero Payments",
+      "scope": "Ireland / Europe",
+      "currency": "EUR",
+      "primaryRatePct": 0.014,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0,
+      "feeNote": "€5.00 Max Cap",
+      "calculatorUrl": "https://feeflowcalculator.com/xero/ie"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "Canada (Global HQ)",
+      "currency": "CAD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% Uncapped",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ca"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "United States",
+      "currency": "USD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% Uncapped",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/us"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "United Kingdom",
+      "currency": "GBP",
+      "primaryRatePct": 0.014,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% Uncapped",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/uk"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "Australia",
+      "currency": "AUD",
+      "primaryRatePct": 0.0175,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% Uncapped",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/au"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "New Zealand",
+      "currency": "NZD",
+      "primaryRatePct": 0.027,
+      "fixedFeeLocal": 0.3,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% Uncapped",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/nz"
+    },
+    {
+      "provider": "FreshBooks Payments",
+      "scope": "Ireland / Europe",
+      "currency": "EUR",
+      "primaryRatePct": 0.014,
+      "fixedFeeLocal": 0.2,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% + €0.20",
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ie"
+    },
+    {
+      "provider": "Wave Payments",
+      "scope": "United States",
+      "currency": "USD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.6,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% ($1.00 Minimum)",
+      "calculatorUrl": "https://feeflowcalculator.com/wave/us"
+    },
+    {
+      "provider": "Wave Payments",
+      "scope": "Canada (Global HQ)",
+      "currency": "CAD",
+      "primaryRatePct": 0.029,
+      "fixedFeeLocal": 0.6,
+      "fxOrAltPct": 0.01,
+      "feeNote": "1.00% (CA$ 1.00 Minimum)",
+      "calculatorUrl": "https://feeflowcalculator.com/wave/ca"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->EUR",
+      "currency": "USD",
+      "primaryRatePct": 0.0041,
+      "fixedFeeLocal": 0.54,
+      "fxOrAltPct": 0.032,
+      "feeNote": "Mid-market rate (Under 2 hours (SEPA Instant))",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->GBP",
+      "currency": "USD",
+      "primaryRatePct": 0.0043,
+      "fixedFeeLocal": 0.57,
+      "fxOrAltPct": 0.035,
+      "feeNote": "Mid-market rate (Within seconds (Faster Payments))",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->INR",
+      "currency": "USD",
+      "primaryRatePct": 0.0055,
+      "fixedFeeLocal": 1.1,
+      "fxOrAltPct": 0.038,
+      "feeNote": "Mid-market rate (Instant via UPI / IMPS)",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->CAD",
+      "currency": "USD",
+      "primaryRatePct": 0.0044,
+      "fixedFeeLocal": 0.6,
+      "fxOrAltPct": 0.03,
+      "feeNote": "Mid-market rate (Same day (EFT Direct))",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->AUD",
+      "currency": "USD",
+      "primaryRatePct": 0.0042,
+      "fixedFeeLocal": 0.58,
+      "fxOrAltPct": 0.032,
+      "feeNote": "Mid-market rate (Instant via NPP / Osko)",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "USD->PHP",
+      "currency": "USD",
+      "primaryRatePct": 0.0059,
+      "fixedFeeLocal": 1.25,
+      "fxOrAltPct": 0.042,
+      "feeNote": "Mid-market rate (Instant to GCash / Maya / BDO)",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "GBP->USD",
+      "currency": "GBP",
+      "primaryRatePct": 0.0039,
+      "fixedFeeLocal": 0.45,
+      "fxOrAltPct": 0.034,
+      "feeNote": "Mid-market rate (Same day (ACH FedNow))",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Wise Business",
+      "scope": "EUR->USD",
+      "currency": "EUR",
+      "primaryRatePct": 0.0038,
+      "fixedFeeLocal": 0.48,
+      "fxOrAltPct": 0.033,
+      "feeNote": "Mid-market rate (Same day (ACH Clearing))",
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+    },
+    {
+      "provider": "Revolut Business",
+      "scope": "Basic Plan ($0/mo)",
+      "currency": "USD",
+      "primaryRatePct": 0.006,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 5,
+      "feeNote": "Free FX allowance: $1000",
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+    },
+    {
+      "provider": "Revolut Business",
+      "scope": "Grow Plan ($30/mo)",
+      "currency": "USD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 30,
+      "fxOrAltPct": 4,
+      "feeNote": "Free FX allowance: $10000",
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+    },
+    {
+      "provider": "Revolut Business",
+      "scope": "Scale Plan ($119/mo)",
+      "currency": "USD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 119,
+      "fxOrAltPct": 3,
+      "feeNote": "Free FX allowance: $50000",
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+    },
+    {
+      "provider": "Revolut Business",
+      "scope": "Enterprise ($499/mo)",
+      "currency": "USD",
+      "primaryRatePct": 0.002,
+      "fixedFeeLocal": 499,
+      "fxOrAltPct": 2,
+      "feeNote": "Free FX allowance: $250000",
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "United States",
+      "currency": "USD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "United Kingdom",
+      "currency": "GBP",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "Eurozone",
+      "currency": "EUR",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "Australia",
+      "currency": "AUD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "Singapore",
+      "currency": "SGD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Airwallex Treasury",
+      "scope": "Hong Kong",
+      "currency": "HKD",
+      "primaryRatePct": 0.004,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.004,
+      "feeNote": "Interbank FX + local payouts",
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "United States (Request a Payment (Credit Card Invoice))",
+      "currency": "USD",
+      "primaryRatePct": 0.03,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.02,
+      "feeNote": "3.00% flat fee charged to your client when paying via Visa, Mastercard, or Amex.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "United Kingdom (Withdrawal to UK Bank Account (GBP))",
+      "currency": "GBP",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 1.5,
+      "fxOrAltPct": 0.02,
+      "feeNote": "Up to 2.0% FX markup when converting USD balances to GBP bank accounts.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "Eurozone (Withdrawal to European Bank (EUR))",
+      "currency": "EUR",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 1.5,
+      "fxOrAltPct": 0.02,
+      "feeNote": "2.0% FX conversion spread.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "India (Client Credit Card Invoice)",
+      "currency": "INR",
+      "primaryRatePct": 0.03,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.02,
+      "feeNote": "3.00% card payment fee.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "Philippines (Withdrawal to BDO / BPI / UnionBank)",
+      "currency": "PHP",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 0,
+      "fxOrAltPct": 0.02,
+      "feeNote": "Up to 2.0% currency exchange rate markup.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "Canada (Withdrawal to Canadian Bank (CAD))",
+      "currency": "CAD",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 1.5,
+      "fxOrAltPct": 0.02,
+      "feeNote": "Up to 2.0% FX spread on USD to CAD conversions.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    },
+    {
+      "provider": "Payoneer",
+      "scope": "Australia (Withdrawal to Australian Bank (AUD))",
+      "currency": "AUD",
+      "primaryRatePct": 0.02,
+      "fixedFeeLocal": 1.5,
+      "fxOrAltPct": 0.02,
+      "feeNote": "Up to 2.0% FX spread on USD to AUD transfers.",
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+    }
+  ]
+}

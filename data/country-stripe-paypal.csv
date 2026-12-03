@@ -1,0 +1,44 @@
+countryId,iso2,countryName,region,currency,currencySymbol,stripeOfficialStatus,notes,stripeDomesticRate,stripeFixedFeeLocal,stripeIntlSurcharge,stripeFxSpread,paypalDomesticRate,paypalFixedFeeLocal,paypalIntlSurcharge,paypalFxSpread,calculatorUrl
+us,US,United States,North America,USD,$,direct_supported,,0.029,0.3,0.015,0.01,0.0299,0.49,0.015,0.04,https://feeflowcalculator.com/us
+uk,GB,United Kingdom,Europe,GBP,£,direct_supported,,0.015,0.2,0.0175,0.02,0.029,0.3,0.0199,0.035,https://feeflowcalculator.com/uk
+ca,CA,Canada,North America,CAD,C$,direct_supported,,0.029,0.3,0.01,0.02,0.029,0.3,0.015,0.04,https://feeflowcalculator.com/ca
+au,AU,Australia,Asia-Pacific,AUD,A$,direct_supported,,0.0175,0.3,0.0175,0.02,0.026,0.3,0.015,0.04,https://feeflowcalculator.com/au
+de,DE,Germany,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.0249,0.35,0.0199,0.04,https://feeflowcalculator.com/de
+fr,FR,France,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/fr
+nl,NL,Netherlands,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/nl
+ie,IE,Ireland,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/ie
+sg,SG,Singapore,Asia-Pacific,SGD,S$,direct_supported,,0.034,0.5,0.015,0.02,0.039,0.5,0.015,0.04,https://feeflowcalculator.com/sg
+ae,AE,United Arab Emirates,Middle East,AED,AED ,direct_supported,,0.029,1,0.01,0.02,0.039,1.1,0.015,0.04,https://feeflowcalculator.com/ae
+jp,JP,Japan,Asia-Pacific,JPY,¥,direct_supported,,0.036,0,0.015,0.02,0.036,40,0.015,0.04,https://feeflowcalculator.com/jp
+ch,CH,Switzerland,Europe,CHF,CHF ,direct_supported,,0.015,0.3,0.014,0.02,0.034,0.55,0.015,0.04,https://feeflowcalculator.com/ch
+in,IN,India,Asia-Pacific,INR,₹,invite_only,Invite-only Stripe India merchant onboarding; 18% GST applies to domestic processing fees.,0.02,3,0.01,0.02,0.044,3,0.005,0.04,https://feeflowcalculator.com/in
+mx,MX,Mexico,Latin America,MXN,$,direct_supported,,0.036,3,0.015,0.02,0.0395,4,0.015,0.04,https://feeflowcalculator.com/mx
+br,BR,Brazil,Latin America,BRL,R$,direct_supported,Requires local Brazilian CNPJ entity verification for Stripe Brasil onboarding.,0.0399,0.39,0.015,0.02,0.0479,0.6,0.015,0.04,https://feeflowcalculator.com/br
+nz,NZ,New Zealand,Asia-Pacific,NZD,NZ$,direct_supported,,0.029,0.3,0.015,0.02,0.034,0.45,0.015,0.04,https://feeflowcalculator.com/nz
+hk,HK,Hong Kong,Asia-Pacific,HKD,HK$,direct_supported,,0.034,2.35,0.015,0.02,0.039,2.35,0.015,0.04,https://feeflowcalculator.com/hk
+se,SE,Sweden,Europe,SEK,kr ,direct_supported,,0.015,1.8,0.0175,0.02,0.029,3.25,0.0199,0.04,https://feeflowcalculator.com/se
+no,NO,Norway,Europe,NOK,kr ,direct_supported,,0.024,2,0.015,0.02,0.029,2.8,0.0199,0.04,https://feeflowcalculator.com/no
+dk,DK,Denmark,Europe,DKK,kr ,direct_supported,,0.015,1.8,0.0175,0.02,0.029,2.6,0.0199,0.04,https://feeflowcalculator.com/dk
+pl,PL,Poland,Europe,PLN,zł ,direct_supported,,0.014,1,0.0175,0.02,0.029,1.35,0.0199,0.04,https://feeflowcalculator.com/pl
+my,MY,Malaysia,Asia-Pacific,MYR,RM ,direct_supported,,0.03,1,0.015,0.02,0.039,2,0.015,0.04,https://feeflowcalculator.com/my
+es,ES,Spain,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/es
+it,IT,Italy,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/it
+pt,PT,Portugal,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/pt
+be,BE,Belgium,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/be
+at,AT,Austria,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/at
+fi,FI,Finland,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/fi
+gr,GR,Greece,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/gr
+cz,CZ,Czech Republic,Europe,CZK,Kč ,direct_supported,,0.015,6.5,0.0175,0.02,0.029,10,0.0199,0.04,https://feeflowcalculator.com/cz
+ro,RO,Romania,Europe,RON,lei ,direct_supported,,0.015,1,0.0175,0.02,0.029,1.9,0.0199,0.04,https://feeflowcalculator.com/ro
+hu,HU,Hungary,Europe,HUF,Ft ,direct_supported,,0.015,85,0.0175,0.02,0.029,110,0.0199,0.04,https://feeflowcalculator.com/hu
+bg,BG,Bulgaria,Europe,BGN,лв ,direct_supported,,0.015,0.5,0.0175,0.02,0.029,0.7,0.0199,0.04,https://feeflowcalculator.com/bg
+hr,HR,Croatia,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/hr
+lu,LU,Luxembourg,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/lu
+ee,EE,Estonia,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/ee
+lv,LV,Latvia,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/lv
+lt,LT,Lithuania,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/lt
+sk,SK,Slovakia,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/sk
+si,SI,Slovenia,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/si
+cy,CY,Cyprus,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/cy
+mt,MT,Malta,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/mt
+th,TH,Thailand,Asia-Pacific,THB,฿,direct_supported,Requires local Thai entity registration for direct Stripe Thailand onboarding.,0.0365,10,0.015,0.02,0.039,11,0.015,0.04,https://feeflowcalculator.com/th

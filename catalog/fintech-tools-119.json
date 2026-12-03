@@ -1,0 +1,829 @@
+{
+  "catalog": "fintech-tools-119",
+  "license": "CC-BY-4.0",
+  "attribution": "https://feeflowcalculator.com",
+  "updatedAt": "2026-12-03",
+  "note": "Includes all standalone interactive tools under /tools/*, /radar/*, and /status/* (excludes index hub and 79B stub).",
+  "count": 117,
+  "rows": [
+    {
+      "slug": "tools/1099k-processing-fee-deduction-calculator",
+      "name": "1099-K Processing Fee Deduction Calculator 2026 | IRS Schedule C Tax Audit",
+      "category": "Compliance / Surcharge",
+      "description": "Reconcile Form 1099-K gross Box 1a reporting vs net bank deposits. Calculate Schedule C Line 10 merchant fee write-offs and self-employment tax savings.",
+      "url": "https://feeflowcalculator.com/tools/1099k-processing-fee-deduction-calculator"
+    },
+    {
+      "slug": "tools/affiliate-network-payout-auditor",
+      "name": "Affiliate Network Payout Auditor (2026) | Network Override Math",
+      "category": "Forensic Auditors",
+      "description": "Audit true affiliate program costs: calculate 20%-30% network overrides on CJ, Impact, and ShareASale, compare flat SaaS alternatives, and optimize cashflow.",
+      "url": "https://feeflowcalculator.com/tools/affiliate-network-payout-auditor"
+    },
+    {
+      "slug": "tools/affirm-promotional-financing-calculator",
+      "name": "Affirm 0% APR Promotional Financing Fee Calculator (2026)",
+      "category": "B2B / Vertical",
+      "description": "Audit retailer costs of offering Affirm 0% APR financing: calculate 7.99% to 10.99% subsidized merchant discount rates, break-even AOV lift, and net payout math.",
+      "url": "https://feeflowcalculator.com/tools/affirm-promotional-financing-calculator"
+    },
+    {
+      "slug": "tools/agency-ad-spend-passthrough-fee-calculator",
+      "name": "Agency Ad Spend Passthrough Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Agency Ad Spend Passthrough Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/agency-ad-spend-passthrough-fee-calculator"
+    },
+    {
+      "slug": "tools/amazon-kdp-royalty-optimizer",
+      "name": "Amazon KDP Royalty Calculator (2026) | 70% vs 35% & Delivery Fee",
+      "category": "Creator Economy",
+      "description": "Audit Amazon KDP royalties: calculate $0.15/MB whispernet delivery fee deductions, determine when 35% pays more than 70%, and simulate monthly author payouts.",
+      "url": "https://feeflowcalculator.com/tools/amazon-kdp-royalty-optimizer"
+    },
+    {
+      "slug": "tools/annual-discount-vs-monthly-fee-optimizer",
+      "name": "Annual Discount vs Monthly Fee Optimizer (2026) | SaaS Pricing Economics",
+      "category": "SaaS / MoR",
+      "description": "Model whether offering 2 months free (16.7%) annual discounts beats 12 monthly card transaction fees and involuntary churn drag for your SaaS subscription.",
+      "url": "https://feeflowcalculator.com/tools/annual-discount-vs-monthly-fee-optimizer"
+    },
+    {
+      "slug": "tools/apple-iap-vs-web-stripe-calculator",
+      "name": "Apple IAP vs Web Stripe Calculator 2026 | App Store Fee & Surcharge Engine",
+      "category": "Creator Economy",
+      "description": "Audit Apple IAP 30% & 15% commissions vs Web Stripe (2.9% + 30¢). Calculate net revenue deltas (+38% on web), external link 27% rules, and dual pricing parity.",
+      "url": "https://feeflowcalculator.com/tools/apple-iap-vs-web-stripe-calculator"
+    },
+    {
+      "slug": "tools/australia-rba-surcharge-ban-pricing-calculator",
+      "name": "Australia RBA Surcharge Ban Calculator (2026)",
+      "category": "Compliance / Surcharge",
+      "description": "Calculate profit margin impact and required retail menu or catalog price adjustments under the 2026 Australia RBA debit card surcharging ban.",
+      "url": "https://feeflowcalculator.com/tools/australia-rba-surcharge-ban-pricing-calculator"
+    },
+    {
+      "slug": "tools/auto-repair-surcharge-calculator",
+      "name": "Auto Repair Credit Card Surcharge Calculator 2026 | Parts & Labor Margin Protection",
+      "category": "Compliance / Surcharge",
+      "description": "Audit merchant card fees on auto repair invoices. Calculate compliant 3.0% credit surcharges, cash discounts, debit card exemptions, and parts profit defense.",
+      "url": "https://feeflowcalculator.com/tools/auto-repair-surcharge-calculator"
+    },
+    {
+      "slug": "tools/b2b-high-ticket-payment-calculator",
+      "name": "B2B High-Ticket Payment Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive B2B High-Ticket Payment Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/b2b-high-ticket-payment-calculator"
+    },
+    {
+      "slug": "tools/bakery-deposit-cancellation-calculator",
+      "name": "Bakery Deposit Cancellation Fee Calculator 2026 | Wedding Cake Refund & Retainer Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit wedding cake and catering deposit cancellations. Calculate unrecoverable Stripe/Square fees, non-refundable design retainers, and net customer refunds.",
+      "url": "https://feeflowcalculator.com/tools/bakery-deposit-cancellation-calculator"
+    },
+    {
+      "slug": "tools/bank-wire-fx-hidden-spread-calculator",
+      "name": "Bank Wire Hidden FX Spread Calculator (2026) | True Cost Auditor",
+      "category": "Cross-Border FX",
+      "description": "Expose hidden international bank wire fees: audit 2.5% to 4.0% foreign exchange spread markups, SWIFT correspondent deductions, and exact Wise mid-market savings.",
+      "url": "https://feeflowcalculator.com/tools/bank-wire-fx-hidden-spread-calculator"
+    },
+    {
+      "slug": "tools/bar-tab-preauth-fee-calculator",
+      "name": "Bar Tab Pre-Authorization Fee Calculator 2026 | Walkout Loss vs Pre-Auth Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit credit card pre-authorization fees vs walkout losses for bars & nightclubs. Compare Toast, Clover, TouchBistro pre-auth batch overhead vs unpaid tabs.",
+      "url": "https://feeflowcalculator.com/tools/bar-tab-preauth-fee-calculator"
+    },
+    {
+      "slug": "tools/beehiiv-paid-newsletter-calculator",
+      "name": "Beehiiv Paid Newsletter Calculator (2026) | 0% Fee vs Substack 10%",
+      "category": "Creator Economy",
+      "description": "Audit true newsletter revenue: calculate Beehiiv 0% take-rate vs Substack 10% cut, find the exact $390/mo breakeven point, and model annual ARR savings.",
+      "url": "https://feeflowcalculator.com/tools/beehiiv-paid-newsletter-calculator"
+    },
+    {
+      "slug": "tools/bnpl-cannibalization-vs-lift-calculator",
+      "name": "BNPL Profit Cannibalization vs Lift Calculator (2026) | True Retail ROI",
+      "category": "B2B / Vertical",
+      "description": "Audit Buy Now Pay Later profitability: calculate whether 6.0% BNPL fees cannibalize existing card sales or generate real net profit lift for your store.",
+      "url": "https://feeflowcalculator.com/tools/bnpl-cannibalization-vs-lift-calculator"
+    },
+    {
+      "slug": "tools/bnpl-merchant-roi-calculator",
+      "name": "BNPL Merchant ROI Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Calculate the true ROI of adding Klarna, Afterpay, or Affirm to your online store. Simulate AOV expansion (+30%), conversion lift, and incremental net profit.",
+      "url": "https://feeflowcalculator.com/tools/bnpl-merchant-roi-calculator"
+    },
+    {
+      "slug": "tools/brewery-taproom-vs-wholesale-calculator",
+      "name": "Brewery Taproom vs Wholesale Payment Calculator 2026 | Keg Margin & POS Fee Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit craft brewery payment processing fees. Compare taproom pint micro-transaction cuts ($7.50 pint) vs wholesale keg Net 30 ACH direct debit rails.",
+      "url": "https://feeflowcalculator.com/tools/brewery-taproom-vs-wholesale-calculator"
+    },
+    {
+      "slug": "tools/buy-me-a-coffee-true-cut-calculator",
+      "name": "Buy Me a Coffee True Cut Calculator (2026) | Net Payout Math",
+      "category": "B2B / Vertical",
+      "description": "Audit true Buy Me a Coffee earnings: calculate 5% platform fee, Stripe 2.9% + $0.30 fixed fee drag, and compare savings against Ko-fi 0% donation rails.",
+      "url": "https://feeflowcalculator.com/tools/buy-me-a-coffee-true-cut-calculator"
+    },
+    {
+      "slug": "tools/car-dealership-down-payment-fee-calculator",
+      "name": "Car Dealership Down Payment Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Car Dealership Down Payment Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/car-dealership-down-payment-fee-calculator"
+    },
+    {
+      "slug": "tools/chargeback-dispute-fee-calculator",
+      "name": "Chargeback Cost Calculator 2026 | Dispute Risk Gauge",
+      "category": "Forensic Auditors",
+      "description": "Calculate exact financial losses from credit card disputes, Stripe & PayPal $15-$20 fees, and check your Visa/Mastercard 0.9% Account Ban Risk status.",
+      "url": "https://feeflowcalculator.com/tools/chargeback-dispute-fee-calculator"
+    },
+    {
+      "slug": "tools/clickbank-vendor-profit-calculator",
+      "name": "ClickBank Vendor Profit Calculator (2026) | True Net & Affiliate Splits",
+      "category": "Creator Economy",
+      "description": "Audit true ClickBank vendor earnings: calculate ClickBank's 7.5% + $2.50 processing fee, affiliate payouts (50%-75%), 10% 84-day rolling reserve, and independent checkout arbitrage.",
+      "url": "https://feeflowcalculator.com/tools/clickbank-vendor-profit-calculator"
+    },
+    {
+      "slug": "tools/client-invoice-surcharge-note-generator",
+      "name": "Client Invoice Surcharge Note Generator 2026 | Copyable Fee-Passing Templates",
+      "category": "Compliance / Surcharge",
+      "description": "Generate professional, compliant invoice notes passing credit card fees to clients. Calculate gross-up totals and copy polite, formal, or contractual invoice text.",
+      "url": "https://feeflowcalculator.com/tools/client-invoice-surcharge-note-generator"
+    },
+    {
+      "slug": "tools/coffee-shop-microtransaction-fee-calculator",
+      "name": "Coffee Shop Microtransaction Fee Calculator 2026 | Small Ticket Fee Drag Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit fixed fee cannibalization on $3-$7 coffee tickets: calculate effective fee drag (4.8%-7.5%), cash discount recovery, and preloaded stored-value card savings.",
+      "url": "https://feeflowcalculator.com/tools/coffee-shop-microtransaction-fee-calculator"
+    },
+    {
+      "slug": "tools/commercial-lease-payment-fee-calculator",
+      "name": "Commercial Lease Payment Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Commercial Lease Payment Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/commercial-lease-payment-fee-calculator"
+    },
+    {
+      "slug": "tools/contractor-milestone-payment-calculator",
+      "name": "Contractor Milestone Payment Calculator 2026 | Construction Draw ACH vs Card Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit processing fee losses on construction progress draws ($10k-$100k): save $720-$2,900 per draw by switching from credit cards to $5 capped ACH direct debit.",
+      "url": "https://feeflowcalculator.com/tools/contractor-milestone-payment-calculator"
+    },
+    {
+      "slug": "tools/contractor-payroll-calculator",
+      "name": "Contractor Payroll Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Compare global contractor management overhead and EoR pricing across Deel ($29), Remote ($29), Rippling ($35), and Wise Business in 2026.",
+      "url": "https://feeflowcalculator.com/tools/contractor-payroll-calculator"
+    },
+    {
+      "slug": "tools/course-creator-bnpl-fee-calculator",
+      "name": "Course Creator BNPL Fee Calculator (2026) | Klarna & Affirm Math",
+      "category": "Creator Economy",
+      "description": "Audit true merchant fees on online courses: compare Klarna, Afterpay, and Affirm 5.99% fees against standard Stripe 2.9% and cash discount incentives.",
+      "url": "https://feeflowcalculator.com/tools/course-creator-bnpl-fee-calculator"
+    },
+    {
+      "slug": "tools/creator-subscription-tier-pricing-calculator",
+      "name": "Creator Subscription Tier Pricing Calculator (2026) | Patreon vs Skool vs Substack",
+      "category": "Creator Economy",
+      "description": "Audit tiered creator membership earnings: compare Patreon 8%-12%, Substack 10%, Whop 3%, and Skool 0% take-rates with Stripe processing and churn analysis.",
+      "url": "https://feeflowcalculator.com/tools/creator-subscription-tier-pricing-calculator"
+    },
+    {
+      "slug": "tools/creator-take-home-calculator",
+      "name": "Creator Take-Home Calculator 2026",
+      "category": "Creator Economy",
+      "description": "Compare your exact creator take-home pay across Gumroad (10%), Whop (3%), Patreon (8%), Substack (10%), Buy Me a Coffee (5%), and Ko-fi (0%) in 2026.",
+      "url": "https://feeflowcalculator.com/tools/creator-take-home-calculator"
+    },
+    {
+      "slug": "tools/creator-tax-write-off-calculator",
+      "name": "Creator Platform Fee Tax Write-Off Calculator 2026",
+      "category": "Compliance / Surcharge",
+      "description": "Calculate your annual 100% tax-deductible platform fees from Gumroad, Upwork, Fiverr, Patreon, and Stripe to reduce your taxable business income in 2026.",
+      "url": "https://feeflowcalculator.com/tools/creator-tax-write-off-calculator"
+    },
+    {
+      "slug": "tools/credit-card-surcharge-compliance-calculator",
+      "name": "Credit Card Surcharge Compliance Calculator",
+      "category": "Compliance / Surcharge",
+      "description": "Interactive Credit Card Surcharge Compliance Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/credit-card-surcharge-compliance-calculator"
+    },
+    {
+      "slug": "tools/cross-border-fx-hidden-spread-calculator",
+      "name": "Cross-Border FX Hidden Spread Calculator 2026",
+      "category": "Cross-Border FX",
+      "description": "Expose hidden bank FX rate markups (3.5%), SWIFT fees, and intermediary cuts. Compare Traditional Banks, PayPal, Payoneer, Wise, and Airwallex.",
+      "url": "https://feeflowcalculator.com/tools/cross-border-fx-hidden-spread-calculator"
+    },
+    {
+      "slug": "tools/dental-practice-merchant-statement-auditor",
+      "name": "Dental Practice Merchant Statement Auditor",
+      "category": "Forensic Auditors",
+      "description": "Interactive Dental Practice Merchant Statement Auditor financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/dental-practice-merchant-statement-auditor"
+    },
+    {
+      "slug": "tools/early-payment-discount-apr-calculator",
+      "name": "Early Payment Discount APR Calculator 2026 | 2/10 Net 30 Trade Credit Audit",
+      "category": "B2B / Vertical",
+      "description": "Calculate the true annualized APR of 2/10 Net 30 and trade discounts. Reveal the massive 37.24% APR equivalent and compare against bank lines of credit.",
+      "url": "https://feeflowcalculator.com/tools/early-payment-discount-apr-calculator"
+    },
+    {
+      "slug": "tools/ecommerce-profit-margin-waterfall",
+      "name": "E-Commerce Profit Margin Waterfall 2026",
+      "category": "Forensic Auditors",
+      "description": "Simulate your true e-commerce profit margins with COGS, freight, packaging, platform commissions, payment processing, tax on fees, and return rates.",
+      "url": "https://feeflowcalculator.com/tools/ecommerce-profit-margin-waterfall"
+    },
+    {
+      "slug": "tools/fednow-vs-credit-card-fee-calculator",
+      "name": "FedNow vs Credit Card Fee Calculator 2026 | Instant A2A Wholesale vs 2.9%",
+      "category": "Cross-Border FX",
+      "description": "Calculate exact merchant savings comparing the Federal Reserve FedNow instant account-to-account payment rail ($0.045 flat) versus Visa/Mastercard credit card interchange (2.9% + $0.30). Zero chargebacks and immediate liquidity.",
+      "url": "https://feeflowcalculator.com/tools/fednow-vs-credit-card-fee-calculator"
+    },
+    {
+      "slug": "tools/fiverr-gross-up-calculator",
+      "name": "Fiverr Fee Gross-Up Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Fiverr Fee Gross-Up Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/fiverr-gross-up-calculator"
+    },
+    {
+      "slug": "tools/food-truck-offline-payment-loss-calculator",
+      "name": "Food Truck Offline Payment Loss Calculator 2026 | Square & Clover Decline Risk Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit offline card processing decline risks for mobile food trucks and festival vendors. Calculate uncollectible bad debt losses and net food profit drag.",
+      "url": "https://feeflowcalculator.com/tools/food-truck-offline-payment-loss-calculator"
+    },
+    {
+      "slug": "tools/foreign-client-payment-receiving-calculator",
+      "name": "Foreign Client Payment Receiving Calculator 2026 | Wise vs Wire vs Stripe vs PayPal",
+      "category": "Cross-Border FX",
+      "description": "Audit fees for receiving foreign client payments. Compare Wise Business (0.45%), SWIFT wires ($45 + 3% spread), Stripe (5.4%), and PayPal (8.5%) deductions.",
+      "url": "https://feeflowcalculator.com/tools/foreign-client-payment-receiving-calculator"
+    },
+    {
+      "slug": "tools/fourthwall-profit-margin-calculator",
+      "name": "Fourthwall Profit Margin Calculator (2026) | Creator Merch Net",
+      "category": "Creator Economy",
+      "description": "Audit true creator merch margins: calculate Fourthwall 0% platform fee, base manufacturing costs, 2.9% + $0.30 payment processing, and net profit per item.",
+      "url": "https://feeflowcalculator.com/tools/fourthwall-profit-margin-calculator"
+    },
+    {
+      "slug": "tools/freelance-retainer-ach-savings-calculator",
+      "name": "Freelance Retainer ACH Savings Calculator 2026 | Card Fee vs Bank Transfer Audit",
+      "category": "B2B / Vertical",
+      "description": "Calculate agency retainer fee savings by switching from credit card autopay (2.9%) to $5 capped ACH bank transfers. Audit annual profit recovery and 5-year compounding.",
+      "url": "https://feeflowcalculator.com/tools/freelance-retainer-ach-savings-calculator"
+    },
+    {
+      "slug": "tools/freelancer-payout-calculator",
+      "name": "Freelancer Payout Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Compare your exact freelancer net earnings across Upwork (10%), Fiverr (20%), Freelancer.com (10%), Direct Stripe (2.9%), and Direct ACH ($5 Cap) in 2026.",
+      "url": "https://feeflowcalculator.com/tools/freelancer-payout-calculator"
+    },
+    {
+      "slug": "tools/freemium-unit-economics-calculator",
+      "name": "Freemium Unit Economics Calculator (2026) | SaaS Breakeven Conversion",
+      "category": "SaaS / MoR",
+      "description": "Calculate your SaaS freemium breakeven conversion rate: model free user hosting/AI compute drag against paying subscriber margins after Stripe and MoR cuts.",
+      "url": "https://feeflowcalculator.com/tools/freemium-unit-economics-calculator"
+    },
+    {
+      "slug": "tools/freight-fx-markup-auditor",
+      "name": "Freight Forwarding FX Markup Auditor",
+      "category": "Forensic Auditors",
+      "description": "Interactive Freight Forwarding FX Markup Auditor financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/freight-fx-markup-auditor"
+    },
+    {
+      "slug": "tools/freight-quickpay-fee-calculator",
+      "name": "Freight QuickPay Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Freight QuickPay Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/freight-quickpay-fee-calculator"
+    },
+    {
+      "slug": "tools/freshbooks-invoice-fee-calculator",
+      "name": "FreshBooks Invoice Payment Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive FreshBooks Invoice Payment Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/freshbooks-invoice-fee-calculator"
+    },
+    {
+      "slug": "tools/google-play-user-choice-billing-calculator",
+      "name": "Google Play User Choice Billing Calculator 2026 | UCB Fee & Arbitrage Audit",
+      "category": "Creator Economy",
+      "description": "Audit Google Play User Choice Billing (UCB) fees (11% & 26% reduced Google cut) + third-party gateway stacking (Stripe/Adyen) vs standard Play Billing.",
+      "url": "https://feeflowcalculator.com/tools/google-play-user-choice-billing-calculator"
+    },
+    {
+      "slug": "tools/gumroad-migration-breakeven-calculator",
+      "name": "Gumroad Migration Breakeven Calculator (2026) | Gumroad vs Shopify 10%",
+      "category": "Creator Economy",
+      "description": "Calculate the exact $549/mo tipping point where Gumroad's 10% fee becomes more expensive than Shopify or WooCommerce. Model annual creator savings and net take-home.",
+      "url": "https://feeflowcalculator.com/tools/gumroad-migration-breakeven-calculator"
+    },
+    {
+      "slug": "tools/gym-ach-vs-card-billing-calculator",
+      "name": "Gym ACH vs Credit Card Billing Calculator 2026 | Dues Churn & NSF Fee Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit gym membership processing fee savings. Compare recurring credit card cuts (2.5% + 20¢) and 7% decline churn vs flat $0.40 ACH direct debit bank rails.",
+      "url": "https://feeflowcalculator.com/tools/gym-ach-vs-card-billing-calculator"
+    },
+    {
+      "slug": "tools/gym-billing-failure-calculator",
+      "name": "Gym Billing Failure Calculator 2026 | Recurring Decline & Churn Loss Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit involuntary recurring payment failures in gyms and fitness studios: calculate 6% average card decline rates, LTV membership churn, and Account Updater recovery ROI.",
+      "url": "https://feeflowcalculator.com/tools/gym-billing-failure-calculator"
+    },
+    {
+      "slug": "tools/hvac-financing-dealer-fee-calculator",
+      "name": "HVAC Financing Dealer Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive HVAC Financing Dealer Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/hvac-financing-dealer-fee-calculator"
+    },
+    {
+      "slug": "tools/hvac-mobile-payment-calculator",
+      "name": "HVAC Mobile Payment Fee Calculator 2026 | Card Swiping vs ACH Invoicing",
+      "category": "B2B / Vertical",
+      "description": "Audit field credit card fees on HVAC equipment installs ($2,500–$15,000). Compare Housecall Pro, ServiceTitan, Clover Flex cuts vs capped $5 ACH rails.",
+      "url": "https://feeflowcalculator.com/tools/hvac-mobile-payment-calculator"
+    },
+    {
+      "slug": "tools/itchio-fee-calculator",
+      "name": "Itch.io Revenue Share & Fee Calculator (2026)",
+      "category": "Creator Economy",
+      "description": "Calculate your exact indie game take-home on Itch.io: model flexible 0%-100% revenue share, 2.9% + 30¢ card processing, tip payouts, and net profit.",
+      "url": "https://feeflowcalculator.com/tools/itchio-fee-calculator"
+    },
+    {
+      "slug": "tools/kajabi-creator-fee-calculator",
+      "name": "Kajabi Creator Fee Calculator (2026) | 0% Fee vs Teachable 5%",
+      "category": "Creator Economy",
+      "description": "Audit true course platform costs: calculate Kajabi's 0% transaction fee vs Teachable's 5% cut, uncover the exact $1,800/mo tipping point, and model annual ARR profits.",
+      "url": "https://feeflowcalculator.com/tools/kajabi-creator-fee-calculator"
+    },
+    {
+      "slug": "tools/kickstarter-net-payout-calculator",
+      "name": "Kickstarter Net Payout & Dropped Pledge Calculator (2026)",
+      "category": "Creator Economy",
+      "description": "Audit Kickstarter creator payout: calculate exact net bank deposits after 5% platform fees, Stripe card processing, and 4% to 8% failed dropped pledges.",
+      "url": "https://feeflowcalculator.com/tools/kickstarter-net-payout-calculator"
+    },
+    {
+      "slug": "tools/kofi-gold-breakeven-calculator",
+      "name": "Ko-fi Gold Upgrade Calculator (2026) | 5% Shop Fee vs $6/mo Breakeven",
+      "category": "Creator Economy",
+      "description": "Calculate the exact $120/mo tipping point to upgrade to Ko-fi Gold. Compare Ko-fi Free 5% shop fee vs Gold 0% platform cuts and model annual creator savings.",
+      "url": "https://feeflowcalculator.com/tools/kofi-gold-breakeven-calculator"
+    },
+    {
+      "slug": "tools/landlord-rent-collection-fee-calculator",
+      "name": "Landlord Rent Collection Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Landlord Rent Collection Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/landlord-rent-collection-fee-calculator"
+    },
+    {
+      "slug": "tools/legal-iolta-trust-account-fee-calculator",
+      "name": "Legal IOLTA Trust Account Fee Calculator 2026 | State Bar Ethics & Retainer Audit",
+      "category": "Compliance / Surcharge",
+      "description": "Ensure 100% State Bar compliance under ABA Model Rule 1.15: deposit 100% of client retainers into IOLTA (1020) while routing processing fees to Operating (1010).",
+      "url": "https://feeflowcalculator.com/tools/legal-iolta-trust-account-fee-calculator"
+    },
+    {
+      "slug": "tools/letter-of-credit-vs-wire-calculator",
+      "name": "Letter of Credit vs Bank Wire Fee Calculator",
+      "category": "Cross-Border FX",
+      "description": "Interactive Letter of Credit vs Bank Wire Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/letter-of-credit-vs-wire-calculator"
+    },
+    {
+      "slug": "tools/level-3-interchange-savings-calculator",
+      "name": "B2B Level 3 Interchange Savings Calculator (2026)",
+      "category": "B2B / Vertical",
+      "description": "Calculate B2B credit card interchange savings (0.80%-1.15% reduction) by submitting Level 2 and Level 3 line items on corporate purchasing cards.",
+      "url": "https://feeflowcalculator.com/tools/level-3-interchange-savings-calculator"
+    },
+    {
+      "slug": "tools/liquor-store-fee-margin-optimizer",
+      "name": "Liquor Store Fee Margin Optimizer 2026 | Retail Beverage Card Cost Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit credit card fee drag on thin 12%-20% retail liquor margins: calculate PIN debit routing savings, Dual Pricing recovery, and annual profit protection.",
+      "url": "https://feeflowcalculator.com/tools/liquor-store-fee-margin-optimizer"
+    },
+    {
+      "slug": "tools/medical-practice-copay-fee-calculator",
+      "name": "Medical Practice Copay & Patient Balance Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Medical Practice Copay & Patient Balance Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/medical-practice-copay-fee-calculator"
+    },
+    {
+      "slug": "tools/melio-payments-fee-calculator",
+      "name": "Melio B2B Payments Fee Calculator 2026 | Free ACH vs 2.9% Card vs $20 Wire",
+      "category": "B2B / Vertical",
+      "description": "Calculate exact B2B accounts payable fees for Melio Payments across Free ACH ($0), Same-Day ACH (1.5%), Credit Card float (2.9%), and International Wires ($20). Model card reward points offsets.",
+      "url": "https://feeflowcalculator.com/tools/melio-payments-fee-calculator"
+    },
+    {
+      "slug": "tools/merchant-statement-junk-fee-auditor",
+      "name": "Merchant Statement Junk Fee Auditor",
+      "category": "Forensic Auditors",
+      "description": "Interactive Merchant Statement Junk Fee Auditor financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/merchant-statement-junk-fee-auditor"
+    },
+    {
+      "slug": "tools/micro-saas-fee-cannibalization-calculator",
+      "name": "Micro-SaaS Pricing Fee Cannibalization Calculator (2026)",
+      "category": "SaaS / MoR",
+      "description": "Expose how 30¢ to 50¢ fixed processor fees eat 15% to 35% of low-ticket SaaS subscriptions ($1-$10/mo). Optimize annual discounts and minimum plan pricing.",
+      "url": "https://feeflowcalculator.com/tools/micro-saas-fee-cannibalization-calculator"
+    },
+    {
+      "slug": "tools/multi-invoice-batch-calculator",
+      "name": "Multi-Invoice Batch Fee Calculator (2026)",
+      "category": "B2B / Vertical",
+      "description": "Calculate aggregate payment fees across mixed rails (Stripe Card, ACH, PayPal, Square) for multiple client invoices and export 1-click accounting CSVs.",
+      "url": "https://feeflowcalculator.com/tools/multi-invoice-batch-calculator"
+    },
+    {
+      "slug": "tools/multicurrency-invoice-hedging-calculator",
+      "name": "Multi-Currency Invoice Hedging & FX Risk Calculator (2026)",
+      "category": "B2B / Vertical",
+      "description": "Audit foreign currency volatility on Net 30/60/90 invoices: calculate Value at Risk (VaR 95%), forward contract hedge costs, and locked treasury yields.",
+      "url": "https://feeflowcalculator.com/tools/multicurrency-invoice-hedging-calculator"
+    },
+    {
+      "slug": "tools/patreon-commerce-fee-calculator",
+      "name": "Patreon Commerce Fee Calculator (2026) | Digital Product Payout",
+      "category": "B2B / Vertical",
+      "description": "Audit true earnings from Patreon digital shop sales: calculate Patreon's 5% platform fee, payment processing, Apple iOS 30% IAP surcharge, and net payouts.",
+      "url": "https://feeflowcalculator.com/tools/patreon-commerce-fee-calculator"
+    },
+    {
+      "slug": "tools/payment-gateway-recommendation-engine",
+      "name": "Payment Gateway Recommendation Engine (2026)",
+      "category": "B2B / Vertical",
+      "description": "Interactive payment gateway recommendation engine. Answer 5 quick questions to find the cheapest, highest-converting payment processor for your business.",
+      "url": "https://feeflowcalculator.com/tools/payment-gateway-recommendation-engine"
+    },
+    {
+      "slug": "tools/payout-reconciliation-ledger",
+      "name": "Merchant Payout Reconciliation Ledger",
+      "category": "Forensic Auditors",
+      "description": "Interactive Merchant Payout Reconciliation Ledger financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/payout-reconciliation-ledger"
+    },
+    {
+      "slug": "tools/pdf-fee-receipt-generator",
+      "name": "Payment Fee Receipt PDF Generator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Payment Fee Receipt PDF Generator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/pdf-fee-receipt-generator"
+    },
+    {
+      "slug": "tools/pos-interchange-vs-flat-rate-calculator",
+      "name": "POS Interchange-Plus vs Flat-Rate Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Calculate if your retail store should switch from flat-rate processing to Interchange-Plus wholesale pricing to save thousands annually.",
+      "url": "https://feeflowcalculator.com/tools/pos-interchange-vs-flat-rate-calculator"
+    },
+    {
+      "slug": "tools/quickbooks-payment-rail-crossover",
+      "name": "QuickBooks Payment Rail Crossover Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive QuickBooks Payment Rail Crossover Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/quickbooks-payment-rail-crossover"
+    },
+    {
+      "slug": "tools/restaurant-credit-card-surcharge-calculator",
+      "name": "Restaurant Credit Card Surcharge Calculator 2026",
+      "category": "Compliance / Surcharge",
+      "description": "Calculate exact legal cash discount savings, credit card dual pricing surcharges (up to 3.5%), and employee tip fee deductions for US restaurants.",
+      "url": "https://feeflowcalculator.com/tools/restaurant-credit-card-surcharge-calculator"
+    },
+    {
+      "slug": "tools/retail-dual-pricing-compliance-calculator",
+      "name": "Retail Dual Pricing & Surcharge Calculator 2026 | Visa 3.0% Cap & Cash Discount Audit",
+      "category": "Compliance / Surcharge",
+      "description": "Audit compliant dual pricing tags and cash discount programs: calculate Visa 3.0% surcharge caps, Durbin debit ban rules, and zero-fee processing margins.",
+      "url": "https://feeflowcalculator.com/tools/retail-dual-pricing-compliance-calculator"
+    },
+    {
+      "slug": "tools/reverse-invoice-gross-up-generator",
+      "name": "Invoice Gross-Up Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Calculate the exact invoice amount to bill clients on Stripe, PayPal, Upwork, Fiverr, and Gumroad so you receive 100% of your target net pay in 2026.",
+      "url": "https://feeflowcalculator.com/tools/reverse-invoice-gross-up-generator"
+    },
+    {
+      "slug": "tools/revolut-business-fx-weekend-fee-calculator",
+      "name": "Revolut Business Weekend FX Markup Calculator (2026)",
+      "category": "Cross-Border FX",
+      "description": "Audit Revolut Business weekend FX fees: calculate the 1.00% weekend currency markup penalty, weekday vs weekend cost deltas, and annual treasury drag.",
+      "url": "https://feeflowcalculator.com/tools/revolut-business-fx-weekend-fee-calculator"
+    },
+    {
+      "slug": "tools/roast-my-payment-setup",
+      "name": "Roast My Payment Setup 🔥",
+      "category": "B2B / Vertical",
+      "description": "Interactive Roast My Payment Setup 🔥 financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/roast-my-payment-setup"
+    },
+    {
+      "slug": "tools/saas-failed-payment-recovery-calculator",
+      "name": "SaaS Failed Payment Recovery Calculator 2026 | Involuntary Churn ROI",
+      "category": "SaaS / MoR",
+      "description": "Audit SaaS credit card failure rates (5%–9%), compare Stripe Smart Retries vs Churnkey recovery (35% vs 65%), and calculate recovered MRR, ARR, and retained LTV.",
+      "url": "https://feeflowcalculator.com/tools/saas-failed-payment-recovery-calculator"
+    },
+    {
+      "slug": "tools/saas-gross-margin-payment-fee-auditor",
+      "name": "SaaS Gross Margin Payment Fee Auditor (2026) | COGS vs OpEx GAAP",
+      "category": "Forensic Auditors",
+      "description": "GAAP audit tool for SaaS CFOs: calculate gross margin erosion and valuation impact when payment processing fees and MoR cuts are reclassified from OpEx into COGS.",
+      "url": "https://feeflowcalculator.com/tools/saas-gross-margin-payment-fee-auditor"
+    },
+    {
+      "slug": "tools/saas-mor-calculator",
+      "name": "SaaS MoR Fee Calculator [2026] — Paddle vs Lemon Squeezy",
+      "category": "SaaS / MoR",
+      "description": "Calculate exact Merchant of Record fees for SaaS! Compare net subscription payouts across Paddle, Lemon Squeezy, Dodo Payments, and DIY Stripe Tax.",
+      "url": "https://feeflowcalculator.com/tools/saas-mor-calculator"
+    },
+    {
+      "slug": "tools/saas-mor-vs-stripe-breakeven-calculator",
+      "name": "SaaS MoR vs Stripe Breakeven Calculator (2026) | Paddle vs Stripe ARR",
+      "category": "SaaS / MoR",
+      "description": "Audit when to switch from Paddle or Lemon Squeezy (5% + 50¢) to direct Stripe. Model ARR breakeven, global sales tax filing costs, Stripe Tax, and net margin savings.",
+      "url": "https://feeflowcalculator.com/tools/saas-mor-vs-stripe-breakeven-calculator"
+    },
+    {
+      "slug": "tools/sales-commission-payment-fee-auditor",
+      "name": "Sales Commission Fee Deduction Calculator",
+      "category": "Forensic Auditors",
+      "description": "Interactive Sales Commission Fee Deduction Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/sales-commission-payment-fee-auditor"
+    },
+    {
+      "slug": "tools/self-hosted-vs-saas-gateway-calculator",
+      "name": "Self-Hosted vs Hosted Payment Gateway Cost Calculator (2026)",
+      "category": "SaaS / MoR",
+      "description": "Compare TCO: self-hosted checkout (WooCommerce/Medusa + Stripe) vs 5% hosted MoR (Paddle/Lemon Squeezy). Factor in DevOps hours, servers, and PCI compliance.",
+      "url": "https://feeflowcalculator.com/tools/self-hosted-vs-saas-gateway-calculator"
+    },
+    {
+      "slug": "tools/server-tip-credit-card-deduction-calculator",
+      "name": "Server Tip Credit Card Deduction Calculator 2026 | FLSA & State Law Compliance",
+      "category": "Compliance / Surcharge",
+      "description": "Audit legal credit card fee deductions from restaurant server tips under US FLSA rules vs state bans in California, Massachusetts, and Maine. Avoid wage theft claims.",
+      "url": "https://feeflowcalculator.com/tools/server-tip-credit-card-deduction-calculator"
+    },
+    {
+      "slug": "tools/shareable-fee-link",
+      "name": "Shareable Fee Link Generator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Shareable Fee Link Generator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/shareable-fee-link"
+    },
+    {
+      "slug": "tools/skool-community-breakeven-calculator",
+      "name": "Skool Community Breakeven Calculator (2026) | $99 vs Patreon 8%",
+      "category": "Creator Economy",
+      "description": "Audit true membership platform fees: calculate Skool's $99/mo flat 0% fee vs Patreon 8-12% cuts, uncover the exact $1,238/mo breakeven, and model ARR savings.",
+      "url": "https://feeflowcalculator.com/tools/skool-community-breakeven-calculator"
+    },
+    {
+      "slug": "tools/solar-financing-dealer-fee-calculator",
+      "name": "Residential Solar Financing Dealer Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Residential Solar Financing Dealer Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/solar-financing-dealer-fee-calculator"
+    },
+    {
+      "slug": "tools/split-milestone-invoice-fee-calculator",
+      "name": "Split Milestone Invoice Fee Calculator 2026 | 50/50 & Multi-Phase Contract Netting",
+      "category": "B2B / Vertical",
+      "description": "Calculate credit card processing fees across 50/50, 40/30/30, and multi-phase milestone invoices. Gross up each milestone so you net your exact target earnings.",
+      "url": "https://feeflowcalculator.com/tools/split-milestone-invoice-fee-calculator"
+    },
+    {
+      "slug": "tools/stan-store-vs-beacons-calculator",
+      "name": "Stan Store vs Beacons Calculator (2026) | $322 Tipping Point",
+      "category": "Creator Economy",
+      "description": "Audit link-in-bio store fees: calculate Stan Store $29/mo 0% fee vs Beacons 9% fee, find the exact $322/mo crossover point, and maximize creator take-home.",
+      "url": "https://feeflowcalculator.com/tools/stan-store-vs-beacons-calculator"
+    },
+    {
+      "slug": "tools/steam-vs-direct-game-sales-calculator",
+      "name": "Steam 30% Cut vs Direct Game Sales Calculator (2026)",
+      "category": "Creator Economy",
+      "description": "Calculate game developer net take-home: compare Steam's 30% platform take rate against selling direct via Stripe or Xsolla with 0% Valve key generation.",
+      "url": "https://feeflowcalculator.com/tools/steam-vs-direct-game-sales-calculator"
+    },
+    {
+      "slug": "tools/streamer-tip-chargeback-risk-calculator",
+      "name": "Streamer Tip Chargeback Risk Calculator (2026) | PayPal Dispute Fee Math",
+      "category": "Forensic Auditors",
+      "description": "Audit true live streamer donation revenue: calculate PayPal $15 dispute fees, fake donor chargeback loss ratio, merchant ban risks, and protected tipping rails.",
+      "url": "https://feeflowcalculator.com/tools/streamer-tip-chargeback-risk-calculator"
+    },
+    {
+      "slug": "tools/stripe-connect-marketplace-fee-calculator",
+      "name": "Stripe Connect Marketplace Fee Calculator (2026) | Express & Custom Payouts",
+      "category": "SaaS / MoR",
+      "description": "Audit Stripe Connect platform costs: calculate $2/mo account fees, 0.25% + 25¢ payout deductions, instant payouts, and net marketplace commission profitability.",
+      "url": "https://feeflowcalculator.com/tools/stripe-connect-marketplace-fee-calculator"
+    },
+    {
+      "slug": "tools/stripe-dispute-breakeven-calculator",
+      "name": "Stripe Dispute ROI Breakeven Calculator (2026)",
+      "category": "Forensic Auditors",
+      "description": "Calculate financial exposure on Stripe chargebacks ($15 fee + lost COGS), evaluate Expected Value of fighting vs conceding, and optimize dispute ROI.",
+      "url": "https://feeflowcalculator.com/tools/stripe-dispute-breakeven-calculator"
+    },
+    {
+      "slug": "tools/stripe-saas-stack-true-cost-calculator",
+      "name": "Stripe SaaS Stack True Cost Calculator (2026)",
+      "category": "SaaS / MoR",
+      "description": "Calculate the true stacked cost of Stripe Billing, Tax, Radar, and RevRec fees for SaaS. Compare modular Stripe pricing against MoR platforms like Paddle.",
+      "url": "https://feeflowcalculator.com/tools/stripe-saas-stack-true-cost-calculator"
+    },
+    {
+      "slug": "tools/stripe-statement-auditor",
+      "name": "Stripe Statement Auditor [2026] — Private CSV Audit",
+      "category": "Forensic Auditors",
+      "description": "Audit your Stripe processing fees privately in your browser. Drop your balance CSV to uncover hidden cross-border markups, fixed fee drag & true take rate.",
+      "url": "https://feeflowcalculator.com/tools/stripe-statement-auditor"
+    },
+    {
+      "slug": "tools/substack-annual-vs-monthly-calculator",
+      "name": "Substack Annual vs Monthly Pricing Calculator (2026) | True Net ARR",
+      "category": "Creator Economy",
+      "description": "Audit true Substack newsletter income: calculate Substack 10% cut, Stripe $0.30 fixed fee drag on monthly plans, subscriber churn decay, and net ARR.",
+      "url": "https://feeflowcalculator.com/tools/substack-annual-vs-monthly-calculator"
+    },
+    {
+      "slug": "tools/teachable-plan-upgrade-calculator",
+      "name": "Teachable Plan Upgrade Calculator (2026) | Basic 5% vs Pro 0% Breakeven",
+      "category": "Creator Economy",
+      "description": "Audit when to upgrade Teachable plans: calculate exact breakeven course sales between Basic (5% fee) and Pro (0% fee), annual profit savings, and BackOffice fee impact.",
+      "url": "https://feeflowcalculator.com/tools/teachable-plan-upgrade-calculator"
+    },
+    {
+      "slug": "tools/terminal-lease-vs-buy-calculator",
+      "name": "Terminal Lease vs Buy Calculator 2026 | Audit 48-Month ISO Equipment Markup",
+      "category": "B2B / Vertical",
+      "description": "Expose predatory credit card terminal lease traps: calculate 48-month lease totals ($2,300-$6,000+) vs $299 retail purchase. Audit APR and evergreen renewal risks.",
+      "url": "https://feeflowcalculator.com/tools/terminal-lease-vs-buy-calculator"
+    },
+    {
+      "slug": "tools/tip-screen-reconciliation-calculator",
+      "name": "Digital Tip Screen Fee Reconciliation Calculator 2026 | FLSA & State Tip Deduction Audit",
+      "category": "Forensic Auditors",
+      "description": "Audit credit card fee deductions from employee tips on Square, Toast & Clover. Compare legal FLSA tip netting vs California/Colorado state total ban laws.",
+      "url": "https://feeflowcalculator.com/tools/tip-screen-reconciliation-calculator"
+    },
+    {
+      "slug": "tools/toast-pos-tco-calculator",
+      "name": "Toast POS TCO Calculator 2026 | Hardware, SaaS & Processing Fee Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit true Toast POS Total Cost of Ownership: 2.49% + 15¢ card present vs 3.09% online, $69/mo SaaS, hardware amortization, and effective ticket drag.",
+      "url": "https://feeflowcalculator.com/tools/toast-pos-tco-calculator"
+    },
+    {
+      "slug": "tools/twitch-sub-revenue-calculator",
+      "name": "Twitch Sub Revenue Calculator (2026) | 50/50 vs 70/30 Plus Split",
+      "category": "Creator Economy",
+      "description": "Calculate exact Twitch streamer earnings: compare 50/50 Affiliate vs 60/40 and 70/30 Twitch Plus splits across Tier 1, 2, 3 subs, Tipalti payout fees, and net monthly payouts.",
+      "url": "https://feeflowcalculator.com/tools/twitch-sub-revenue-calculator"
+    },
+    {
+      "slug": "tools/unified-creator-take-home-calculator",
+      "name": "Unified Creator Take-Home Calculator (2026) | True Net Income",
+      "category": "Creator Economy",
+      "description": "Audit true multi-stream creator income: aggregate YouTube AdSense, brand sponsorships, memberships, merch, and courses, deducting platform cuts, agency fees, and self-employment taxes.",
+      "url": "https://feeflowcalculator.com/tools/unified-creator-take-home-calculator"
+    },
+    {
+      "slug": "tools/upwork-connects-roi-calculator",
+      "name": "Upwork Connects ROI Calculator 2026",
+      "category": "B2B / Vertical",
+      "description": "Calculate exact Upwork Connects bidding expenditure ($0.15/ea), boosted proposal ROI, Client Acquisition Cost (CAC), and project net profit in 2026.",
+      "url": "https://feeflowcalculator.com/tools/upwork-connects-roi-calculator"
+    },
+    {
+      "slug": "tools/upwork-hourly-rate-realization-calculator",
+      "name": "Upwork Hourly Rate Realization Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Upwork Hourly Rate Realization Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/upwork-hourly-rate-realization-calculator"
+    },
+    {
+      "slug": "tools/veterinary-financing-fee-calculator",
+      "name": "Veterinary Financing Fee Calculator 2026 | CareCredit & Scratchpay Clinic MDR Audit",
+      "category": "B2B / Vertical",
+      "description": "Audit CareCredit (5.9%–11.9%) and Scratchpay merchant fees on veterinary surgical invoices. Calculate clinic payout cuts and net veterinary profit drag.",
+      "url": "https://feeflowcalculator.com/tools/veterinary-financing-fee-calculator"
+    },
+    {
+      "slug": "tools/wave-payments-fee-calculator",
+      "name": "Wave Payments Fee Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Wave Payments Fee Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/wave-payments-fee-calculator"
+    },
+    {
+      "slug": "tools/webflow-ecommerce-fee-calculator",
+      "name": "Webflow eCommerce Fee Calculator (2026) | 2% Upgrade Breakeven",
+      "category": "SaaS / MoR",
+      "description": "Audit Webflow eCommerce pricing: calculate exact $2,250/mo sales volume breakeven to upgrade from Standard (2% fee) to Plus (0% fee) and eliminate fee waste.",
+      "url": "https://feeflowcalculator.com/tools/webflow-ecommerce-fee-calculator"
+    },
+    {
+      "slug": "tools/webhook-infrastructure-cost-calculator",
+      "name": "Payment Webhook Infrastructure Cost Calculator (2026)",
+      "category": "SaaS / MoR",
+      "description": "Model AWS Lambda, API Gateway, and Cloudflare Workers compute costs for payment webhooks. Simulate retry storm amplification during gateway outages.",
+      "url": "https://feeflowcalculator.com/tools/webhook-infrastructure-cost-calculator"
+    },
+    {
+      "slug": "tools/wedding-venue-surcharge-calculator",
+      "name": "Wedding Venue & Catering Surcharge Calculator",
+      "category": "Compliance / Surcharge",
+      "description": "Interactive Wedding Venue & Catering Surcharge Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/wedding-venue-surcharge-calculator"
+    },
+    {
+      "slug": "tools/wholesale-level-3-savings-calculator",
+      "name": "Wholesale Level 3 Card Processing Savings Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Wholesale Level 3 Card Processing Savings Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/wholesale-level-3-savings-calculator"
+    },
+    {
+      "slug": "tools/wise-vs-paypal-fx-spread-calculator",
+      "name": "Wise vs PayPal FX Spread Comparison Calculator (2026) | True Savings Auditor",
+      "category": "Cross-Border FX",
+      "description": "Audit PayPal's 3.75% foreign exchange spread markup vs Wise's 0.43% zero-markup mid-market rate: calculate exact dollar savings on international invoices.",
+      "url": "https://feeflowcalculator.com/tools/wise-vs-paypal-fx-spread-calculator"
+    },
+    {
+      "slug": "tools/xero-stripe-invoice-gross-up-calculator",
+      "name": "Xero Stripe Invoice Gross-Up Calculator",
+      "category": "B2B / Vertical",
+      "description": "Interactive Xero Stripe Invoice Gross-Up Calculator financial utility on FeeFlow.",
+      "url": "https://feeflowcalculator.com/tools/xero-stripe-invoice-gross-up-calculator"
+    },
+    {
+      "slug": "tools/youtube-sponsorship-payout-calculator",
+      "name": "YouTube Sponsorship Payout Calculator (2026) | Net Brand Deal Math",
+      "category": "Creator Economy",
+      "description": "Audit true YouTube brand deal take-home: calculate talent agency 20% commissions, production and video editing expenses, international wire fees, and 1099 tax reserves.",
+      "url": "https://feeflowcalculator.com/tools/youtube-sponsorship-payout-calculator"
+    },
+    {
+      "slug": "tools/youtube-super-chat-take-home-calculator",
+      "name": "YouTube Super Chat Calculator (2026) | 30% Cut & Net Payout",
+      "category": "Creator Economy",
+      "description": "Audit true YouTube Super Chat earnings: calculate Google's 30% cut, Apple iOS 30% IAP surcharge, IRS tax withholding, and compare direct tip jar arbitrage savings.",
+      "url": "https://feeflowcalculator.com/tools/youtube-super-chat-take-home-calculator"
+    },
+    {
+      "slug": "radar/chargeback-ban-risk-gauge",
+      "name": "Chargeback Ban Risk Gauge [2026] | MATCH Defense",
+      "category": "Forensic Auditors",
+      "description": "Calculate your exact dispute ratio against Visa VAMP and Mastercard MATCH thresholds. Model dispute losses, dilution math, and defense rebuttals.",
+      "url": "https://feeflowcalculator.com/radar/chargeback-ban-risk-gauge"
+    },
+    {
+      "slug": "status/stripe-outage-financial-calculator",
+      "name": "Outage Financial Loss Calculator [2026]",
+      "category": "Forensic Auditors",
+      "description": "Calculate exact revenue lost per minute of Stripe, PayPal, or Shopify downtime. Models blocked GMV, cart churn, ad waste, and SLA refund drafts.",
+      "url": "https://feeflowcalculator.com/status/stripe-outage-financial-calculator"
+    }
+  ]
+}

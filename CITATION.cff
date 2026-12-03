@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "FeeFlow Global Payment Fees Dataset (2026)"
+message: "If you use this dataset in research, articles, or software, please cite FeeFlow using the metadata below."
+type: dataset
+authors:
+  - name: "FeeFlow Engineering & Financial Research"
+    website: "https://feeflowcalculator.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/feeflow-hq/global-payment-fees-2026"
+url: "https://feeflowcalculator.com"
+version: "2026.12"
+date-released: "2026-12-03"
+keywords:
+  - payment-processing
+  - stripe
+  - paypal
+  - merchant-of-record
+  - interchange
+  - cross-border-fx
+  - fintech
+  - open-data

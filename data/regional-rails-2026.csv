@@ -1,0 +1,122 @@
+provider,regionOrCountry,currency,railOrMethod,ratePct,fixedFeeLocal,capLocal,calculatorUrl
+GoCardless,UK Bacs Direct Debit,GBP,uk_bacs,0.01,0.2,4,https://feeflowcalculator.com/gocardless
+GoCardless,EU SEPA Direct Debit,EUR,eu_sepa,0.01,0.2,5,https://feeflowcalculator.com/gocardless
+GoCardless,US ACH Debit,USD,us_ach,0.01,0.25,2.5,https://feeflowcalculator.com/gocardless
+Interac,Canada,CAD,Interac e-Transfer® for Business,0,1,,https://feeflowcalculator.com/interac
+Interac,Canada,CAD,Interac e-Transfer® Request Money,0,0.5,,https://feeflowcalculator.com/interac
+Interac,Canada,CAD,Interac® Debit (In-App / POS),0.001,0.05,,https://feeflowcalculator.com/interac
+Razorpay,India,INR,Standard UPI (Bank P2M / GPay / PhonePe / BHIM),0,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,"RuPay Credit Card on UPI (> ₹2,000)",0.02,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,"UPI via PPI Wallets (Paytm / Amazon Pay > ₹2,000)",0.011,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,Domestic Debit & Credit Cards (Visa / Mastercard / RuPay),0.02,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,Netbanking (58+ Major Indian Banks),0.02,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,"Corporate Cards, Amex & Diners Club",0.03,0,,https://feeflowcalculator.com/razorpay
+Razorpay,India,INR,International Cards (Cross-Border),0.03,3,,https://feeflowcalculator.com/razorpay
+Paytm,India,INR,Standard UPI (QR / Soundbox / Bank P2M),0,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,"RuPay Credit Card on UPI (> ₹2,000)",0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,"Paytm Wallet / PPI on QR (> ₹2,000)",0.011,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,RuPay Domestic Debit Cards,0,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,Visa & Mastercard Credit / Debit Cards,0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,Netbanking (Major Indian Banks),0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,Corporate Cards & American Express,0.0299,0,,https://feeflowcalculator.com/paytm-fee-calculator
+PayFast,South Africa,ZAR,Credit & Debit Cards (Visa / Mastercard),0.035,2,,https://feeflowcalculator.com/payfast
+PayFast,South Africa,ZAR,Instant EFT (Capitec Pay / Ozow / SiD),0.015,2,,https://feeflowcalculator.com/payfast
+PayFast,South Africa,ZAR,SnapScan / Zapper QR / Masterpass,0.035,2,,https://feeflowcalculator.com/payfast
+PayFast,South Africa,ZAR,Debit Order & Recurring Subscriptions,0.035,2,,https://feeflowcalculator.com/payfast
+M-Pesa,Kenya,KES,Lipa Na M-PESA: Buy Goods (Till),0,0,,https://feeflowcalculator.com/mpesa
+M-Pesa,Kenya,KES,Lipa Na M-PESA: Paybill Business,0,0,,https://feeflowcalculator.com/mpesa
+M-Pesa,Kenya,KES,PayPal to M-PESA Withdrawal,0,0,,https://feeflowcalculator.com/mpesa
+Swish Företag & Handel,Sweden,SEK,Swish Handel (E-Commerce / API),0,2.5,,https://feeflowcalculator.com/swish
+Swish Företag & Handel,Sweden,SEK,Swish Företag (In-Store / Small Biz),0,2,,https://feeflowcalculator.com/swish
+Vipps MobilePay Norway,Norway,NOK,Vipps på nett (E-Commerce Standard),0.0249,1,,https://feeflowcalculator.com/vipps
+Vipps MobilePay Norway,Norway,NOK,Vipps Bedrift (High Volume),0.019,1,,https://feeflowcalculator.com/vipps
+MobilePay Denmark,Denmark,DKK,MobilePay Online / App Switch,0.0125,0.5,,https://feeflowcalculator.com/mobilepay
+MobilePay Denmark,Denmark,DKK,MobilePay Point of Sale (MyShop),0.0099,0,,https://feeflowcalculator.com/mobilepay
+Colombia PSE & PayU,Colombia,COP,PSE (Pagos Seguros en Línea) Bank Transfer,0,2500,,https://feeflowcalculator.com/webpay-chile
+Colombia PSE & PayU,Colombia,COP,PayU Colombia Credit Cards,0.0349,900,,https://feeflowcalculator.com/webpay-chile
+Colombia PSE & PayU,Colombia,COP,Efecty / SuRed Cash Network,0.0349,900,,https://feeflowcalculator.com/webpay-chile
+Peru PagoEfectivo & Yape,Peru,PEN,PagoEfectivo (CIP Voucher & Online Banking),0.038,1,,https://feeflowcalculator.com/webpay-chile
+Peru PagoEfectivo & Yape,Peru,PEN,Yape / Plin QR Commercial Rail,0.015,0,,https://feeflowcalculator.com/webpay-chile
+Peru PagoEfectivo & Yape,Peru,PEN,Culqi / Niubiz Visa & Mastercard,0.0399,1,,https://feeflowcalculator.com/webpay-chile
+Chile Webpay Plus (Transbank),Chile,CLP,Redcompra / Webpay Debit Cards,0.0149,0,,https://feeflowcalculator.com/webpay-chile
+Chile Webpay Plus (Transbank),Chile,CLP,Webpay Plus Credit Cards (Visa/MC),0.0249,0,,https://feeflowcalculator.com/webpay-chile
+Chile Webpay Plus (Transbank),Chile,CLP,MACH / Klap Digital Wallets,0.0179,0,,https://feeflowcalculator.com/webpay-chile
+Shopee,Philippines,PHP,Regular Marketplace Seller (4.48% Comm + 2.24% Txn),0.06,0,,https://feeflowcalculator.com/shopee/ph
+Shopee,Malaysia,MYR,Marketplace Non-Mall Seller (4.32% Comm + 2.16% Txn),0.06,0,,https://feeflowcalculator.com/shopee/my
+Shopee,Indonesia,IDR,Penjual Non-Star (Biaya Administrasi 4.0% + Txn 1.0%),0.05,1000,,https://feeflowcalculator.com/shopee/id
+Shopee,Thailand,THB,General Marketplace Seller (4.28% Comm + 3.21% Txn),0.07,0,,https://feeflowcalculator.com/shopee/th
+Shopee,Vietnam,VND,Nguoi Ban Thuong (Phi Co Dinh 4.0% + Phi Thanh Toan 4.0%),0.08,0,,https://feeflowcalculator.com/shopee/vn
+Shopee,Singapore,SGD,Marketplace Seller (5.45% Comm + 2.18% Txn),0.07,0,,https://feeflowcalculator.com/shopee/sg
+Shopee,Brazil,BRL,"Vendedor Padrão Sem Frete Grátis (14.0% + R$ 4,00)",0.14,4,,https://feeflowcalculator.com/shopee/br
+Lazada,Philippines,PHP,Marketplace Seller (2.5% - 5.0% Comm + 2.24% Payment Fee),0.06,0,,https://feeflowcalculator.com/lazada/ph
+Lazada,Malaysia,MYR,Marketplace Seller (3.0% - 5.0% Comm + 2.16% Payment Fee),0.06,0,,https://feeflowcalculator.com/lazada/my
+Lazada,Indonesia,IDR,Penjual Marketplace (Komisi 3.5% - 5.0% + Payment Fee 1.8%),0.058,0,,https://feeflowcalculator.com/lazada/id
+Lazada,Thailand,THB,Marketplace Seller (3.0% - 5.0% Comm + 3.21% Payment Fee),0.07,0,,https://feeflowcalculator.com/lazada/th
+Lazada,Vietnam,VND,Nguoi Ban Marketplace (Phi Co Dinh 3.0% + Phi Thanh Toan 3.5%),0.065,0,,https://feeflowcalculator.com/lazada/vn
+Lazada,Singapore,SGD,Marketplace Seller (4.0% - 6.0% Comm + 2.18% Payment Fee),0.07,0,,https://feeflowcalculator.com/lazada/sg
+Mercado Libre,México,MXN,Publicación Clásica (13.0% + $25 MXN si < $299),0.13,25,,https://feeflowcalculator.com/mercadolibre/mx
+Mercado Libre,Brasil,BRL,"Anúncio Clássico (12.0% + R$ 6,00 se < R$ 79)",0.12,6,,https://feeflowcalculator.com/mercadolibre/br
+Mercado Libre,Argentina,ARS,Publicación Clásica (14.0% + $800 ARS si < $30.000),0.14,800,,https://feeflowcalculator.com/mercadolibre/ar
+Mercado Libre,Colombia,COP,Publicación Clásica (13.5% + $2.500 COP si < $90.000),0.135,2500,,https://feeflowcalculator.com/mercadolibre/co
+Mercado Libre,Chile,CLP,Publicación Clásica (11.5% + $600 CLP si < $19.990),0.115,600,,https://feeflowcalculator.com/mercadolibre/cl
+Mercado Pago,Brazil,BRL,Credit Card (with Settlement Speed Toggle),0.0499,0,,https://feeflowcalculator.com/mercadopago/brazil
+Mercado Pago,Mexico,MXN,Credit & Debit Cards (3.49% + $4.00 MXN + 16% IVA),0.0349,4,,https://feeflowcalculator.com/mercadopago/mexico
+Paystack,Nigeria,NGN,"Local Transactions (1.50% + ₦100 · Capped at ₦2,000)",0.015,100,2000,https://feeflowcalculator.com/paystack/nigeria
+Paystack,Ghana,GHS,Mobile Money & Local Cards (1.95%),0.0195,0,,https://feeflowcalculator.com/paystack/ghana
+Paystack,South Africa,ZAR,Local Debit & Credit Cards (2.90% + R1.00),0.029,1,,https://feeflowcalculator.com/paystack/south-africa
+Paystack,Kenya,KES,M-PESA & Local Cards (2.90%),0.029,0,,https://feeflowcalculator.com/paystack/kenya
+MENA (Saudi Arabia),Saudi Arabia,SAR,Mada Debit Network (0.80% · Capped at 40 SAR),0.008,0,40,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Saudi Arabia),Saudi Arabia,SAR,STC Pay / Telecom Wallet (1.75% + 1 SAR),0.0175,1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (United Arab Emirates),United Arab Emirates,AED,Stripe UAE Domestic Cards (2.90% + 1.00 AED),0.029,1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (United Arab Emirates),United Arab Emirates,AED,PayTabs / Amazon Payment Services (2.80% + 1.00 AED),0.028,1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Kuwait),Kuwait,KWD,KNET Debit Network (0.50% / Flat ~0.100 KWD),0.005,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Kuwait),Kuwait,KWD,MyFatoorah / Tap KNET (Flat 0.150 KWD),0,0.15,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Qatar),Qatar,QAR,QPay / QNB National Debit (1.50% + 1.00 QAR),0.015,1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Qatar),Qatar,QAR,Visa & Mastercard (2.50% + 1.00 QAR),0.025,1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Bahrain),Bahrain,BHD,BenefitPay / EFTS (0.50% / Flat ~0.100 BHD),0.005,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Bahrain),Bahrain,BHD,Visa & Mastercard (2.50% + 0.100 BHD),0.025,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Oman),Oman,OMR,OmanNet Debit Switch (1.25% · Flat ~0.050 OMR),0.0125,0.05,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Oman),Oman,OMR,Thawani Pay (2.25% + 0.100 OMR),0.0225,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Egypt),Egypt,EGP,Fawry Cash / Mobile Wallets (1.50% + 2.00 EGP),0.015,2,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Egypt),Egypt,EGP,Meeza National Debit Card (0.75% + 2.00 EGP),0.0075,2,,https://feeflowcalculator.com/paytabs-fee-calculator
+Conekta,Mexico,MXN,OXXO Pay Cash (3.90% + $4.00 MXN + 16% IVA),0.039,4,,https://feeflowcalculator.com/conekta
+Conekta,Mexico,MXN,Credit & Debit Cards (2.90% + $2.50 MXN + 16% IVA),0.029,2.5,,https://feeflowcalculator.com/conekta
+Conekta,Mexico,MXN,SPEI Interbank Transfer (Flat $8.00 MXN + 16% IVA),0,8,,https://feeflowcalculator.com/conekta
+KOMOJU,Japan,JPY,Konbini Convenience Store Cash (2.75% Flat),0.0275,0,,https://feeflowcalculator.com/komoju
+KOMOJU,Japan,JPY,PayPay & Merpay Digital Wallets (3.24%),0.0324,0,,https://feeflowcalculator.com/komoju
+KOMOJU,Japan,JPY,Japanese Domestic Credit Cards (2.75% Flat),0.0275,0,,https://feeflowcalculator.com/komoju
+KOMOJU,Japan,JPY,Pay-easy & Bank Transfer (2.75% + ¥100),0.0275,100,,https://feeflowcalculator.com/komoju
+PayMongo,Philippines,PHP,GCash & GrabPay (2.23% · VAT Inclusive),0.0223,0,,https://feeflowcalculator.com/paymongo
+PayMongo,Philippines,PHP,QR Ph National Standard (1.34%),0.0134,0,,https://feeflowcalculator.com/paymongo
+PayMongo,Philippines,PHP,Visa & Mastercard Credit/Debit (3.125% + ₱15.00),0.03125,15,,https://feeflowcalculator.com/paymongo
+PayMongo,Philippines,PHP,Maya Wallet (1.79%),0.0179,0,,https://feeflowcalculator.com/paymongo
+PayMongo,Philippines,PHP,BillEase BNPL (4.00%),0.04,0,,https://feeflowcalculator.com/paymongo
+Xendit,Indonesia / SEA,IDR,QRIS National Standard (0.70% Flat),0.007,0,,https://feeflowcalculator.com/xendit
+Xendit,Indonesia / SEA,IDR,"Virtual Account (Flat Rp 4,500 · 0.00% Percentage)",0,4500,,https://feeflowcalculator.com/xendit
+Xendit,Indonesia / SEA,IDR,"E-Wallets (OVO, DANA, ShopeePay) (1.50%)",0.015,0,,https://feeflowcalculator.com/xendit
+Xendit,Indonesia / SEA,IDR,"Credit & Debit Cards (2.90% + Rp 2,000)",0.029,2000,,https://feeflowcalculator.com/xendit
+Przelewy24,Poland,PLN,BLIK Mobile Code (1.20% + 0.30 PLN),0.012,0.3,,https://feeflowcalculator.com/przelewy24
+Przelewy24,Poland,PLN,e-Przelew Online Bank Transfer (1.20% + 0.30 PLN),0.012,0.3,,https://feeflowcalculator.com/przelewy24
+Przelewy24,Poland,PLN,Visa & Mastercard Debit/Credit (1.20% + 0.30 PLN),0.012,0.3,,https://feeflowcalculator.com/przelewy24
+Przelewy24,Poland,PLN,PayPo / Twisto BNPL (2.00% Flat),0.02,0,,https://feeflowcalculator.com/przelewy24
+Mollie,Netherlands,EUR,iDEAL (Fixed €0.29 · 0.00% Percentage Cut),0,0.29,,https://feeflowcalculator.com/mollie/netherlands
+Mollie,Netherlands,EUR,EU Consumer Credit & Debit Cards (1.80% + €0.25),0.018,0.25,,https://feeflowcalculator.com/mollie/netherlands
+Mollie,Belgium,EUR,Bancontact (Fixed €0.39 · 0.00% Rate),0,0.39,,https://feeflowcalculator.com/mollie/belgium
+Mollie,Belgium,EUR,EU Consumer Cards (1.80% + €0.25),0.018,0.25,,https://feeflowcalculator.com/mollie/belgium
+Mollie,Germany,EUR,EU Consumer Credit & Debit Cards (1.80% + €0.25),0.018,0.25,,https://feeflowcalculator.com/mollie/germany
+Mollie,Germany,EUR,SEPA Direct Debit (Fixed €0.25),0,0.25,,https://feeflowcalculator.com/mollie/germany
+Braintree,United States,USD,Card Processing,0.0259,0.49,5,https://feeflowcalculator.com/braintree/us
+Braintree,Canada,CAD,Card Processing,0.0259,0.3,,https://feeflowcalculator.com/braintree/ca
+Braintree,United Kingdom,GBP,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/uk
+Braintree,Germany,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/de
+Braintree,France,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/fr
+Braintree,Spain,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/es
+Braintree,Italy,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/it
+Braintree,Netherlands,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/nl
+Braintree,Ireland,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/ie
+Braintree,Australia,AUD,Card Processing,0.0175,0.3,,https://feeflowcalculator.com/braintree/au
+Braintree,Japan,JPY,Card Processing,0.036,0,,https://feeflowcalculator.com/braintree/jp
+Braintree,Singapore,SGD,Card Processing,0.034,0.5,,https://feeflowcalculator.com/braintree/sg
+Braintree,Hong Kong,HKD,Card Processing,0.034,2.35,,https://feeflowcalculator.com/braintree/hk
+Braintree,New Zealand,NZD,Card Processing,0.029,0.3,,https://feeflowcalculator.com/braintree/nz
+Braintree,Malaysia,MYR,Card Processing,0.03,1,,https://feeflowcalculator.com/braintree/my

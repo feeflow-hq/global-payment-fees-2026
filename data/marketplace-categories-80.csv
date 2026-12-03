@@ -1,0 +1,81 @@
+marketplace,slug,name,referralRatePct,tierThresholdUsd,rateAboveTierPct,fixedFeeUsd,typicalPriceUsd,rateSummary,calculatorUrl
+Amazon,apparel-clothing-fee-calculator,Apparel & Clothing,0.17,15,0.17,0,40,"5% for items <=$15, 17% for items >$15",https://feeflowcalculator.com/amazon/apparel-clothing-fee-calculator
+Amazon,computers-laptops-fee-calculator,Computers & Laptops,0.08,,,0,650,8.00%,https://feeflowcalculator.com/amazon/computers-laptops-fee-calculator
+Amazon,consumer-electronics-fee-calculator,Consumer Electronics,0.08,,,0,150,8.00%,https://feeflowcalculator.com/amazon/consumer-electronics-fee-calculator
+Amazon,beauty-health-fee-calculator,Beauty & Health,0.08,10,0.15,0,28,"8% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/amazon/beauty-health-fee-calculator
+Amazon,grocery-gourmet-food-fee-calculator,Grocery & Gourmet Food,0.08,15,0.15,0,32,"8% for items <=$15, 15% for items >$15",https://feeflowcalculator.com/amazon/grocery-gourmet-food-fee-calculator
+Amazon,baby-products-fee-calculator,Baby Products (Excl. Apparel),0.08,10,0.15,0,45,"8% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/amazon/baby-products-fee-calculator
+Amazon,books-textbooks-fee-calculator,Books & Textbooks,0.15,,,1.8,35,15% + $1.80 Closing Fee,https://feeflowcalculator.com/amazon/books-textbooks-fee-calculator
+Amazon,video-games-consoles-fee-calculator,Video Games & Consoles,0.08,,,0,250,"8% for consoles, 15% for video games",https://feeflowcalculator.com/amazon/video-games-consoles-fee-calculator
+Amazon,home-kitchen-fee-calculator,Home & Kitchen,0.15,,,0,55,15.00%,https://feeflowcalculator.com/amazon/home-kitchen-fee-calculator
+Amazon,kitchen-appliances-fee-calculator,Kitchen Appliances (Small),0.15,300,0.08,0,180,"15% on first $300, 8% thereafter",https://feeflowcalculator.com/amazon/kitchen-appliances-fee-calculator
+Amazon,pet-supplies-fee-calculator,Pet Supplies,0.15,,,0,42,15.00%,https://feeflowcalculator.com/amazon/pet-supplies-fee-calculator
+Amazon,automotive-parts-fee-calculator,Automotive Parts & Accessories,0.12,,,0,90,12.00%,https://feeflowcalculator.com/amazon/automotive-parts-fee-calculator
+Amazon,sports-outdoors-fee-calculator,Sports & Outdoors,0.15,,,0,75,15.00%,https://feeflowcalculator.com/amazon/sports-outdoors-fee-calculator
+Amazon,tools-home-improvement-fee-calculator,Tools & Home Improvement,0.15,,,0,85,15.00%,https://feeflowcalculator.com/amazon/tools-home-improvement-fee-calculator
+Amazon,toys-games-fee-calculator,Toys & Games,0.15,,,0,35,15.00%,https://feeflowcalculator.com/amazon/toys-games-fee-calculator
+Amazon,jewelry-fine-fashion-fee-calculator,Jewelry (Fine & Fashion),0.2,250,0.05,0,350,"20% on first $250, 5% thereafter",https://feeflowcalculator.com/amazon/jewelry-fine-fashion-fee-calculator
+Amazon,watches-luxury-fee-calculator,Watches,0.16,1500,0.03,0,650,"16% on first $1,500, 3% thereafter",https://feeflowcalculator.com/amazon/watches-luxury-fee-calculator
+Amazon,shoes-handbags-fee-calculator,"Shoes, Handbags & Sunglasses",0.15,,,0,85,15.00%,https://feeflowcalculator.com/amazon/shoes-handbags-fee-calculator
+Amazon,luggage-travel-gear-fee-calculator,Luggage & Travel Gear,0.15,,,0,120,15.00%,https://feeflowcalculator.com/amazon/luggage-travel-gear-fee-calculator
+Amazon,musical-instruments-fee-calculator,Musical Instruments & AV,0.15,,,0,220,15.00%,https://feeflowcalculator.com/amazon/musical-instruments-fee-calculator
+Amazon,office-products-fee-calculator,Office Products,0.15,,,0,48,15.00%,https://feeflowcalculator.com/amazon/office-products-fee-calculator
+Amazon,industrial-scientific-fee-calculator,Industrial & Scientific,0.12,,,0,140,12.00%,https://feeflowcalculator.com/amazon/industrial-scientific-fee-calculator
+Amazon,furniture-home-decor-fee-calculator,Furniture & Home Decor,0.15,200,0.1,0,320,"15% on first $200, 10% thereafter",https://feeflowcalculator.com/amazon/furniture-home-decor-fee-calculator
+Amazon,mattresses-fee-calculator,Mattresses,0.15,,,0,450,15.00%,https://feeflowcalculator.com/amazon/mattresses-fee-calculator
+Amazon,outdoor-power-equipment-fee-calculator,Outdoor Power Equipment,0.15,,,0,280,15.00%,https://feeflowcalculator.com/amazon/outdoor-power-equipment-fee-calculator
+Amazon,tires-automotive-fee-calculator,Automotive Tires,0.1,,,0,380,10.00%,https://feeflowcalculator.com/amazon/tires-automotive-fee-calculator
+Amazon,compact-appliances-fee-calculator,Compact Appliances,0.15,,,0,190,15.00%,https://feeflowcalculator.com/amazon/compact-appliances-fee-calculator
+Amazon,base-device-accessories-fee-calculator,Device Accessories,0.45,10,0.15,0,9.99,"45% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/amazon/base-device-accessories-fee-calculator
+Amazon,everything-else-category-fee-calculator,Everything Else Category,0.15,,,0,50,15.00%,https://feeflowcalculator.com/amazon/everything-else-category-fee-calculator
+Amazon,handmade-artisan-fee-calculator,Amazon Handmade,0.15,,,0,45,15.00%,https://feeflowcalculator.com/amazon/handmade-artisan-fee-calculator
+eBay,sneakers-athletic-shoes-fee-calculator,Sneakers & Athletic Shoes,0.1325,150,0.08,0.3,220,"8% on $150+, 13.25% under $150 (+ 30¢)",https://feeflowcalculator.com/ebay/sneakers-athletic-shoes-fee-calculator
+eBay,watches-luxury-timepieces-fee-calculator,Luxury Watches & Timepieces,0.125,1000,0.065,0.3,2500,"12.5% up to $1k, 6.5% up to $7.5k, 3% thereafter",https://feeflowcalculator.com/ebay/watches-luxury-timepieces-fee-calculator
+eBay,guitars-bass-instruments-fee-calculator,Guitars & Basses,0.0635,,,0.3,1200,6.35% (Capped at $350 max fee) + 30¢,https://feeflowcalculator.com/ebay/guitars-bass-instruments-fee-calculator
+eBay,trading-cards-ccg-fee-calculator,Trading Cards & CCG,0.1325,7500,0.0235,0.3,85,"13.25% up to $7,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/trading-cards-ccg-fee-calculator
+eBay,bullion-coins-currency-fee-calculator,"Bullion, Coins & Currency",0.1325,7500,0.07,0.3,1800,"13.25% up to $7,500, 7.00% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/bullion-coins-currency-fee-calculator
+eBay,jewelry-fine-diamonds-fee-calculator,Fine Jewelry & Diamonds,0.15,1000,0.09,0.3,850,"15% up to $1k, 9% up to $7.5k, 3% thereafter",https://feeflowcalculator.com/ebay/jewelry-fine-diamonds-fee-calculator
+eBay,heavy-equipment-commercial-fee-calculator,Heavy Equipment & Commercial Vehicles,0.03,,,0.3,15000,3.00% (Capped at $500 max fee) + 30¢,https://feeflowcalculator.com/ebay/heavy-equipment-commercial-fee-calculator
+eBay,women-clothing-handbags-fee-calculator,Women's Bags & Handbags,0.15,2000,0.09,0.3,350,"15% on first $2,000, 9% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/women-clothing-handbags-fee-calculator
+eBay,men-clothing-streetwear-fee-calculator,Men's Clothing & Streetwear,0.1325,,,0.3,65,13.25% + $0.30,https://feeflowcalculator.com/ebay/men-clothing-streetwear-fee-calculator
+eBay,cell-phones-smartphones-fee-calculator,Cell Phones & Smartphones,0.09,2500,0.0235,0.3,450,"9.00% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/cell-phones-smartphones-fee-calculator
+eBay,computers-tablets-fee-calculator,"Computers, Tablets & Hardware",0.09,2500,0.0235,0.3,550,"9.00% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/computers-tablets-fee-calculator
+eBay,video-game-consoles-fee-calculator,Video Game Consoles,0.09,2500,0.0235,0.3,380,"9.00% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/video-game-consoles-fee-calculator
+eBay,cameras-photo-gear-fee-calculator,Cameras & Photo Gear,0.09,2500,0.0235,0.3,650,"9.00% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/cameras-photo-gear-fee-calculator
+eBay,auto-parts-accessories-fee-calculator,Auto Parts & Accessories,0.1325,1000,0.09,0.3,110,"13.25% up to $1,000, 9% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/auto-parts-accessories-fee-calculator
+eBay,tires-wheels-fee-calculator,Tires & Wheels,0.115,1000,0.09,0.3,420,"11.50% up to $1,000, 9% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/tires-wheels-fee-calculator
+eBay,books-magazines-comics-fee-calculator,"Books, Comics & Magazines",0.1495,,,0.3,28,14.95% + $0.30,https://feeflowcalculator.com/ebay/books-magazines-comics-fee-calculator
+eBay,music-vinyl-cds-fee-calculator,"Music, Vinyl Records & CDs",0.1495,,,0.3,35,14.95% + $0.30,https://feeflowcalculator.com/ebay/music-vinyl-cds-fee-calculator
+eBay,movies-dvds-blu-ray-fee-calculator,"Movies, DVDs & 4K Blu-ray",0.1495,,,0.3,24,14.95% + $0.30,https://feeflowcalculator.com/ebay/movies-dvds-blu-ray-fee-calculator
+eBay,toys-hobbies-models-fee-calculator,"Toys, Hobbies & Diecast Models",0.1325,,,0.3,45,13.25% + $0.30,https://feeflowcalculator.com/ebay/toys-hobbies-models-fee-calculator
+eBay,home-garden-tools-fee-calculator,Home & Garden Equipment,0.1325,2500,0.0235,0.3,85,"13.25% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/home-garden-tools-fee-calculator
+eBay,sporting-goods-fitness-fee-calculator,Sporting Goods & Fitness Gear,0.1325,7500,0.0235,0.3,95,"13.25% up to $7,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/sporting-goods-fitness-fee-calculator
+eBay,business-industrial-fee-calculator,Business & Industrial Equipment,0.1325,2500,0.0235,0.3,350,"13.25% up to $2,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/business-industrial-fee-calculator
+eBay,health-beauty-perfume-fee-calculator,"Health & Beauty, Fragrances",0.1325,,,0.3,55,13.25% + $0.30,https://feeflowcalculator.com/ebay/health-beauty-perfume-fee-calculator
+eBay,pottery-glass-antiques-fee-calculator,"Pottery, Glass & Antiques",0.1325,,,0.3,65,13.25% + $0.30,https://feeflowcalculator.com/ebay/pottery-glass-antiques-fee-calculator
+eBay,art-prints-paintings-fee-calculator,"Art, Prints & Original Paintings",0.1325,7500,0.0235,0.3,220,"13.25% up to $7,500, 2.35% thereafter (+ 30¢)",https://feeflowcalculator.com/ebay/art-prints-paintings-fee-calculator
+Walmart,apparel-accessories-fee-calculator,Apparel & Accessories,0.15,,,0,45,15.00%,https://feeflowcalculator.com/walmart/apparel-accessories-fee-calculator
+Walmart,consumer-electronics-fee-calculator,Consumer Electronics,0.15,100,0.08,0,250,"15% on first $100, 8% thereafter",https://feeflowcalculator.com/walmart/consumer-electronics-fee-calculator
+Walmart,cell-phones-fee-calculator,Cell Phones & Unlocked Devices,0.08,,,0,450,8.00%,https://feeflowcalculator.com/walmart/cell-phones-fee-calculator
+Walmart,home-garden-fee-calculator,Home & Garden,0.15,,,0,85,15.00%,https://feeflowcalculator.com/walmart/home-garden-fee-calculator
+Walmart,beauty-personal-care-fee-calculator,Beauty & Personal Care,0.08,10,0.15,0,28,"8% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/walmart/beauty-personal-care-fee-calculator
+Walmart,grocery-food-fee-calculator,Grocery & Gourmet Food,0.08,10,0.15,0,35,"8% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/walmart/grocery-food-fee-calculator
+Walmart,automotive-powersports-fee-calculator,Automotive & Powersports,0.12,,,0,120,12.00%,https://feeflowcalculator.com/walmart/automotive-powersports-fee-calculator
+Walmart,baby-products-fee-calculator,Baby Products,0.08,10,0.15,0,65,"8% for items <=$10, 15% for items >$10",https://feeflowcalculator.com/walmart/baby-products-fee-calculator
+Walmart,books-fee-calculator,Books & Media,0.15,,,0,22,15.00%,https://feeflowcalculator.com/walmart/books-fee-calculator
+Walmart,cameras-optics-fee-calculator,Cameras & Optics,0.08,,,0,650,8.00%,https://feeflowcalculator.com/walmart/cameras-optics-fee-calculator
+Walmart,musical-instruments-fee-calculator,Musical Instruments,0.12,,,0,320,12.00%,https://feeflowcalculator.com/walmart/musical-instruments-fee-calculator
+Walmart,office-supplies-fee-calculator,Office Supplies,0.15,,,0,42,15.00%,https://feeflowcalculator.com/walmart/office-supplies-fee-calculator
+Walmart,pet-supplies-fee-calculator,Pet Supplies,0.15,,,0,55,15.00%,https://feeflowcalculator.com/walmart/pet-supplies-fee-calculator
+Walmart,sporting-goods-fee-calculator,Sporting Goods,0.15,,,0,95,15.00%,https://feeflowcalculator.com/walmart/sporting-goods-fee-calculator
+Walmart,toys-games-fee-calculator,Toys & Games,0.15,,,0,38,15.00%,https://feeflowcalculator.com/walmart/toys-games-fee-calculator
+Walmart,video-games-hardware-fee-calculator,Video Game Consoles & Hardware,0.08,,,0,499,8.00%,https://feeflowcalculator.com/walmart/video-games-hardware-fee-calculator
+Walmart,fine-jewelry-fee-calculator,Fine Jewelry,0.2,,,0,350,20.00%,https://feeflowcalculator.com/walmart/fine-jewelry-fee-calculator
+Walmart,watches-fee-calculator,Watches,0.15,1500,0.03,0,750,"15% up to $1,500, 3% thereafter",https://feeflowcalculator.com/walmart/watches-fee-calculator
+Walmart,tires-wheels-fee-calculator,Tires & Wheels,0.1,,,0,480,10.00%,https://feeflowcalculator.com/walmart/tires-wheels-fee-calculator
+Walmart,major-appliances-fee-calculator,Major Appliances,0.08,,,0,850,8.00%,https://feeflowcalculator.com/walmart/major-appliances-fee-calculator
+Walmart,plumbing-hvac-fee-calculator,"Plumbing, Heating & Cooling",0.12,,,0,180,12.00%,https://feeflowcalculator.com/walmart/plumbing-hvac-fee-calculator
+Walmart,industrial-scientific-fee-calculator,Industrial & Scientific,0.12,,,0,160,12.00%,https://feeflowcalculator.com/walmart/industrial-scientific-fee-calculator
+Walmart,shoes-footwear-fee-calculator,Shoes & Footwear,0.15,,,0,75,15.00%,https://feeflowcalculator.com/walmart/shoes-footwear-fee-calculator
+Walmart,handbags-luggage-fee-calculator,Handbags & Luggage,0.15,,,0,110,15.00%,https://feeflowcalculator.com/walmart/handbags-luggage-fee-calculator
+Walmart,sunglasses-eyewear-fee-calculator,Sunglasses & Eyewear,0.15,,,0,65,15.00%,https://feeflowcalculator.com/walmart/sunglasses-eyewear-fee-calculator

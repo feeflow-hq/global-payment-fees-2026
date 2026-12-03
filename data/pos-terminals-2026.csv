@@ -1,0 +1,50 @@
+provider,countryId,iso2,countryName,currency,inPersonRatePct,inPersonFixedLocal,onlineRatePct,onlineFixedLocal,monthlySoftwareFeeLocal,calculatorUrl
+Square,us,US,United States,USD,0.026,0.1,0.029,0.3,0,https://feeflowcalculator.com/square/us
+Square,ca,CA,Canada,CAD,0.0265,0,0.029,0.3,0,https://feeflowcalculator.com/square/ca
+Square,au,AU,Australia,AUD,0.019,0,0.022,0,0,https://feeflowcalculator.com/square/au
+Square,uk,GB,United Kingdom,GBP,0.0175,0,0.025,0,0,https://feeflowcalculator.com/square/uk
+Square,jp,JP,Japan,JPY,0.0325,0,0.036,0,0,https://feeflowcalculator.com/square/jp
+Square,ie,IE,Ireland,EUR,0.0175,0,0.025,0,0,https://feeflowcalculator.com/square/ie
+Square,es,ES,Spain,EUR,0.018,0,0.025,0,0,https://feeflowcalculator.com/square/es
+Square,fr,FR,France,EUR,0.018,0,0.025,0,0,https://feeflowcalculator.com/square/fr
+PayPal Zettle,us,US,United States,USD,0.0229,0.09,0.0299,0.49,0,https://feeflowcalculator.com/zettle/us
+PayPal Zettle,uk,GB,United Kingdom,GBP,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/uk
+PayPal Zettle,de,DE,Germany,EUR,0.0095,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/de
+PayPal Zettle,fr,FR,France,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/fr
+PayPal Zettle,it,IT,Italy,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/it
+PayPal Zettle,es,ES,Spain,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/es
+PayPal Zettle,nl,NL,Netherlands,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/zettle/nl
+PayPal Zettle,se,SE,Sweden,SEK,0.0185,0,0.025,2,0,https://feeflowcalculator.com/zettle/se
+PayPal Zettle,br,BR,Brazil,BRL,0.0199,0,0.031,0.5,0,https://feeflowcalculator.com/zettle/br
+PayPal Zettle,mx,MX,Mexico,MXN,0.035,0,0.035,4,0,https://feeflowcalculator.com/zettle/mx
+SumUp,us,US,United States,USD,0.026,0.1,0.035,0.15,0,https://feeflowcalculator.com/sumup/us
+SumUp,uk,GB,United Kingdom,GBP,0.0169,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/uk
+SumUp,de,DE,Germany,EUR,0.009,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/de
+SumUp,fr,FR,France,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/fr
+SumUp,it,IT,Italy,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/it
+SumUp,es,ES,Spain,EUR,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/es
+SumUp,au,AU,Australia,AUD,0.0175,0,0.025,0.2,0,https://feeflowcalculator.com/sumup/au
+SumUp,br,BR,Brazil,BRL,0.0125,0,0.031,0,0,https://feeflowcalculator.com/sumup/br
+Lightspeed POS,us,US,United States,USD,0.026,0.1,0.029,0.3,89,https://feeflowcalculator.com/lightspeed/us
+Lightspeed POS,uk,GB,United Kingdom,GBP,0.015,0.2,0.019,0.2,69,https://feeflowcalculator.com/lightspeed/uk
+Lightspeed POS,ca,CA,Canada,CAD,0.026,0.1,0.029,0.3,119,https://feeflowcalculator.com/lightspeed/ca
+Lightspeed POS,au,AU,Australia,AUD,0.016,0.1,0.022,0.2,99,https://feeflowcalculator.com/lightspeed/au
+Lightspeed POS,nz,NZ,New Zealand,NZD,0.0175,0.1,0.025,0.2,115,https://feeflowcalculator.com/lightspeed/nz
+Lightspeed POS,de,DE,Germany,EUR,0.014,0.15,0.019,0.2,79,https://feeflowcalculator.com/lightspeed/de
+Lightspeed POS,nl,NL,Netherlands,EUR,0.014,0.15,0.019,0.2,79,https://feeflowcalculator.com/lightspeed/nl
+Lightspeed POS,fr,FR,France,EUR,0.014,0.15,0.019,0.2,79,https://feeflowcalculator.com/lightspeed/fr
+Clover POS,us,US,United States,USD,0.023,0.1,0.035,0.1,49.95,https://feeflowcalculator.com/clover/us
+Clover POS,uk,GB,United Kingdom,GBP,0.0135,0.1,0.022,0.15,25,https://feeflowcalculator.com/clover/uk
+Clover POS,ca,CA,Canada,CAD,0.023,0.1,0.035,0.1,65,https://feeflowcalculator.com/clover/ca
+Clover POS,ie,IE,Ireland,EUR,0.013,0.1,0.021,0.15,29,https://feeflowcalculator.com/clover/ie
+Clover POS,de,DE,Germany,EUR,0.0125,0.08,0.021,0.15,29,https://feeflowcalculator.com/clover/de
+Clover POS,at,AT,Austria,EUR,0.013,0.1,0.021,0.15,29,https://feeflowcalculator.com/clover/at
+Clover POS,nl,NL,Netherlands,EUR,0.012,0.08,0.021,0.15,29,https://feeflowcalculator.com/clover/nl
+Toast POS,us,US,United States,USD,0.0249,0.15,0.0299,0.15,69,https://feeflowcalculator.com/toast/us
+Toast POS,uk,GB,United Kingdom,GBP,0.0145,0.2,0.0199,0.2,50,https://feeflowcalculator.com/toast/uk
+Toast POS,ca,CA,Canada,CAD,0.0249,0.15,0.0299,0.15,89,https://feeflowcalculator.com/toast/ca
+Toast POS,ie,IE,Ireland,EUR,0.014,0.15,0.019,0.15,59,https://feeflowcalculator.com/toast/ie
+Eventbrite,uk,GB,United Kingdom,GBP,0.02,0,0.055,0.49,0,https://feeflowcalculator.com/eventbrite-fee-calculator
+Eventbrite,ca,CA,Canada,CAD,0.029,0,0.066,1.79,0,https://feeflowcalculator.com/eventbrite-fee-calculator
+Eventbrite,au,AU,Australia,AUD,0.02,0,0.057,1.19,0,https://feeflowcalculator.com/eventbrite-fee-calculator
+Eventbrite,eu,EU,European Union (Eurozone),EUR,0.02,0,0.055,0.99,0,https://feeflowcalculator.com/eventbrite-fee-calculator

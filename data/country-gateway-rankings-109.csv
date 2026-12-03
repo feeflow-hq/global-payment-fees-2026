@@ -1,0 +1,110 @@
+countryCode,iso2,countryName,currency,currencySymbol,gatewayName,ratePct,fixedFeeLocal,feeCapLocal,settlementNote,calculatorUrl
+US,US,United States,USD,$,ACH Direct Debit (Stripe),0.008,0,5,,https://feeflowcalculator.com/US
+US,US,United States,USD,$,Stripe Credit Cards,0.029,0.3,,,https://feeflowcalculator.com/US
+US,US,United States,USD,$,Square Online,0.029,0.3,,,https://feeflowcalculator.com/US
+US,US,United States,USD,$,PayPal Commercial,0.0349,0.49,,,https://feeflowcalculator.com/US
+UK,UK,United Kingdom,GBP,£,GoCardless Direct Debit,0.01,0.2,4,,https://feeflowcalculator.com/UK
+UK,UK,United Kingdom,GBP,£,Stripe UK (Domestic),0.015,0.2,,,https://feeflowcalculator.com/UK
+UK,UK,United Kingdom,GBP,£,Square UK,0.025,0,,,https://feeflowcalculator.com/UK
+UK,UK,United Kingdom,GBP,£,PayPal UK,0.029,0.3,,,https://feeflowcalculator.com/UK
+IN,IN,India,INR,₹,UPI Direct (P2M),0,0,,,https://feeflowcalculator.com/IN
+IN,IN,India,INR,₹,Cashfree Payments,0.019,0,,,https://feeflowcalculator.com/IN
+IN,IN,India,INR,₹,Razorpay India,0.02,0,,,https://feeflowcalculator.com/IN
+IN,IN,India,INR,₹,Stripe India,0.02,0,,,https://feeflowcalculator.com/IN
+IN,IN,India,INR,₹,PayPal India (Cross-Border),0.044,3,,,https://feeflowcalculator.com/IN
+SA,SA,Saudi Arabia,SAR,SAR ,Mada Debit (Saudi Central Bank Rail),0.008,1,40,,https://feeflowcalculator.com/cheapest-payment-gateway
+SA,SA,Saudi Arabia,SAR,SAR ,PayTabs Saudi Arabia,0.027,1,,,https://feeflowcalculator.com/cheapest-payment-gateway
+SA,SA,Saudi Arabia,SAR,SAR ,Stripe Saudi Arabia,0.029,1,,,https://feeflowcalculator.com/cheapest-payment-gateway
+SA,SA,Saudi Arabia,SAR,SAR ,PayPal Saudi Arabia,0.049,0,,,https://feeflowcalculator.com/cheapest-payment-gateway
+BR,BR,Brazil,BRL,R$ ,Pix Banco Central do Brasil,0,0,,,https://feeflowcalculator.com/BR
+BR,BR,Brazil,BRL,R$ ,Mercado Pago (Pix / Boleto),0.0099,0,,,https://feeflowcalculator.com/BR
+BR,BR,Brazil,BRL,R$ ,Boleto Bancário (Stripe/MP),0,3.45,,,https://feeflowcalculator.com/BR
+BR,BR,Brazil,BRL,R$ ,Stripe Brazil,0.0399,0.39,,,https://feeflowcalculator.com/BR
+BR,BR,Brazil,BRL,R$ ,PayPal Brazil,0.0479,0.6,,,https://feeflowcalculator.com/BR
+CA,CA,Canada,CAD,CA$ ,Interac e-Transfer for Business,0,1.5,,,https://feeflowcalculator.com/CA
+CA,CA,Canada,CAD,CA$ ,Stripe Canada,0.029,0.3,,,https://feeflowcalculator.com/CA
+CA,CA,Canada,CAD,CA$ ,Square Canada,0.029,0.3,,,https://feeflowcalculator.com/CA
+CA,CA,Canada,CAD,CA$ ,PayPal Canada,0.029,0.3,,,https://feeflowcalculator.com/CA
+DE,DE,Germany,EUR,€,SEPA Direct Debit (Stripe/Mollie),0.008,0.25,5,,https://feeflowcalculator.com/DE
+DE,DE,Germany,EUR,€,Giropay / Sofort Online Banking,0.014,0.25,,,https://feeflowcalculator.com/DE
+DE,DE,Germany,EUR,€,Stripe Germany (EEA Cards),0.015,0.25,,,https://feeflowcalculator.com/DE
+DE,DE,Germany,EUR,€,PayPal Germany,0.029,0.35,,,https://feeflowcalculator.com/DE
+NL,NL,Netherlands,EUR,€,iDEAL National Rail (via Mollie/Stripe),0,0.29,,,https://feeflowcalculator.com/NL
+NL,NL,Netherlands,EUR,€,Mollie Payments (Cards),0.012,0.25,,,https://feeflowcalculator.com/NL
+NL,NL,Netherlands,EUR,€,Stripe Netherlands,0.015,0.25,,,https://feeflowcalculator.com/NL
+NL,NL,Netherlands,EUR,€,PayPal Netherlands,0.029,0.35,,,https://feeflowcalculator.com/NL
+MX,MX,Mexico,MXN,MX$ ,SPEI Interbank Transfer (Banxico Rail),0,8,,,https://feeflowcalculator.com/MX
+MX,MX,Mexico,MXN,MX$ ,Conekta Mexico,0.029,2.5,,,https://feeflowcalculator.com/MX
+MX,MX,Mexico,MXN,MX$ ,Mercado Pago Mexico,0.0319,4,,,https://feeflowcalculator.com/MX
+MX,MX,Mexico,MXN,MX$ ,Stripe Mexico,0.036,3,,,https://feeflowcalculator.com/MX
+MX,MX,Mexico,MXN,MX$ ,PayPal Mexico,0.0395,4,,,https://feeflowcalculator.com/MX
+KE,KE,Kenya,KES,KSh ,Safaricom M-PESA Buy Goods Till,0.0055,0,200,,https://feeflowcalculator.com/cheapest-payment-gateway
+KE,KE,Kenya,KES,KSh ,Paystack Kenya,0.029,0,,,https://feeflowcalculator.com/cheapest-payment-gateway
+KE,KE,Kenya,KES,KSh ,Pesapal Kenya,0.035,0,,,https://feeflowcalculator.com/cheapest-payment-gateway
+KE,KE,Kenya,KES,KSh ,PayPal Kenya (via Equity Bank),0.044,39,,,https://feeflowcalculator.com/cheapest-payment-gateway
+NG,NG,Nigeria,NGN,₦,Moniepoint POS & Transfers,0.005,0,100,,https://feeflowcalculator.com/cheapest-payment-gateway
+NG,NG,Nigeria,NGN,₦,Paystack Nigeria (Local),0.015,100,2000,,https://feeflowcalculator.com/cheapest-payment-gateway
+NG,NG,Nigeria,NGN,₦,Flutterwave Nigeria,0.014,0,2000,,https://feeflowcalculator.com/cheapest-payment-gateway
+NG,NG,Nigeria,NGN,₦,PayPal Nigeria,0.044,0.3,,,https://feeflowcalculator.com/cheapest-payment-gateway
+AU,AU,Australia,AUD,A$ ,BECS Direct Debit (Stripe),0.01,0.3,5,,https://feeflowcalculator.com/AU
+AU,AU,Australia,AUD,A$ ,Stripe Australia (Domestic),0.017,0.3,,,https://feeflowcalculator.com/AU
+AU,AU,Australia,AUD,A$ ,Square Australia,0.022,0,,,https://feeflowcalculator.com/AU
+AU,AU,Australia,AUD,A$ ,PayPal Australia,0.026,0.3,,,https://feeflowcalculator.com/AU
+CH,CH,Switzerland,CHF,CHF ,TWINT National App,0.013,0.3,,,https://feeflowcalculator.com/CH
+CH,CH,Switzerland,CHF,CHF ,PostFinance Pay,0.015,0.3,,,https://feeflowcalculator.com/CH
+CH,CH,Switzerland,CHF,CHF ,Stripe Switzerland,0.015,0.3,,,https://feeflowcalculator.com/CH
+CH,CH,Switzerland,CHF,CHF ,PayPal Switzerland,0.034,0.55,,,https://feeflowcalculator.com/CH
+ES,ES,Spain,EUR,€,Bizum Instant Transfer,0.014,0.2,,,https://feeflowcalculator.com/ES
+ES,ES,Spain,EUR,€,Stripe Spain (EEA Cards),0.015,0.25,,,https://feeflowcalculator.com/ES
+ES,ES,Spain,EUR,€,Square Spain,0.025,0,,,https://feeflowcalculator.com/ES
+ES,ES,Spain,EUR,€,PayPal Spain,0.029,0.35,,,https://feeflowcalculator.com/ES
+PT,PT,Portugal,EUR,€,MB WAY (SIBS Rail),0.014,0.2,,,https://feeflowcalculator.com/PT
+PT,PT,Portugal,EUR,€,Multibanco Reference,0.016,0.24,,,https://feeflowcalculator.com/PT
+PT,PT,Portugal,EUR,€,Stripe Portugal,0.015,0.25,,,https://feeflowcalculator.com/PT
+PT,PT,Portugal,EUR,€,PayPal Portugal,0.029,0.35,,,https://feeflowcalculator.com/PT
+KR,KR,South Korea,KRW,₩,KakaoPay (카카오페이),0.019,0,,,https://feeflowcalculator.com/cheapest-payment-gateway
+KR,KR,South Korea,KRW,₩,Toss Payments (토스),0.021,300,,,https://feeflowcalculator.com/cheapest-payment-gateway
+KR,KR,South Korea,KRW,₩,Naver Pay (네이버페이),0.022,0,,,https://feeflowcalculator.com/cheapest-payment-gateway
+KR,KR,South Korea,KRW,₩,PayPal South Korea,0.044,400,,,https://feeflowcalculator.com/cheapest-payment-gateway
+FR,FR,France,EUR,€,Carte Bancaire (CB Rail),0.012,0.15,,,https://feeflowcalculator.com/FR
+FR,FR,France,EUR,€,Stripe France,0.015,0.25,,,https://feeflowcalculator.com/FR
+FR,FR,France,EUR,€,Square France,0.025,0,,,https://feeflowcalculator.com/FR
+FR,FR,France,EUR,€,PayPal France,0.029,0.35,,,https://feeflowcalculator.com/FR
+IT,IT,Italy,EUR,€,Satispay Direct Bank App,0.01,0.2,,,https://feeflowcalculator.com/IT
+IT,IT,Italy,EUR,€,Stripe Italy,0.015,0.25,,,https://feeflowcalculator.com/IT
+IT,IT,Italy,EUR,€,PayPal Italy,0.029,0.35,,,https://feeflowcalculator.com/IT
+SE,SE,Sweden,SEK,kr ,Swish National Interbank Rail,0,2.5,,,https://feeflowcalculator.com/SE
+SE,SE,Sweden,SEK,kr ,Klarna Pay Now,0.0135,2,,,https://feeflowcalculator.com/SE
+SE,SE,Sweden,SEK,kr ,Stripe Sweden,0.015,1.8,,,https://feeflowcalculator.com/SE
+SE,SE,Sweden,SEK,kr ,PayPal Sweden,0.0325,3.25,,,https://feeflowcalculator.com/SE
+NO,NO,Norway,NOK,kr ,Vipps MobilePay,0.0249,1,,,https://feeflowcalculator.com/NO
+NO,NO,Norway,NOK,kr ,Stripe Norway,0.024,2,,,https://feeflowcalculator.com/NO
+NO,NO,Norway,NOK,kr ,PayPal Norway,0.034,2.8,,,https://feeflowcalculator.com/NO
+DK,DK,Denmark,DKK,kr. ,MobilePay Denmark,0.0125,1,,,https://feeflowcalculator.com/DK
+DK,DK,Denmark,DKK,kr. ,Stripe Denmark,0.015,1.8,,,https://feeflowcalculator.com/DK
+DK,DK,Denmark,DKK,kr. ,PayPal Denmark,0.029,2.6,,,https://feeflowcalculator.com/DK
+PL,PL,Poland,PLN,zł ,BLIK (via Przelewy24),0.012,0.3,,,https://feeflowcalculator.com/PL
+PL,PL,Poland,PLN,zł ,Przelewy24 Bank Transfers,0.0125,0.3,,,https://feeflowcalculator.com/PL
+PL,PL,Poland,PLN,zł ,Stripe Poland,0.015,1,,,https://feeflowcalculator.com/PL
+PL,PL,Poland,PLN,zł ,PayPal Poland,0.029,1.35,,,https://feeflowcalculator.com/PL
+JP,JP,Japan,JPY,¥,PayPay (PayPay株式会社),0.0198,0,,,https://feeflowcalculator.com/JP
+JP,JP,Japan,JPY,¥,Square Japan,0.025,0,,,https://feeflowcalculator.com/JP
+JP,JP,Japan,JPY,¥,KOMOJU (Konbini Convenience),0.0275,0,,,https://feeflowcalculator.com/JP
+JP,JP,Japan,JPY,¥,Stripe Japan,0.036,0,,,https://feeflowcalculator.com/JP
+JP,JP,Japan,JPY,¥,PayPal Japan,0.036,40,,,https://feeflowcalculator.com/JP
+AE,AE,United Arab Emirates,AED,AED ,PayTabs UAE,0.0285,1,,,https://feeflowcalculator.com/AE
+AE,AE,United Arab Emirates,AED,AED ,Stripe UAE,0.029,1,,,https://feeflowcalculator.com/AE
+AE,AE,United Arab Emirates,AED,AED ,Amazon Payment Services (PayFort),0.028,1,,,https://feeflowcalculator.com/AE
+AE,AE,United Arab Emirates,AED,AED ,PayPal UAE,0.0349,0,,,https://feeflowcalculator.com/AE
+PH,PH,Philippines,PHP,₱,GCash (via PayMongo),0.0223,0,,,https://feeflowcalculator.com/PH
+PH,PH,Philippines,PHP,₱,Maya Business,0.02,0,,,https://feeflowcalculator.com/PH
+PH,PH,Philippines,PHP,₱,Stripe Philippines,0.035,15,,,https://feeflowcalculator.com/PH
+PH,PH,Philippines,PHP,₱,PayPal Philippines,0.039,15,,,https://feeflowcalculator.com/PH
+ID,ID,Indonesia,IDR,Rp ,QRIS National Rail (Xendit),0.007,0,,,https://feeflowcalculator.com/ID
+ID,ID,Indonesia,IDR,Rp ,Xendit Virtual Accounts,0,4500,,,https://feeflowcalculator.com/ID
+ID,ID,Indonesia,IDR,Rp ,Midtrans Cards,0.02,2200,,,https://feeflowcalculator.com/ID
+ID,ID,Indonesia,IDR,Rp ,PayPal Indonesia,0.044,4800,,,https://feeflowcalculator.com/ID
+ZA,ZA,South Africa,ZAR,R ,Ozow Instant EFT,0.015,0,10,,https://feeflowcalculator.com/ZA
+ZA,ZA,South Africa,ZAR,R ,Paystack South Africa,0.029,1,,,https://feeflowcalculator.com/ZA
+ZA,ZA,South Africa,ZAR,R ,PayFast South Africa,0.035,2,,,https://feeflowcalculator.com/ZA
+ZA,ZA,South Africa,ZAR,R ,PayPal South Africa (via FNB),0.049,5.5,,,https://feeflowcalculator.com/ZA

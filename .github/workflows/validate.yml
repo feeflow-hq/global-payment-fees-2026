@@ -1,0 +1,56 @@
+name: Validate FeeFlow Open Data
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-datasets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate JSON, CSV parity, and rate integrity
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+          const path = require('path');
+
+          const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+          if (!Array.isArray(manifest.artifacts) || manifest.artifacts.length !== 13) {
+            throw new Error(`Expected 13 artifacts in manifest.json, got ${manifest.artifacts?.length}`);
+          }
+
+          const numericRateKey = /(Rate|Pct|Spread|Fee|Threshold|exchangeRate|defaultAmount|typicalPrice)/i;
+          const stringOrNullable = /^(rateSummary|feeNote|tierThresholdUsd|rateAboveTierPct|feeCapLocal|capLocal)$/;
+
+          for (const art of manifest.artifacts) {
+            const jsonObj = JSON.parse(fs.readFileSync(art.jsonFile, 'utf8'));
+            if (!Array.isArray(jsonObj.rows) || jsonObj.rows.length !== art.rowCount) {
+              throw new Error(`${art.jsonFile}: rowCount mismatch (${jsonObj.rows?.length} vs ${art.rowCount})`);
+            }
+            for (let i = 0; i < jsonObj.rows.length; i++) {
+              const row = jsonObj.rows[i];
+              for (const [k, v] of Object.entries(row)) {
+                if (numericRateKey.test(k) && !stringOrNullable.test(k)) {
+                  if (v === undefined || v === null || typeof v !== 'number' || Number.isNaN(v)) {
+                    throw new Error(`${art.jsonFile} row[${i}].${k} invalid rate value: ${v}`);
+                  }
+                }
+              }
+            }
+            const csvLines = fs.readFileSync(art.csvFile, 'utf8').trim().split(/\r?\n/);
+            if (csvLines.length - 1 !== jsonObj.rows.length) {
+              throw new Error(`${art.csvFile}: CSV rows (${csvLines.length - 1}) != JSON rows (${jsonObj.rows.length})`);
+            }
+            console.log(`PASS ${art.id}: ${jsonObj.rows.length} rows`);
+          }
+          EOF
