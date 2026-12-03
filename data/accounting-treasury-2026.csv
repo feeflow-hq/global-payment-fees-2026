@@ -35,10 +35,10 @@ Wise Business,USD->AUD,USD,0.0042,0.58,0.032,Mid-market rate (Instant via NPP / 
 Wise Business,USD->PHP,USD,0.0059,1.25,0.042,Mid-market rate (Instant to GCash / Maya / BDO),https://feeflowcalculator.com/wise-business
 Wise Business,GBP->USD,GBP,0.0039,0.45,0.034,Mid-market rate (Same day (ACH FedNow)),https://feeflowcalculator.com/wise-business
 Wise Business,EUR->USD,EUR,0.0038,0.48,0.033,Mid-market rate (Same day (ACH Clearing)),https://feeflowcalculator.com/wise-business
-Revolut Business,Basic Plan ($0/mo),USD,0.006,0,5,Free FX allowance: $1000,https://feeflowcalculator.com/revolut-business
-Revolut Business,Grow Plan ($30/mo),USD,0.004,30,4,Free FX allowance: $10000,https://feeflowcalculator.com/revolut-business
-Revolut Business,Scale Plan ($119/mo),USD,0.004,119,3,Free FX allowance: $50000,https://feeflowcalculator.com/revolut-business
-Revolut Business,Enterprise ($499/mo),USD,0.002,499,2,Free FX allowance: $250000,https://feeflowcalculator.com/revolut-business
+Revolut Business,Basic Plan ($0/mo),USD,0.006,0,0.006,Free FX allowance: $1000; intl wire after free tier: $5,https://feeflowcalculator.com/revolut-business
+Revolut Business,Grow Plan ($30/mo),USD,0.004,30,0.004,Free FX allowance: $10000; intl wire after free tier: $4,https://feeflowcalculator.com/revolut-business
+Revolut Business,Scale Plan ($119/mo),USD,0.004,119,0.004,Free FX allowance: $50000; intl wire after free tier: $3,https://feeflowcalculator.com/revolut-business
+Revolut Business,Enterprise ($499/mo),USD,0.002,499,0.002,Free FX allowance: $250000; intl wire after free tier: $2,https://feeflowcalculator.com/revolut-business
 Airwallex Treasury,United States,USD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
 Airwallex Treasury,United Kingdom,GBP,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
 Airwallex Treasury,Eurozone,EUR,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex

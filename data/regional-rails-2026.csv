@@ -12,13 +12,13 @@ Razorpay,India,INR,Domestic Debit & Credit Cards (Visa / Mastercard / RuPay),0.0
 Razorpay,India,INR,Netbanking (58+ Major Indian Banks),0.02,0,,https://feeflowcalculator.com/razorpay
 Razorpay,India,INR,"Corporate Cards, Amex & Diners Club",0.03,0,,https://feeflowcalculator.com/razorpay
 Razorpay,India,INR,International Cards (Cross-Border),0.03,3,,https://feeflowcalculator.com/razorpay
-Paytm,India,INR,Standard UPI (QR / Soundbox / Bank P2M),0,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,"RuPay Credit Card on UPI (> ₹2,000)",0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,"Paytm Wallet / PPI on QR (> ₹2,000)",0.011,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,RuPay Domestic Debit Cards,0,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,Visa & Mastercard Credit / Debit Cards,0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,Netbanking (Major Indian Banks),0.0199,0,,https://feeflowcalculator.com/paytm-fee-calculator
-Paytm,India,INR,Corporate Cards & American Express,0.0299,0,,https://feeflowcalculator.com/paytm-fee-calculator
+Paytm,India,INR,Standard UPI (QR / Soundbox / Bank P2M),0,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,"RuPay Credit Card on UPI (> ₹2,000)",0.0199,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,"Paytm Wallet / PPI on QR (> ₹2,000)",0.011,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,RuPay Domestic Debit Cards,0,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,Visa & Mastercard Credit / Debit Cards,0.0199,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,Netbanking (Major Indian Banks),0.0199,0,,https://feeflowcalculator.com/paytm
+Paytm,India,INR,Corporate Cards & American Express,0.0299,0,,https://feeflowcalculator.com/paytm
 PayFast,South Africa,ZAR,Credit & Debit Cards (Visa / Mastercard),0.035,2,,https://feeflowcalculator.com/payfast
 PayFast,South Africa,ZAR,Instant EFT (Capitec Pay / Ozow / SiD),0.015,2,,https://feeflowcalculator.com/payfast
 PayFast,South Africa,ZAR,SnapScan / Zapper QR / Masterpass,0.035,2,,https://feeflowcalculator.com/payfast
@@ -65,20 +65,20 @@ Paystack,Nigeria,NGN,"Local Transactions (1.50% + ₦100 · Capped at ₦2,000)"
 Paystack,Ghana,GHS,Mobile Money & Local Cards (1.95%),0.0195,0,,https://feeflowcalculator.com/paystack/ghana
 Paystack,South Africa,ZAR,Local Debit & Credit Cards (2.90% + R1.00),0.029,1,,https://feeflowcalculator.com/paystack/south-africa
 Paystack,Kenya,KES,M-PESA & Local Cards (2.90%),0.029,0,,https://feeflowcalculator.com/paystack/kenya
-MENA (Saudi Arabia),Saudi Arabia,SAR,Mada Debit Network (0.80% · Capped at 40 SAR),0.008,0,40,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Saudi Arabia),Saudi Arabia,SAR,STC Pay / Telecom Wallet (1.75% + 1 SAR),0.0175,1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (United Arab Emirates),United Arab Emirates,AED,Stripe UAE Domestic Cards (2.90% + 1.00 AED),0.029,1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (United Arab Emirates),United Arab Emirates,AED,PayTabs / Amazon Payment Services (2.80% + 1.00 AED),0.028,1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Kuwait),Kuwait,KWD,KNET Debit Network (0.50% / Flat ~0.100 KWD),0.005,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Kuwait),Kuwait,KWD,MyFatoorah / Tap KNET (Flat 0.150 KWD),0,0.15,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Qatar),Qatar,QAR,QPay / QNB National Debit (1.50% + 1.00 QAR),0.015,1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Qatar),Qatar,QAR,Visa & Mastercard (2.50% + 1.00 QAR),0.025,1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Bahrain),Bahrain,BHD,BenefitPay / EFTS (0.50% / Flat ~0.100 BHD),0.005,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Bahrain),Bahrain,BHD,Visa & Mastercard (2.50% + 0.100 BHD),0.025,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Oman),Oman,OMR,OmanNet Debit Switch (1.25% · Flat ~0.050 OMR),0.0125,0.05,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Oman),Oman,OMR,Thawani Pay (2.25% + 0.100 OMR),0.0225,0.1,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Egypt),Egypt,EGP,Fawry Cash / Mobile Wallets (1.50% + 2.00 EGP),0.015,2,,https://feeflowcalculator.com/paytabs-fee-calculator
-MENA (Egypt),Egypt,EGP,Meeza National Debit Card (0.75% + 2.00 EGP),0.0075,2,,https://feeflowcalculator.com/paytabs-fee-calculator
+MENA (Saudi Arabia),Saudi Arabia,SAR,Mada Debit Network (0.80% · Capped at 40 SAR),0.008,0,40,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Saudi Arabia),Saudi Arabia,SAR,STC Pay / Telecom Wallet (1.75% + 1 SAR),0.0175,1,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (United Arab Emirates),United Arab Emirates,AED,Stripe UAE Domestic Cards (2.90% + 1.00 AED),0.029,1,,https://feeflowcalculator.com/ae
+MENA (United Arab Emirates),United Arab Emirates,AED,PayTabs / Amazon Payment Services (2.80% + 1.00 AED),0.028,1,,https://feeflowcalculator.com/ae
+MENA (Kuwait),Kuwait,KWD,KNET Debit Network (0.50% / Flat ~0.100 KWD),0.005,0.1,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Kuwait),Kuwait,KWD,MyFatoorah / Tap KNET (Flat 0.150 KWD),0,0.15,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Qatar),Qatar,QAR,QPay / QNB National Debit (1.50% + 1.00 QAR),0.015,1,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Qatar),Qatar,QAR,Visa & Mastercard (2.50% + 1.00 QAR),0.025,1,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Bahrain),Bahrain,BHD,BenefitPay / EFTS (0.50% / Flat ~0.100 BHD),0.005,0.1,,https://feeflowcalculator.com/benefit-bahrain-fee-calculator
+MENA (Bahrain),Bahrain,BHD,Visa & Mastercard (2.50% + 0.100 BHD),0.025,0.1,,https://feeflowcalculator.com/benefit-bahrain-fee-calculator
+MENA (Oman),Oman,OMR,OmanNet Debit Switch (1.25% · Flat ~0.050 OMR),0.0125,0.05,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Oman),Oman,OMR,Thawani Pay (2.25% + 0.100 OMR),0.0225,0.1,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Egypt),Egypt,EGP,Fawry Cash / Mobile Wallets (1.50% + 2.00 EGP),0.015,2,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
+MENA (Egypt),Egypt,EGP,Meeza National Debit Card (0.75% + 2.00 EGP),0.0075,2,,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
 Conekta,Mexico,MXN,OXXO Pay Cash (3.90% + $4.00 MXN + 16% IVA),0.039,4,,https://feeflowcalculator.com/conekta
 Conekta,Mexico,MXN,Credit & Debit Cards (2.90% + $2.50 MXN + 16% IVA),0.029,2.5,,https://feeflowcalculator.com/conekta
 Conekta,Mexico,MXN,SPEI Interbank Transfer (Flat $8.00 MXN + 16% IVA),0,8,,https://feeflowcalculator.com/conekta

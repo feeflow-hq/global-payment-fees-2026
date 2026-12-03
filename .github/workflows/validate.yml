@@ -45,6 +45,21 @@ jobs:
                     throw new Error(`${art.jsonFile} row[${i}].${k} invalid rate value: ${v}`);
                   }
                 }
+                if (art.layer === 'tier_a_dataset' && /Pct$/i.test(k) && v !== null) {
+                  if (typeof v !== 'number' || v < 0 || v > 1) {
+                    throw new Error(`${art.jsonFile} row[${i}].${k} out-of-bounds decimal Pct [0..1]: ${v}`);
+                  }
+                }
+              }
+              const link = row.calculatorUrl || row.url;
+              if (link) {
+                if (!link.startsWith('https://feeflowcalculator.com')) {
+                  throw new Error(`${art.jsonFile} row[${i}] invalid URL prefix: ${link}`);
+                }
+                const pathname = new URL(link).pathname;
+                if (/[A-Z]/.test(pathname)) {
+                  throw new Error(`${art.jsonFile} row[${i}] uppercase path in URL: ${link}`);
+                }
               }
             }
             const csvLines = fs.readFileSync(art.csvFile, 'utf8').trim().split(/\r?\n/);

@@ -17,7 +17,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/US"
+      "calculatorUrl": "https://feeflowcalculator.com/us"
     },
     {
       "countryCode": "US",
@@ -30,7 +30,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/US"
+      "calculatorUrl": "https://feeflowcalculator.com/us"
     },
     {
       "countryCode": "US",
@@ -43,7 +43,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/US"
+      "calculatorUrl": "https://feeflowcalculator.com/us"
     },
     {
       "countryCode": "US",
@@ -56,7 +56,7 @@
       "fixedFeeLocal": 0.49,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/US"
+      "calculatorUrl": "https://feeflowcalculator.com/us"
     },
     {
       "countryCode": "UK",
@@ -69,7 +69,7 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": 4,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/UK"
+      "calculatorUrl": "https://feeflowcalculator.com/uk"
     },
     {
       "countryCode": "UK",
@@ -82,7 +82,7 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/UK"
+      "calculatorUrl": "https://feeflowcalculator.com/uk"
     },
     {
       "countryCode": "UK",
@@ -95,7 +95,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/UK"
+      "calculatorUrl": "https://feeflowcalculator.com/uk"
     },
     {
       "countryCode": "UK",
@@ -108,7 +108,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/UK"
+      "calculatorUrl": "https://feeflowcalculator.com/uk"
     },
     {
       "countryCode": "IN",
@@ -121,7 +121,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IN"
+      "calculatorUrl": "https://feeflowcalculator.com/in"
     },
     {
       "countryCode": "IN",
@@ -134,7 +134,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IN"
+      "calculatorUrl": "https://feeflowcalculator.com/in"
     },
     {
       "countryCode": "IN",
@@ -147,7 +147,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IN"
+      "calculatorUrl": "https://feeflowcalculator.com/in"
     },
     {
       "countryCode": "IN",
@@ -160,7 +160,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IN"
+      "calculatorUrl": "https://feeflowcalculator.com/in"
     },
     {
       "countryCode": "IN",
@@ -173,7 +173,7 @@
       "fixedFeeLocal": 3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IN"
+      "calculatorUrl": "https://feeflowcalculator.com/in"
     },
     {
       "countryCode": "SA",
@@ -238,7 +238,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/BR"
+      "calculatorUrl": "https://feeflowcalculator.com/br"
     },
     {
       "countryCode": "BR",
@@ -251,7 +251,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/BR"
+      "calculatorUrl": "https://feeflowcalculator.com/br"
     },
     {
       "countryCode": "BR",
@@ -264,7 +264,7 @@
       "fixedFeeLocal": 3.45,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/BR"
+      "calculatorUrl": "https://feeflowcalculator.com/br"
     },
     {
       "countryCode": "BR",
@@ -277,7 +277,7 @@
       "fixedFeeLocal": 0.39,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/BR"
+      "calculatorUrl": "https://feeflowcalculator.com/br"
     },
     {
       "countryCode": "BR",
@@ -290,7 +290,7 @@
       "fixedFeeLocal": 0.6,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/BR"
+      "calculatorUrl": "https://feeflowcalculator.com/br"
     },
     {
       "countryCode": "CA",
@@ -303,7 +303,7 @@
       "fixedFeeLocal": 1.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CA"
+      "calculatorUrl": "https://feeflowcalculator.com/ca"
     },
     {
       "countryCode": "CA",
@@ -316,7 +316,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CA"
+      "calculatorUrl": "https://feeflowcalculator.com/ca"
     },
     {
       "countryCode": "CA",
@@ -329,7 +329,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CA"
+      "calculatorUrl": "https://feeflowcalculator.com/ca"
     },
     {
       "countryCode": "CA",
@@ -342,7 +342,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CA"
+      "calculatorUrl": "https://feeflowcalculator.com/ca"
     },
     {
       "countryCode": "DE",
@@ -355,7 +355,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DE"
+      "calculatorUrl": "https://feeflowcalculator.com/de"
     },
     {
       "countryCode": "DE",
@@ -368,7 +368,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DE"
+      "calculatorUrl": "https://feeflowcalculator.com/de"
     },
     {
       "countryCode": "DE",
@@ -381,7 +381,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DE"
+      "calculatorUrl": "https://feeflowcalculator.com/de"
     },
     {
       "countryCode": "DE",
@@ -394,7 +394,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DE"
+      "calculatorUrl": "https://feeflowcalculator.com/de"
     },
     {
       "countryCode": "NL",
@@ -407,7 +407,7 @@
       "fixedFeeLocal": 0.29,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NL"
+      "calculatorUrl": "https://feeflowcalculator.com/nl"
     },
     {
       "countryCode": "NL",
@@ -420,7 +420,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NL"
+      "calculatorUrl": "https://feeflowcalculator.com/nl"
     },
     {
       "countryCode": "NL",
@@ -433,7 +433,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NL"
+      "calculatorUrl": "https://feeflowcalculator.com/nl"
     },
     {
       "countryCode": "NL",
@@ -446,7 +446,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NL"
+      "calculatorUrl": "https://feeflowcalculator.com/nl"
     },
     {
       "countryCode": "MX",
@@ -459,7 +459,7 @@
       "fixedFeeLocal": 8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/MX"
+      "calculatorUrl": "https://feeflowcalculator.com/mx"
     },
     {
       "countryCode": "MX",
@@ -472,7 +472,7 @@
       "fixedFeeLocal": 2.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/MX"
+      "calculatorUrl": "https://feeflowcalculator.com/mx"
     },
     {
       "countryCode": "MX",
@@ -485,7 +485,7 @@
       "fixedFeeLocal": 4,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/MX"
+      "calculatorUrl": "https://feeflowcalculator.com/mx"
     },
     {
       "countryCode": "MX",
@@ -498,7 +498,7 @@
       "fixedFeeLocal": 3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/MX"
+      "calculatorUrl": "https://feeflowcalculator.com/mx"
     },
     {
       "countryCode": "MX",
@@ -511,7 +511,7 @@
       "fixedFeeLocal": 4,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/MX"
+      "calculatorUrl": "https://feeflowcalculator.com/mx"
     },
     {
       "countryCode": "KE",
@@ -628,7 +628,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AU"
+      "calculatorUrl": "https://feeflowcalculator.com/au"
     },
     {
       "countryCode": "AU",
@@ -641,7 +641,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AU"
+      "calculatorUrl": "https://feeflowcalculator.com/au"
     },
     {
       "countryCode": "AU",
@@ -654,7 +654,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AU"
+      "calculatorUrl": "https://feeflowcalculator.com/au"
     },
     {
       "countryCode": "AU",
@@ -667,7 +667,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AU"
+      "calculatorUrl": "https://feeflowcalculator.com/au"
     },
     {
       "countryCode": "CH",
@@ -680,7 +680,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CH"
+      "calculatorUrl": "https://feeflowcalculator.com/ch"
     },
     {
       "countryCode": "CH",
@@ -693,7 +693,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CH"
+      "calculatorUrl": "https://feeflowcalculator.com/ch"
     },
     {
       "countryCode": "CH",
@@ -706,7 +706,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CH"
+      "calculatorUrl": "https://feeflowcalculator.com/ch"
     },
     {
       "countryCode": "CH",
@@ -719,7 +719,7 @@
       "fixedFeeLocal": 0.55,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/CH"
+      "calculatorUrl": "https://feeflowcalculator.com/ch"
     },
     {
       "countryCode": "ES",
@@ -732,7 +732,7 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ES"
+      "calculatorUrl": "https://feeflowcalculator.com/es"
     },
     {
       "countryCode": "ES",
@@ -745,7 +745,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ES"
+      "calculatorUrl": "https://feeflowcalculator.com/es"
     },
     {
       "countryCode": "ES",
@@ -758,7 +758,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ES"
+      "calculatorUrl": "https://feeflowcalculator.com/es"
     },
     {
       "countryCode": "ES",
@@ -771,7 +771,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ES"
+      "calculatorUrl": "https://feeflowcalculator.com/es"
     },
     {
       "countryCode": "PT",
@@ -784,7 +784,7 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PT"
+      "calculatorUrl": "https://feeflowcalculator.com/pt"
     },
     {
       "countryCode": "PT",
@@ -797,7 +797,7 @@
       "fixedFeeLocal": 0.24,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PT"
+      "calculatorUrl": "https://feeflowcalculator.com/pt"
     },
     {
       "countryCode": "PT",
@@ -810,7 +810,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PT"
+      "calculatorUrl": "https://feeflowcalculator.com/pt"
     },
     {
       "countryCode": "PT",
@@ -823,7 +823,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PT"
+      "calculatorUrl": "https://feeflowcalculator.com/pt"
     },
     {
       "countryCode": "KR",
@@ -888,7 +888,7 @@
       "fixedFeeLocal": 0.15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/FR"
+      "calculatorUrl": "https://feeflowcalculator.com/fr"
     },
     {
       "countryCode": "FR",
@@ -901,7 +901,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/FR"
+      "calculatorUrl": "https://feeflowcalculator.com/fr"
     },
     {
       "countryCode": "FR",
@@ -914,7 +914,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/FR"
+      "calculatorUrl": "https://feeflowcalculator.com/fr"
     },
     {
       "countryCode": "FR",
@@ -927,7 +927,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/FR"
+      "calculatorUrl": "https://feeflowcalculator.com/fr"
     },
     {
       "countryCode": "IT",
@@ -940,7 +940,7 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IT"
+      "calculatorUrl": "https://feeflowcalculator.com/it"
     },
     {
       "countryCode": "IT",
@@ -953,7 +953,7 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IT"
+      "calculatorUrl": "https://feeflowcalculator.com/it"
     },
     {
       "countryCode": "IT",
@@ -966,7 +966,7 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/IT"
+      "calculatorUrl": "https://feeflowcalculator.com/it"
     },
     {
       "countryCode": "SE",
@@ -979,7 +979,7 @@
       "fixedFeeLocal": 2.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/SE"
+      "calculatorUrl": "https://feeflowcalculator.com/se"
     },
     {
       "countryCode": "SE",
@@ -992,7 +992,7 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/SE"
+      "calculatorUrl": "https://feeflowcalculator.com/se"
     },
     {
       "countryCode": "SE",
@@ -1005,7 +1005,7 @@
       "fixedFeeLocal": 1.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/SE"
+      "calculatorUrl": "https://feeflowcalculator.com/se"
     },
     {
       "countryCode": "SE",
@@ -1018,7 +1018,7 @@
       "fixedFeeLocal": 3.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/SE"
+      "calculatorUrl": "https://feeflowcalculator.com/se"
     },
     {
       "countryCode": "NO",
@@ -1031,7 +1031,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NO"
+      "calculatorUrl": "https://feeflowcalculator.com/no"
     },
     {
       "countryCode": "NO",
@@ -1044,7 +1044,7 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NO"
+      "calculatorUrl": "https://feeflowcalculator.com/no"
     },
     {
       "countryCode": "NO",
@@ -1057,7 +1057,7 @@
       "fixedFeeLocal": 2.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/NO"
+      "calculatorUrl": "https://feeflowcalculator.com/no"
     },
     {
       "countryCode": "DK",
@@ -1070,7 +1070,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DK"
+      "calculatorUrl": "https://feeflowcalculator.com/dk"
     },
     {
       "countryCode": "DK",
@@ -1083,7 +1083,7 @@
       "fixedFeeLocal": 1.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DK"
+      "calculatorUrl": "https://feeflowcalculator.com/dk"
     },
     {
       "countryCode": "DK",
@@ -1096,7 +1096,7 @@
       "fixedFeeLocal": 2.6,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/DK"
+      "calculatorUrl": "https://feeflowcalculator.com/dk"
     },
     {
       "countryCode": "PL",
@@ -1109,7 +1109,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PL"
+      "calculatorUrl": "https://feeflowcalculator.com/pl"
     },
     {
       "countryCode": "PL",
@@ -1122,7 +1122,7 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PL"
+      "calculatorUrl": "https://feeflowcalculator.com/pl"
     },
     {
       "countryCode": "PL",
@@ -1135,7 +1135,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PL"
+      "calculatorUrl": "https://feeflowcalculator.com/pl"
     },
     {
       "countryCode": "PL",
@@ -1148,7 +1148,7 @@
       "fixedFeeLocal": 1.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PL"
+      "calculatorUrl": "https://feeflowcalculator.com/pl"
     },
     {
       "countryCode": "JP",
@@ -1161,7 +1161,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/JP"
+      "calculatorUrl": "https://feeflowcalculator.com/jp"
     },
     {
       "countryCode": "JP",
@@ -1174,7 +1174,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/JP"
+      "calculatorUrl": "https://feeflowcalculator.com/jp"
     },
     {
       "countryCode": "JP",
@@ -1187,7 +1187,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/JP"
+      "calculatorUrl": "https://feeflowcalculator.com/jp"
     },
     {
       "countryCode": "JP",
@@ -1200,7 +1200,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/JP"
+      "calculatorUrl": "https://feeflowcalculator.com/jp"
     },
     {
       "countryCode": "JP",
@@ -1213,7 +1213,7 @@
       "fixedFeeLocal": 40,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/JP"
+      "calculatorUrl": "https://feeflowcalculator.com/jp"
     },
     {
       "countryCode": "AE",
@@ -1226,7 +1226,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AE"
+      "calculatorUrl": "https://feeflowcalculator.com/ae"
     },
     {
       "countryCode": "AE",
@@ -1239,7 +1239,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AE"
+      "calculatorUrl": "https://feeflowcalculator.com/ae"
     },
     {
       "countryCode": "AE",
@@ -1252,7 +1252,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AE"
+      "calculatorUrl": "https://feeflowcalculator.com/ae"
     },
     {
       "countryCode": "AE",
@@ -1265,7 +1265,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/AE"
+      "calculatorUrl": "https://feeflowcalculator.com/ae"
     },
     {
       "countryCode": "PH",
@@ -1278,7 +1278,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PH"
+      "calculatorUrl": "https://feeflowcalculator.com/ph"
     },
     {
       "countryCode": "PH",
@@ -1291,7 +1291,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PH"
+      "calculatorUrl": "https://feeflowcalculator.com/ph"
     },
     {
       "countryCode": "PH",
@@ -1304,7 +1304,7 @@
       "fixedFeeLocal": 15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PH"
+      "calculatorUrl": "https://feeflowcalculator.com/ph"
     },
     {
       "countryCode": "PH",
@@ -1317,7 +1317,7 @@
       "fixedFeeLocal": 15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/PH"
+      "calculatorUrl": "https://feeflowcalculator.com/ph"
     },
     {
       "countryCode": "ID",
@@ -1330,7 +1330,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ID"
+      "calculatorUrl": "https://feeflowcalculator.com/id"
     },
     {
       "countryCode": "ID",
@@ -1343,7 +1343,7 @@
       "fixedFeeLocal": 4500,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ID"
+      "calculatorUrl": "https://feeflowcalculator.com/id"
     },
     {
       "countryCode": "ID",
@@ -1356,7 +1356,7 @@
       "fixedFeeLocal": 2200,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ID"
+      "calculatorUrl": "https://feeflowcalculator.com/id"
     },
     {
       "countryCode": "ID",
@@ -1369,7 +1369,7 @@
       "fixedFeeLocal": 4800,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ID"
+      "calculatorUrl": "https://feeflowcalculator.com/id"
     },
     {
       "countryCode": "ZA",
@@ -1382,7 +1382,7 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 10,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ZA"
+      "calculatorUrl": "https://feeflowcalculator.com/za"
     },
     {
       "countryCode": "ZA",
@@ -1395,7 +1395,7 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ZA"
+      "calculatorUrl": "https://feeflowcalculator.com/za"
     },
     {
       "countryCode": "ZA",
@@ -1408,7 +1408,7 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ZA"
+      "calculatorUrl": "https://feeflowcalculator.com/za"
     },
     {
       "countryCode": "ZA",
@@ -1421,7 +1421,7 @@
       "fixedFeeLocal": 5.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ZA"
+      "calculatorUrl": "https://feeflowcalculator.com/za"
     }
   ]
 }

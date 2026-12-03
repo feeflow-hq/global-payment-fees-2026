@@ -63,7 +63,7 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Tiered plans: Starter 5.0%+$0.50 ($0/mo), Pro 3.8%+$0.40 ($20/mo), Scale 3.4%+$0.30.",
-      "calculatorUrl": "https://feeflowcalculator.com/polar-sh-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tools/saas-mor-calculator"
     },
     {
       "segment": "Creator",
