@@ -99,7 +99,7 @@
       "notes": "",
       "stripeDomesticRate": 0.029,
       "stripeFixedFeeLocal": 0.3,
-      "stripeIntlSurcharge": 0.01,
+      "stripeIntlSurcharge": 0.008,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.029,
       "paypalFixedFeeLocal": 0.3,

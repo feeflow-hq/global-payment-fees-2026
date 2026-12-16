@@ -1,7 +1,7 @@
 countryId,iso2,countryName,region,currency,currencySymbol,stripeOfficialStatus,notes,stripeDomesticRate,stripeFixedFeeLocal,stripeIntlSurcharge,stripeFxSpread,paypalDomesticRate,paypalFixedFeeLocal,paypalIntlSurcharge,paypalFxSpread,calculatorUrl
 us,US,United States,North America,USD,$,direct_supported,,0.029,0.3,0.015,0.01,0.0299,0.49,0.015,0.04,https://feeflowcalculator.com/us
 uk,GB,United Kingdom,Europe,GBP,£,direct_supported,,0.015,0.2,0.0175,0.02,0.029,0.3,0.0199,0.035,https://feeflowcalculator.com/uk
-ca,CA,Canada,North America,CAD,C$,direct_supported,,0.029,0.3,0.01,0.02,0.029,0.3,0.015,0.04,https://feeflowcalculator.com/ca
+ca,CA,Canada,North America,CAD,C$,direct_supported,,0.029,0.3,0.008,0.02,0.029,0.3,0.015,0.04,https://feeflowcalculator.com/ca
 au,AU,Australia,Asia-Pacific,AUD,A$,direct_supported,,0.0175,0.3,0.0175,0.02,0.026,0.3,0.015,0.04,https://feeflowcalculator.com/au
 de,DE,Germany,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.0249,0.35,0.0199,0.04,https://feeflowcalculator.com/de
 fr,FR,France,Europe,EUR,€,direct_supported,,0.015,0.25,0.0175,0.02,0.029,0.35,0.0199,0.04,https://feeflowcalculator.com/fr

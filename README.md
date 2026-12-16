@@ -4,6 +4,9 @@
 
 Machine-readable JSON & CSV open-data repository covering **11 verified Tier-A payment datasets (`708` fee schedules)** and **2 complete site discovery catalogs (`310` interactive calculators & standalone FinTech tools)** powered by **[FeeFlow](https://feeflowcalculator.com)**.
 
+- **Interactive Tools**: **[feeflowcalculator.com](https://feeflowcalculator.com)** (310 free calculators & tools) · **[Hugging Face Explorer Space](https://huggingface.co/spaces/LUNATIC-USIM/payment-fee-explorer)**
+- **Mirrors & CLI**: **[Hugging Face Dataset](https://huggingface.co/datasets/LUNATIC-USIM/global-payment-fees-2026)** · **[`feeflow-calc` Python CLI (PyPI)](https://pypi.org/project/feeflow-calc/)**
+- **Provenance & Methodology**: [`SOURCES.md`](./SOURCES.md) (official provider pricing URLs, snapshot dates & modeling caveats)
 - **License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE) — Attribution to **[https://feeflowcalculator.com](https://feeflowcalculator.com)**
 - **Manifest**: [`data/manifest.json`](./data/manifest.json) ([jsDelivr CDN](https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/manifest.json))
 
@@ -64,11 +67,13 @@ print(df[["slug", "bankSpreadPct", "wiseFeePct", "paypalCombinedPct"]].head())
 | **Marketplace Category Averages (`n=80`)** | **Amazon (`14.50%`)** · **Walmart (`12.56%`)** · **eBay (`12.13%`)** | `2.37` percentage point gap |
 | **Effective Fee on `$100` (`MoR` vs `Freelance`)** | **MoR (`n=5`)**: `5.96%` · **Creator (`n=7`)**: `8.34%` · **Freelance (`n=3`)**: `15.00%` | Freelance takes **2.52x** MoR fee share |
 
+*Note: Observed fee differences reflect different underlying service models (for example, EU interchange regulation vs. LatAm domestic card costs, Merchant of Record VAT/sales-tax compliance vs. raw processing, and transfer-only FX rails vs. buyer-protected card/wallet checkout). See [`SOURCES.md`](./SOURCES.md) for pricing references and modeling caveats.*
+
 ---
 
 ## 4. Featured Free FinTech Tools (Live on [feeflowcalculator.com](https://feeflowcalculator.com))
 
-- **[Private Stripe CSV Statement Auditor](https://feeflowcalculator.com/tools/stripe-statement-auditor)** — 100% client-side CSV audit revealing effective rates, interchange drag, and hidden FX fees.
+- **[Private Stripe CSV Statement Auditor](https://feeflowcalculator.com/tools/stripe-statement-auditor)** — In-browser CSV audit revealing effective rates, interchange drag, and FX fees (CSV files are parsed locally; see the site [privacy policy](https://feeflowcalculator.com/privacy-policy) for general web infrastructure/analytics details).
 - **[Roast My Payment Setup](https://feeflowcalculator.com/tools/roast-my-payment-setup)** — Instant stack diagnostic identifying margin bleed and cheaper rail alternatives.
 - **[Credit Card Surcharge Compliance Calculator](https://feeflowcalculator.com/tools/credit-card-surcharge-compliance-calculator)** — 50-state legal caps, Visa 3.0% limits, PSD2 & RBA rules.
 - **[Payment Outage Financial Loss Simulator](https://feeflowcalculator.com/status/stripe-outage-financial-calculator)** — Model revenue burn and abandoned carts per minute of gateway downtime.
