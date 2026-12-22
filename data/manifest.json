@@ -135,8 +135,8 @@
       "rowCount": 17,
       "jsonFile": "data/mor-creator-freelance-contractor-2026.json",
       "csvFile": "data/mor-creator-freelance-contractor-2026.csv",
-      "jsonSizeBytes": 9965,
-      "csvSizeBytes": 4150,
+      "jsonSizeBytes": 9960,
+      "csvSizeBytes": 4145,
       "jsonCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/mor-creator-freelance-contractor-2026.json",
       "csvCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/mor-creator-freelance-contractor-2026.csv"
     },

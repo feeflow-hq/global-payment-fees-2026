@@ -23,14 +23,14 @@ BR,BR,Brazil,BRL,R$ ,Stripe Brazil,0.0399,0.39,,,https://feeflowcalculator.com/b
 BR,BR,Brazil,BRL,R$ ,PayPal Brazil,0.0479,0.6,,,https://feeflowcalculator.com/br,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
 CA,CA,Canada,CAD,CA$ ,Interac e-Transfer for Business,0,1.5,,,https://feeflowcalculator.com/ca,https://www.interac.ca/en/business/,published_schedule,official_pricing_page,2026-12-22
 CA,CA,Canada,CAD,CA$ ,Stripe Canada,0.029,0.3,,,https://feeflowcalculator.com/ca,https://stripe.com/pricing,published_schedule,official_pricing_page,2026-12-22
-CA,CA,Canada,CAD,CA$ ,Square Canada,0.029,0.3,,,https://feeflowcalculator.com/ca,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
+CA,CA,Canada,CAD,CA$ ,Square Canada,0.028,0.3,,,https://feeflowcalculator.com/ca,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
 CA,CA,Canada,CAD,CA$ ,PayPal Canada,0.029,0.3,,,https://feeflowcalculator.com/ca,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
 DE,DE,Germany,EUR,€,SEPA Direct Debit (Stripe/Mollie),0.008,0.25,5,,https://feeflowcalculator.com/de,https://stripe.com/pricing,published_schedule,official_pricing_page,2026-12-22
 DE,DE,Germany,EUR,€,Giropay / Sofort Online Banking,0.014,0.25,,,https://feeflowcalculator.com/de,https://www.klarna.com/sofort/,published_schedule,official_pricing_page,2026-12-22
 DE,DE,Germany,EUR,€,Stripe Germany (EEA Cards),0.015,0.25,,,https://feeflowcalculator.com/de,https://stripe.com/pricing,published_schedule,official_pricing_page,2026-12-22
 DE,DE,Germany,EUR,€,PayPal Germany,0.029,0.35,,,https://feeflowcalculator.com/de,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
 NL,NL,Netherlands,EUR,€,iDEAL National Rail (via Mollie/Stripe),0,0.29,,,https://feeflowcalculator.com/nl,https://stripe.com/pricing,published_schedule,official_pricing_page,2026-12-22
-NL,NL,Netherlands,EUR,€,Mollie Payments (Cards),0.012,0.25,,,https://feeflowcalculator.com/nl,https://www.mollie.com/pricing,published_schedule,official_pricing_page,2026-12-22
+NL,NL,Netherlands,EUR,€,Mollie Payments (Cards),0.018,0.25,,,https://feeflowcalculator.com/nl,https://www.mollie.com/pricing,published_schedule,official_pricing_page,2026-12-22
 NL,NL,Netherlands,EUR,€,Stripe Netherlands,0.015,0.25,,,https://feeflowcalculator.com/nl,https://stripe.com/pricing,published_schedule,official_pricing_page,2026-12-22
 NL,NL,Netherlands,EUR,€,PayPal Netherlands,0.029,0.35,,,https://feeflowcalculator.com/nl,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
 MX,MX,Mexico,MXN,MX$ ,SPEI Interbank Transfer (Banxico Rail),0,8,,,https://feeflowcalculator.com/mx,https://www.banxico.org.mx/services/spei-transfers-electronic-pay.html,published_schedule,official_pricing_page,2026-12-22

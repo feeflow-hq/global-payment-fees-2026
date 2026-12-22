@@ -1,7 +1,7 @@
 provider,countryId,iso2,countryName,currency,inPersonRatePct,inPersonFixedLocal,onlineRatePct,onlineFixedLocal,monthlySoftwareFeeLocal,calculatorUrl,officialSourceUrl,rateType,verificationMethod,lastVerified
-Square,us,US,United States,USD,0.026,0.1,0.029,0.3,0,https://feeflowcalculator.com/square/us,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
-Square,ca,CA,Canada,CAD,0.0265,0,0.029,0.3,0,https://feeflowcalculator.com/square/ca,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
-Square,au,AU,Australia,AUD,0.019,0,0.022,0,0,https://feeflowcalculator.com/square/au,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
+Square,us,US,United States,USD,0.026,0.15,0.029,0.3,0,https://feeflowcalculator.com/square/us,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
+Square,ca,CA,Canada,CAD,0.025,0,0.028,0.3,0,https://feeflowcalculator.com/square/ca,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
+Square,au,AU,Australia,AUD,0.016,0,0.022,0,0,https://feeflowcalculator.com/square/au,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
 Square,uk,GB,United Kingdom,GBP,0.0175,0,0.025,0,0,https://feeflowcalculator.com/square/uk,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
 Square,jp,JP,Japan,JPY,0.0325,0,0.036,0,0,https://feeflowcalculator.com/square/jp,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22
 Square,ie,IE,Ireland,EUR,0.0175,0,0.025,0,0,https://feeflowcalculator.com/square/ie,https://squareup.com/us/en/payments/our-fees,published_schedule,official_pricing_page,2026-12-22

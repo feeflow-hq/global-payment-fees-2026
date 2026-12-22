@@ -38,3 +38,17 @@ Triggered by independent maintainer review feedback (`awelist/awesome-payments #
 ### 4. Independently Auditable Statement Auditor & Privacy Policy Layer Separation
 - Open-sourced the pure-JS Stripe Statement Auditor parsing and forensic math core under MIT license at [`auditor/statement-auditor-core.js`](./auditor/statement-auditor-core.js) (mirrored at `https://feeflowcalculator.com/open-source/statement-auditor-core.js`), paired with automated zero-network-API verification in [`auditor/test-auditor.mjs`](./auditor/test-auditor.mjs).
 - Updated `https://feeflowcalculator.com/privacy-policy` to eliminate any ambiguity between **Layer A (100% browser-local financial calculator math and CSV statement parsing)** and **Layer B (standard Cloudflare edge routing logs, Cloudflare Web Analytics, and consent-gated Google AdSense advertising cookies)**.
+
+### 5. Non-Stripe Provider Live Audit & Sitewide Official-Source Enforcement (`v2026.12.3`)
+- Audited live official pricing pages for **Square (US, CA, AU, UK)**, **Gumroad**, **Mollie (NL)**, **Wave**, **QuickBooks US**, **Lemon Squeezy**, **Paddle**, **Razorpay**, and **SumUp UK**.
+- Corrected **5 verified discrepancies**:
+
+| Provider & Market | Field | Previous Value | Corrected Value (Verified Live) | Primary Official Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **Square US** | In-person fixed fee | `2.6% + $0.10` | **`2.6% + $0.15`** | https://squareup.com/us/en/payments/our-fees |
+| **Square Canada** | In-person credit / Interac / Online | `2.65%` / none / `2.9% + C$0.30` | **`2.50%`** credit / **`0.75% + C$0.07`** Interac / **`2.80% + C$0.30`** online | https://squareup.com/ca/en/payments/our-fees |
+| **Square Australia** | In-person rate | `1.90%` | **`1.60%`** | https://squareup.com/au/en/payments/our-fees |
+| **Gumroad** | Direct sale fee | `10% + 2.9% + $0.30` | **`10% + $0.50`** inclusive (MoR direct) | https://gumroad.com/pricing |
+| **Mollie Netherlands** | EEA consumer card rate (`gatewayRankings`) | `1.20% + €0.25` | **`1.80% + €0.25`** (synced with `mollie-countries.ts`) | https://www.mollie.com/pricing |
+
+- Eliminated all **406 generic `bis.org/cpmi/` fallback source links** across `feeflowcalculator.com` (`986` pages -> **`0` BIS fallbacks**, enforced by CI Guard #13 in `scripts/verify-build.mjs`).
