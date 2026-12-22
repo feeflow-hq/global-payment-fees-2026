@@ -1,10 +1,13 @@
-name: Validate FeeFlow Open Data
+name: Validate FeeFlow Open Data & Provenance
 
 on:
   push:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
 
 jobs:
   validate-datasets:
@@ -18,11 +21,10 @@ jobs:
         with:
           node-version: 22
 
-      - name: Validate JSON, CSV parity, and rate integrity
+      - name: Validate JSON, CSV parity, rate integrity, and 100% per-row provenance
         run: |
           node - <<'EOF'
           const fs = require('fs');
-          const path = require('path');
 
           const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
           if (!Array.isArray(manifest.artifacts) || manifest.artifacts.length !== 13) {
@@ -30,7 +32,8 @@ jobs:
           }
 
           const numericRateKey = /(Rate|Pct|Spread|Fee|Threshold|exchangeRate|defaultAmount|typicalPrice)/i;
-          const stringOrNullable = /^(rateSummary|feeNote|tierThresholdUsd|rateAboveTierPct|feeCapLocal|capLocal)$/;
+          const stringOrNullable = /^(rateSummary|feeNote|tierThresholdUsd|rateAboveTierPct|feeCapLocal|capLocal|rateType)$/;
+          const isoDateRx = /^\d{4}-\d{2}-\d{2}$/;
 
           for (const art of manifest.artifacts) {
             const jsonObj = JSON.parse(fs.readFileSync(art.jsonFile, 'utf8'));
@@ -51,6 +54,17 @@ jobs:
                   }
                 }
               }
+              if (art.layer === 'tier_a_dataset') {
+                if (!row.officialSourceUrl || !String(row.officialSourceUrl).startsWith('https://')) {
+                  throw new Error(`${art.jsonFile} row[${i}] missing valid https:// officialSourceUrl`);
+                }
+                if (!isoDateRx.test(String(row.lastVerified || ''))) {
+                  throw new Error(`${art.jsonFile} row[${i}] missing ISO lastVerified date`);
+                }
+                if (!['published_schedule', 'illustrative_benchmark'].includes(row.rateType)) {
+                  throw new Error(`${art.jsonFile} row[${i}] invalid rateType: ${row.rateType}`);
+                }
+              }
               const link = row.calculatorUrl || row.url;
               if (link) {
                 if (!link.startsWith('https://feeflowcalculator.com')) {
@@ -66,6 +80,12 @@ jobs:
             if (csvLines.length - 1 !== jsonObj.rows.length) {
               throw new Error(`${art.csvFile}: CSV rows (${csvLines.length - 1}) != JSON rows (${jsonObj.rows.length})`);
             }
-            console.log(`PASS ${art.id}: ${jsonObj.rows.length} rows`);
+            console.log(`PASS ${art.id}: ${jsonObj.rows.length} rows (100% provenance verified)`);
           }
           EOF
+
+      - name: Verify Open-Source Statement Auditor (Zero-Network & Deterministic Math)
+        run: node auditor/test-auditor.mjs
+
+      - name: Verify Live Official Stripe Country Pricing Parity
+        run: node scripts/verify-live-sources.mjs

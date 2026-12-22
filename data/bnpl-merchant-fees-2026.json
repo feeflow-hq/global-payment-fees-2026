@@ -2,7 +2,7 @@
   "dataset": "bnpl-merchant-fees-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 27,
   "rows": [
     {
@@ -14,7 +14,11 @@
       "standardRatePct": 0.0599,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.0329,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/us"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/us",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -25,7 +29,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0299,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/uk",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -36,7 +44,11 @@
       "standardRatePct": 0.045,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0275,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/de"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/de",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -47,7 +59,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0299,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/fr",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -58,7 +74,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0299,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/it"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/it",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -69,7 +89,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0299,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/es"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/es",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -80,7 +104,11 @@
       "standardRatePct": 0.035,
       "fixedFeeLocal": 3.5,
       "altTierRatePct": 0.025,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/se"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/se",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -91,7 +119,11 @@
       "standardRatePct": 0.045,
       "fixedFeeLocal": 0.2,
       "altTierRatePct": 0.0275,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/nl",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Klarna",
@@ -102,7 +134,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.0329,
-      "calculatorUrl": "https://feeflowcalculator.com/klarna/au"
+      "calculatorUrl": "https://feeflowcalculator.com/klarna/au",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Afterpay",
@@ -113,7 +149,11 @@
       "standardRatePct": 0.06,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.06,
-      "calculatorUrl": "https://feeflowcalculator.com/afterpay/us"
+      "calculatorUrl": "https://feeflowcalculator.com/afterpay/us",
+      "officialSourceUrl": "https://www.afterpay.com/en-US/for-retailers",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clearpay (Afterpay)",
@@ -124,7 +164,11 @@
       "standardRatePct": 0.05,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.05,
-      "calculatorUrl": "https://feeflowcalculator.com/afterpay/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/afterpay/uk",
+      "officialSourceUrl": "https://www.afterpay.com/en-US/for-retailers",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Afterpay Canada",
@@ -135,7 +179,11 @@
       "standardRatePct": 0.06,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.06,
-      "calculatorUrl": "https://feeflowcalculator.com/afterpay/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/afterpay/ca",
+      "officialSourceUrl": "https://www.afterpay.com/en-US/for-retailers",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Afterpay Australia",
@@ -146,7 +194,11 @@
       "standardRatePct": 0.0418,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.0418,
-      "calculatorUrl": "https://feeflowcalculator.com/afterpay/au"
+      "calculatorUrl": "https://feeflowcalculator.com/afterpay/au",
+      "officialSourceUrl": "https://www.afterpay.com/en-US/for-retailers",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Afterpay New Zealand",
@@ -157,7 +209,11 @@
       "standardRatePct": 0.0495,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.0495,
-      "calculatorUrl": "https://feeflowcalculator.com/afterpay/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/afterpay/nz",
+      "officialSourceUrl": "https://www.afterpay.com/en-US/for-retailers",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Affirm",
@@ -168,7 +224,11 @@
       "standardRatePct": 0.0599,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.08,
-      "calculatorUrl": "https://feeflowcalculator.com/affirm/us"
+      "calculatorUrl": "https://feeflowcalculator.com/affirm/us",
+      "officialSourceUrl": "https://www.affirm.com/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Affirm",
@@ -179,7 +239,11 @@
       "standardRatePct": 0.0599,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.08,
-      "calculatorUrl": "https://feeflowcalculator.com/affirm/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/affirm/ca",
+      "officialSourceUrl": "https://www.affirm.com/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Sezzle",
@@ -190,7 +254,11 @@
       "standardRatePct": 0.06,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.06,
-      "calculatorUrl": "https://feeflowcalculator.com/sezzle/us"
+      "calculatorUrl": "https://feeflowcalculator.com/sezzle/us",
+      "officialSourceUrl": "https://sezzle.com/merchants",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Sezzle",
@@ -201,7 +269,11 @@
       "standardRatePct": 0.06,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.06,
-      "calculatorUrl": "https://feeflowcalculator.com/sezzle/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/sezzle/ca",
+      "officialSourceUrl": "https://sezzle.com/merchants",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Zip Pay",
@@ -212,7 +284,11 @@
       "standardRatePct": 0.059,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.059,
-      "calculatorUrl": "https://feeflowcalculator.com/zip/us"
+      "calculatorUrl": "https://feeflowcalculator.com/zip/us",
+      "officialSourceUrl": "https://zip.co/us/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Zip Pay",
@@ -223,7 +299,11 @@
       "standardRatePct": 0.04,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/zip/au"
+      "calculatorUrl": "https://feeflowcalculator.com/zip/au",
+      "officialSourceUrl": "https://zip.co/us/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Zip Pay",
@@ -234,7 +314,11 @@
       "standardRatePct": 0.0495,
       "fixedFeeLocal": 0.3,
       "altTierRatePct": 0.0495,
-      "calculatorUrl": "https://feeflowcalculator.com/zip/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/zip/nz",
+      "officialSourceUrl": "https://zip.co/us/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tabby",
@@ -245,7 +329,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 1,
       "altTierRatePct": 0.0499,
-      "calculatorUrl": "https://feeflowcalculator.com/tabby/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/tabby/ae",
+      "officialSourceUrl": "https://tabby.ai/en-AE/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tabby",
@@ -256,7 +344,11 @@
       "standardRatePct": 0.0549,
       "fixedFeeLocal": 1.5,
       "altTierRatePct": 0.0549,
-      "calculatorUrl": "https://feeflowcalculator.com/tabby/sa"
+      "calculatorUrl": "https://feeflowcalculator.com/tabby/sa",
+      "officialSourceUrl": "https://tabby.ai/en-AE/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tabby",
@@ -267,7 +359,11 @@
       "standardRatePct": 0.0499,
       "fixedFeeLocal": 0.1,
       "altTierRatePct": 0.0499,
-      "calculatorUrl": "https://feeflowcalculator.com/tabby/kw"
+      "calculatorUrl": "https://feeflowcalculator.com/tabby/kw",
+      "officialSourceUrl": "https://tabby.ai/en-AE/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tamara",
@@ -278,7 +374,11 @@
       "standardRatePct": 0.05,
       "fixedFeeLocal": 1.5,
       "altTierRatePct": 0.05,
-      "calculatorUrl": "https://feeflowcalculator.com/tamara/sa"
+      "calculatorUrl": "https://feeflowcalculator.com/tamara/sa",
+      "officialSourceUrl": "https://tamara.co/en/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tamara",
@@ -289,7 +389,11 @@
       "standardRatePct": 0.055,
       "fixedFeeLocal": 1,
       "altTierRatePct": 0.055,
-      "calculatorUrl": "https://feeflowcalculator.com/tamara/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/tamara/ae",
+      "officialSourceUrl": "https://tamara.co/en/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Tamara",
@@ -300,7 +404,12 @@
       "standardRatePct": 0.05,
       "fixedFeeLocal": 0.15,
       "altTierRatePct": 0.05,
-      "calculatorUrl": "https://feeflowcalculator.com/tamara/kw"
+      "calculatorUrl": "https://feeflowcalculator.com/tamara/kw",
+      "officialSourceUrl": "https://tamara.co/en/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

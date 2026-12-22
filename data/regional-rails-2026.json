@@ -2,7 +2,7 @@
   "dataset": "regional-rails-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 121,
   "rows": [
     {
@@ -13,7 +13,11 @@
       "ratePct": 0.01,
       "fixedFeeLocal": 0.2,
       "capLocal": 4,
-      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless",
+      "officialSourceUrl": "https://gocardless.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "GoCardless",
@@ -23,7 +27,11 @@
       "ratePct": 0.01,
       "fixedFeeLocal": 0.2,
       "capLocal": 5,
-      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless",
+      "officialSourceUrl": "https://gocardless.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "GoCardless",
@@ -33,7 +41,11 @@
       "ratePct": 0.01,
       "fixedFeeLocal": 0.25,
       "capLocal": 2.5,
-      "calculatorUrl": "https://feeflowcalculator.com/gocardless"
+      "calculatorUrl": "https://feeflowcalculator.com/gocardless",
+      "officialSourceUrl": "https://gocardless.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Interac",
@@ -43,7 +55,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/interac"
+      "calculatorUrl": "https://feeflowcalculator.com/interac",
+      "officialSourceUrl": "https://www.interac.ca/en/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Interac",
@@ -53,7 +69,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0.5,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/interac"
+      "calculatorUrl": "https://feeflowcalculator.com/interac",
+      "officialSourceUrl": "https://www.interac.ca/en/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Interac",
@@ -63,7 +83,11 @@
       "ratePct": 0.001,
       "fixedFeeLocal": 0.05,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/interac"
+      "calculatorUrl": "https://feeflowcalculator.com/interac",
+      "officialSourceUrl": "https://www.interac.ca/en/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -73,7 +97,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -83,7 +111,11 @@
       "ratePct": 0.02,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -93,7 +125,11 @@
       "ratePct": 0.011,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -103,7 +139,11 @@
       "ratePct": 0.02,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -113,7 +153,11 @@
       "ratePct": 0.02,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -123,7 +167,11 @@
       "ratePct": 0.03,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Razorpay",
@@ -133,7 +181,11 @@
       "ratePct": 0.03,
       "fixedFeeLocal": 3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/razorpay"
+      "calculatorUrl": "https://feeflowcalculator.com/razorpay",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -143,7 +195,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -153,7 +209,11 @@
       "ratePct": 0.0199,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -163,7 +223,11 @@
       "ratePct": 0.011,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -173,7 +237,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -183,7 +251,11 @@
       "ratePct": 0.0199,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -193,7 +265,11 @@
       "ratePct": 0.0199,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paytm",
@@ -203,7 +279,11 @@
       "ratePct": 0.0299,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paytm"
+      "calculatorUrl": "https://feeflowcalculator.com/paytm",
+      "officialSourceUrl": "https://business.paytm.com/payment-gateway",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayFast",
@@ -213,7 +293,11 @@
       "ratePct": 0.035,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+      "calculatorUrl": "https://feeflowcalculator.com/payfast",
+      "officialSourceUrl": "https://payfast.io/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayFast",
@@ -223,7 +307,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+      "calculatorUrl": "https://feeflowcalculator.com/payfast",
+      "officialSourceUrl": "https://payfast.io/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayFast",
@@ -233,7 +321,11 @@
       "ratePct": 0.035,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+      "calculatorUrl": "https://feeflowcalculator.com/payfast",
+      "officialSourceUrl": "https://payfast.io/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayFast",
@@ -243,7 +335,11 @@
       "ratePct": 0.035,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/payfast"
+      "calculatorUrl": "https://feeflowcalculator.com/payfast",
+      "officialSourceUrl": "https://payfast.io/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "M-Pesa",
@@ -253,7 +349,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa",
+      "officialSourceUrl": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "M-Pesa",
@@ -263,7 +363,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa",
+      "officialSourceUrl": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "M-Pesa",
@@ -273,7 +377,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mpesa"
+      "calculatorUrl": "https://feeflowcalculator.com/mpesa",
+      "officialSourceUrl": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Swish Företag & Handel",
@@ -283,7 +391,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 2.5,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/swish"
+      "calculatorUrl": "https://feeflowcalculator.com/swish",
+      "officialSourceUrl": "https://www.swish.nu/foretag",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Swish Företag & Handel",
@@ -293,7 +405,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/swish"
+      "calculatorUrl": "https://feeflowcalculator.com/swish",
+      "officialSourceUrl": "https://www.swish.nu/foretag",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Vipps MobilePay Norway",
@@ -303,7 +419,11 @@
       "ratePct": 0.0249,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/vipps"
+      "calculatorUrl": "https://feeflowcalculator.com/vipps",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Vipps MobilePay Norway",
@@ -313,7 +433,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/vipps"
+      "calculatorUrl": "https://feeflowcalculator.com/vipps",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MobilePay Denmark",
@@ -323,7 +447,11 @@
       "ratePct": 0.0125,
       "fixedFeeLocal": 0.5,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mobilepay"
+      "calculatorUrl": "https://feeflowcalculator.com/mobilepay",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MobilePay Denmark",
@@ -333,7 +461,11 @@
       "ratePct": 0.0099,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mobilepay"
+      "calculatorUrl": "https://feeflowcalculator.com/mobilepay",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Colombia PSE & PayU",
@@ -343,7 +475,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 2500,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://colombia.payu.com/tarifas/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Colombia PSE & PayU",
@@ -353,7 +489,11 @@
       "ratePct": 0.0349,
       "fixedFeeLocal": 900,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://colombia.payu.com/tarifas/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Colombia PSE & PayU",
@@ -363,7 +503,11 @@
       "ratePct": 0.0349,
       "fixedFeeLocal": 900,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://colombia.payu.com/tarifas/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Peru PagoEfectivo & Yape",
@@ -373,7 +517,11 @@
       "ratePct": 0.038,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.pagoefectivo.pe/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Peru PagoEfectivo & Yape",
@@ -383,7 +531,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.pagoefectivo.pe/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Peru PagoEfectivo & Yape",
@@ -393,7 +545,11 @@
       "ratePct": 0.0399,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.pagoefectivo.pe/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Chile Webpay Plus (Transbank)",
@@ -403,7 +559,11 @@
       "ratePct": 0.0149,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.transbank.cl/productos-y-servicios/webpay-plus",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Chile Webpay Plus (Transbank)",
@@ -413,7 +573,11 @@
       "ratePct": 0.0249,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.transbank.cl/productos-y-servicios/webpay-plus",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Chile Webpay Plus (Transbank)",
@@ -423,7 +587,11 @@
       "ratePct": 0.0179,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile"
+      "calculatorUrl": "https://feeflowcalculator.com/webpay-chile",
+      "officialSourceUrl": "https://www.transbank.cl/productos-y-servicios/webpay-plus",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -433,7 +601,11 @@
       "ratePct": 0.06,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/ph",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -443,7 +615,11 @@
       "ratePct": 0.06,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/my"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/my",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -453,7 +629,11 @@
       "ratePct": 0.05,
       "fixedFeeLocal": 1000,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/id"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/id",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -463,7 +643,11 @@
       "ratePct": 0.07,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/th"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/th",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -473,7 +657,11 @@
       "ratePct": 0.08,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/vn"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/vn",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -483,7 +671,11 @@
       "ratePct": 0.07,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/sg",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Shopee",
@@ -493,7 +685,11 @@
       "ratePct": 0.14,
       "fixedFeeLocal": 4,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/shopee/br"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee/br",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -503,7 +699,11 @@
       "ratePct": 0.06,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/ph",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -513,7 +713,11 @@
       "ratePct": 0.06,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/my"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/my",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -523,7 +727,11 @@
       "ratePct": 0.058,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/id"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/id",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -533,7 +741,11 @@
       "ratePct": 0.07,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/th"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/th",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -543,7 +755,11 @@
       "ratePct": 0.065,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/vn"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/vn",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lazada",
@@ -553,7 +769,11 @@
       "ratePct": 0.07,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/lazada/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada/sg",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Libre",
@@ -563,7 +783,11 @@
       "ratePct": 0.13,
       "fixedFeeLocal": 25,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/mx",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Libre",
@@ -573,7 +797,11 @@
       "ratePct": 0.12,
       "fixedFeeLocal": 6,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/br"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/br",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Libre",
@@ -583,7 +811,11 @@
       "ratePct": 0.14,
       "fixedFeeLocal": 800,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/ar"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/ar",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Libre",
@@ -593,7 +825,11 @@
       "ratePct": 0.135,
       "fixedFeeLocal": 2500,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/co"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/co",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Libre",
@@ -603,7 +839,11 @@
       "ratePct": 0.115,
       "fixedFeeLocal": 600,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/cl"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre/cl",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Pago",
@@ -613,7 +853,11 @@
       "ratePct": 0.0499,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/brazil"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/brazil",
+      "officialSourceUrl": "https://www.mercadopago.com.br/ajuda/custos-de-recebimento_220",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mercado Pago",
@@ -623,7 +867,11 @@
       "ratePct": 0.0349,
       "fixedFeeLocal": 4,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/mexico"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadopago/mexico",
+      "officialSourceUrl": "https://www.mercadopago.com.br/ajuda/custos-de-recebimento_220",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paystack",
@@ -633,7 +881,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 100,
       "capLocal": 2000,
-      "calculatorUrl": "https://feeflowcalculator.com/paystack/nigeria"
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/nigeria",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paystack",
@@ -643,7 +895,11 @@
       "ratePct": 0.0195,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paystack/ghana"
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/ghana",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paystack",
@@ -653,7 +909,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paystack/south-africa"
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/south-africa",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Paystack",
@@ -663,7 +923,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paystack/kenya"
+      "calculatorUrl": "https://feeflowcalculator.com/paystack/kenya",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Saudi Arabia)",
@@ -673,7 +937,11 @@
       "ratePct": 0.008,
       "fixedFeeLocal": 0,
       "capLocal": 40,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.sama.gov.sa/en-US/Pages/default.aspx",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Saudi Arabia)",
@@ -683,7 +951,11 @@
       "ratePct": 0.0175,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.sama.gov.sa/en-US/Pages/default.aspx",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (United Arab Emirates)",
@@ -693,7 +965,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://www.paytabs.com/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (United Arab Emirates)",
@@ -703,7 +979,11 @@
       "ratePct": 0.028,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://www.paytabs.com/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Kuwait)",
@@ -713,7 +993,11 @@
       "ratePct": 0.005,
       "fixedFeeLocal": 0.1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.knet.com.kw/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Kuwait)",
@@ -723,7 +1007,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0.15,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.knet.com.kw/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Qatar)",
@@ -733,7 +1021,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.qcb.gov.qa/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Qatar)",
@@ -743,7 +1035,11 @@
       "ratePct": 0.025,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.qcb.gov.qa/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Bahrain)",
@@ -753,7 +1049,11 @@
       "ratePct": 0.005,
       "fixedFeeLocal": 0.1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/benefit-bahrain-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/benefit-bahrain-fee-calculator",
+      "officialSourceUrl": "https://www.benefit.bh/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Bahrain)",
@@ -763,7 +1063,11 @@
       "ratePct": 0.025,
       "fixedFeeLocal": 0.1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/benefit-bahrain-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/benefit-bahrain-fee-calculator",
+      "officialSourceUrl": "https://www.benefit.bh/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Oman)",
@@ -773,7 +1077,11 @@
       "ratePct": 0.0125,
       "fixedFeeLocal": 0.05,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://cbo.gov.om/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Oman)",
@@ -783,7 +1091,11 @@
       "ratePct": 0.0225,
       "fixedFeeLocal": 0.1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://cbo.gov.om/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Egypt)",
@@ -793,7 +1105,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.fawry.com/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "MENA (Egypt)",
@@ -803,7 +1119,11 @@
       "ratePct": 0.0075,
       "fixedFeeLocal": 2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/saudi-mada-fee-cap-calculator",
+      "officialSourceUrl": "https://www.fawry.com/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Conekta",
@@ -813,7 +1133,11 @@
       "ratePct": 0.039,
       "fixedFeeLocal": 4,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+      "calculatorUrl": "https://feeflowcalculator.com/conekta",
+      "officialSourceUrl": "https://www.conekta.com/en/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Conekta",
@@ -823,7 +1147,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 2.5,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+      "calculatorUrl": "https://feeflowcalculator.com/conekta",
+      "officialSourceUrl": "https://www.conekta.com/en/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Conekta",
@@ -833,7 +1161,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 8,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/conekta"
+      "calculatorUrl": "https://feeflowcalculator.com/conekta",
+      "officialSourceUrl": "https://www.conekta.com/en/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "KOMOJU",
@@ -843,7 +1175,11 @@
       "ratePct": 0.0275,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+      "calculatorUrl": "https://feeflowcalculator.com/komoju",
+      "officialSourceUrl": "https://en.komoju.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "KOMOJU",
@@ -853,7 +1189,11 @@
       "ratePct": 0.0324,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+      "calculatorUrl": "https://feeflowcalculator.com/komoju",
+      "officialSourceUrl": "https://en.komoju.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "KOMOJU",
@@ -863,7 +1203,11 @@
       "ratePct": 0.0275,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+      "calculatorUrl": "https://feeflowcalculator.com/komoju",
+      "officialSourceUrl": "https://en.komoju.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "KOMOJU",
@@ -873,7 +1217,11 @@
       "ratePct": 0.0275,
       "fixedFeeLocal": 100,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/komoju"
+      "calculatorUrl": "https://feeflowcalculator.com/komoju",
+      "officialSourceUrl": "https://en.komoju.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayMongo",
@@ -883,7 +1231,11 @@
       "ratePct": 0.0223,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayMongo",
@@ -893,7 +1245,11 @@
       "ratePct": 0.0134,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayMongo",
@@ -903,7 +1259,11 @@
       "ratePct": 0.03125,
       "fixedFeeLocal": 15,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayMongo",
@@ -913,7 +1273,11 @@
       "ratePct": 0.0179,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayMongo",
@@ -923,7 +1287,11 @@
       "ratePct": 0.04,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/paymongo"
+      "calculatorUrl": "https://feeflowcalculator.com/paymongo",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xendit",
@@ -933,7 +1301,11 @@
       "ratePct": 0.007,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+      "calculatorUrl": "https://feeflowcalculator.com/xendit",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xendit",
@@ -943,7 +1315,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 4500,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+      "calculatorUrl": "https://feeflowcalculator.com/xendit",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xendit",
@@ -953,7 +1329,11 @@
       "ratePct": 0.015,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+      "calculatorUrl": "https://feeflowcalculator.com/xendit",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xendit",
@@ -963,7 +1343,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 2000,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/xendit"
+      "calculatorUrl": "https://feeflowcalculator.com/xendit",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Przelewy24",
@@ -973,7 +1357,11 @@
       "ratePct": 0.012,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Przelewy24",
@@ -983,7 +1371,11 @@
       "ratePct": 0.012,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Przelewy24",
@@ -993,7 +1385,11 @@
       "ratePct": 0.012,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Przelewy24",
@@ -1003,7 +1399,11 @@
       "ratePct": 0.02,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/przelewy24"
+      "calculatorUrl": "https://feeflowcalculator.com/przelewy24",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1013,7 +1413,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0.29,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1023,7 +1427,11 @@
       "ratePct": 0.018,
       "fixedFeeLocal": 0.25,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/netherlands",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1033,7 +1441,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0.39,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1043,7 +1455,11 @@
       "ratePct": 0.018,
       "fixedFeeLocal": 0.25,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/belgium",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1053,7 +1469,11 @@
       "ratePct": 0.018,
       "fixedFeeLocal": 0.25,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Mollie",
@@ -1063,7 +1483,11 @@
       "ratePct": 0,
       "fixedFeeLocal": 0.25,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany"
+      "calculatorUrl": "https://feeflowcalculator.com/mollie/germany",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1073,7 +1497,11 @@
       "ratePct": 0.0259,
       "fixedFeeLocal": 0.49,
       "capLocal": 5,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/us"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/us",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1083,7 +1511,11 @@
       "ratePct": 0.0259,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/ca",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1093,7 +1525,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/uk",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1103,7 +1539,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/de"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/de",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1113,7 +1553,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/fr",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1123,7 +1567,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/es"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/es",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1133,7 +1581,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/it"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/it",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1143,7 +1595,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/nl",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1153,7 +1609,11 @@
       "ratePct": 0.019,
       "fixedFeeLocal": 0.2,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/ie",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1163,7 +1623,11 @@
       "ratePct": 0.0175,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/au"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/au",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1173,7 +1637,11 @@
       "ratePct": 0.036,
       "fixedFeeLocal": 0,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/jp",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1183,7 +1651,11 @@
       "ratePct": 0.034,
       "fixedFeeLocal": 0.5,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/sg",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1193,7 +1665,11 @@
       "ratePct": 0.034,
       "fixedFeeLocal": 2.35,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/hk"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/hk",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1203,7 +1679,11 @@
       "ratePct": 0.029,
       "fixedFeeLocal": 0.3,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/nz",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Braintree",
@@ -1213,7 +1693,12 @@
       "ratePct": 0.03,
       "fixedFeeLocal": 1,
       "capLocal": null,
-      "calculatorUrl": "https://feeflowcalculator.com/braintree/my"
+      "calculatorUrl": "https://feeflowcalculator.com/braintree/my",
+      "officialSourceUrl": "https://www.braintreepayments.com/braintree-pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

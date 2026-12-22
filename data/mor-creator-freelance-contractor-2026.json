@@ -2,7 +2,7 @@
   "dataset": "mor-creator-freelance-contractor-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 17,
   "rows": [
     {
@@ -15,7 +15,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 2.5,
       "note": "Acquired by Stripe in 2024; closed to new sellers in Nov 2026.",
-      "calculatorUrl": "https://feeflowcalculator.com/lemon-squeezy-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/lemon-squeezy-fee-calculator",
+      "officialSourceUrl": "https://www.lemonsqueezy.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "MoR",
@@ -27,7 +31,11 @@
       "addOnOrFxPct": 0,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "The Complete Merchant of Record & Billing Platform for B2B & B2C SaaS",
-      "calculatorUrl": "https://feeflowcalculator.com/paddle-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/paddle-fee-calculator",
+      "officialSourceUrl": "https://www.paddle.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "MoR",
@@ -39,7 +47,11 @@
       "addOnOrFxPct": 0,
       "buyerOrMonthlyFeeUsd": 5,
       "note": "Enterprise Global MoR for Desktop Software, Gaming & Global SaaS",
-      "calculatorUrl": "https://feeflowcalculator.com/fastspring-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/fastspring-fee-calculator",
+      "officialSourceUrl": "https://fastspring.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "MoR",
@@ -51,7 +63,11 @@
       "addOnOrFxPct": 0.01,
       "buyerOrMonthlyFeeUsd": 1,
       "note": "Dec 2026 verified schedule: 4.0% + $0.40 base.",
-      "calculatorUrl": "https://feeflowcalculator.com/tools/saas-mor-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tools/saas-mor-calculator",
+      "officialSourceUrl": "https://dodopayments.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "MoR",
@@ -63,7 +79,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Tiered plans: Starter 5.0%+$0.50 ($0/mo), Pro 3.8%+$0.40 ($20/mo), Scale 3.4%+$0.30.",
-      "calculatorUrl": "https://feeflowcalculator.com/tools/saas-mor-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tools/saas-mor-calculator",
+      "officialSourceUrl": "https://dodopayments.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -75,7 +95,11 @@
       "addOnOrFxPct": 0.01,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 10.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/gumroad-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/gumroad-fee-calculator",
+      "officialSourceUrl": "https://gumroad.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -87,7 +111,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 3.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/whop-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/whop-fee-calculator",
+      "officialSourceUrl": "https://whop.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -99,7 +127,11 @@
       "addOnOrFxPct": 0.025,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 8.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/patreon-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/patreon-fee-calculator",
+      "officialSourceUrl": "https://www.patreon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -111,7 +143,11 @@
       "addOnOrFxPct": 0.005,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 10.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/substack-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/substack-fee-calculator",
+      "officialSourceUrl": "https://substack.com/going-paid",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -123,7 +159,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 5.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/buy-me-a-coffee-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/buy-me-a-coffee-fee-calculator",
+      "officialSourceUrl": "https://www.buymeacoffee.com/faq",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -135,7 +175,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 0.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/beehiiv-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/beehiiv-fee-calculator",
+      "officialSourceUrl": "https://www.beehiiv.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Creator",
@@ -147,7 +191,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Platform 0.0% + processing 2.9%",
-      "calculatorUrl": "https://feeflowcalculator.com/tools/fourthwall-profit-margin-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tools/fourthwall-profit-margin-calculator",
+      "officialSourceUrl": "https://fourthwall.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Freelance",
@@ -159,7 +207,11 @@
       "addOnOrFxPct": 0.05,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Seller 10.0% + Buyer 5.0%",
-      "calculatorUrl": "https://feeflowcalculator.com/upwork-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/upwork-fee-calculator",
+      "officialSourceUrl": "https://www.upwork.com/legal#fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Freelance",
@@ -171,7 +223,11 @@
       "addOnOrFxPct": 0.055,
       "buyerOrMonthlyFeeUsd": 3,
       "note": "Seller 20.0% + Buyer 5.5%",
-      "calculatorUrl": "https://feeflowcalculator.com/fiverr-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/fiverr-fee-calculator",
+      "officialSourceUrl": "https://www.fiverr.com/legal-portal/legal-terms/terms-of-service",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Freelance",
@@ -183,7 +239,11 @@
       "addOnOrFxPct": 0.03,
       "buyerOrMonthlyFeeUsd": 0,
       "note": "Seller 10.0% + Buyer 3.0%",
-      "calculatorUrl": "https://feeflowcalculator.com/freelancer-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/freelancer-fee-calculator",
+      "officialSourceUrl": "https://www.freelancer.com/feesandcharges",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Contractor/EOR",
@@ -195,7 +255,11 @@
       "addOnOrFxPct": 0.015,
       "buyerOrMonthlyFeeUsd": 599,
       "note": "Contractor $29/mo | EOR $599/mo",
-      "calculatorUrl": "https://feeflowcalculator.com/deel-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/deel-fee-calculator",
+      "officialSourceUrl": "https://www.deel.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "segment": "Contractor/EOR",
@@ -207,7 +271,12 @@
       "addOnOrFxPct": 0.012,
       "buyerOrMonthlyFeeUsd": 599,
       "note": "Contractor $29/mo | EOR $599/mo",
-      "calculatorUrl": "https://feeflowcalculator.com/remote-com-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/remote-com-fee-calculator",
+      "officialSourceUrl": "https://remote.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

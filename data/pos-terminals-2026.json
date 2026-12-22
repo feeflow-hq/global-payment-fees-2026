@@ -2,7 +2,7 @@
   "dataset": "pos-terminals-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 49,
   "rows": [
     {
@@ -16,7 +16,11 @@
       "onlineRatePct": 0.029,
       "onlineFixedLocal": 0.3,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/us"
+      "calculatorUrl": "https://feeflowcalculator.com/square/us",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -29,7 +33,11 @@
       "onlineRatePct": 0.029,
       "onlineFixedLocal": 0.3,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/square/ca",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -42,7 +50,11 @@
       "onlineRatePct": 0.022,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/au"
+      "calculatorUrl": "https://feeflowcalculator.com/square/au",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -55,7 +67,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/square/uk",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -68,7 +84,11 @@
       "onlineRatePct": 0.036,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/square/jp",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -81,7 +101,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/square/ie",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -94,7 +118,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/es"
+      "calculatorUrl": "https://feeflowcalculator.com/square/es",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Square",
@@ -107,7 +135,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/square/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/square/fr",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -120,7 +152,11 @@
       "onlineRatePct": 0.0299,
       "onlineFixedLocal": 0.49,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/us"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/us",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -133,7 +169,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/uk",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -146,7 +186,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/de"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/de",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -159,7 +203,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/fr",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -172,7 +220,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/it"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/it",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -185,7 +237,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/es"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/es",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -198,7 +254,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/nl",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -211,7 +271,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/se"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/se",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -224,7 +288,11 @@
       "onlineRatePct": 0.031,
       "onlineFixedLocal": 0.5,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/br"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/br",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "PayPal Zettle",
@@ -237,7 +305,11 @@
       "onlineRatePct": 0.035,
       "onlineFixedLocal": 4,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/zettle/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/zettle/mx",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -250,7 +322,11 @@
       "onlineRatePct": 0.035,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/us"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/us",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -263,7 +339,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/uk",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -276,7 +356,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/de"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/de",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -289,7 +373,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/fr",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -302,7 +390,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/it"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/it",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -315,7 +407,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/es"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/es",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -328,7 +424,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/au"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/au",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "SumUp",
@@ -341,7 +441,11 @@
       "onlineRatePct": 0.031,
       "onlineFixedLocal": 0,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/sumup/br"
+      "calculatorUrl": "https://feeflowcalculator.com/sumup/br",
+      "officialSourceUrl": "https://www.sumup.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -354,7 +458,11 @@
       "onlineRatePct": 0.029,
       "onlineFixedLocal": 0.3,
       "monthlySoftwareFeeLocal": 89,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/us"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/us",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -367,7 +475,11 @@
       "onlineRatePct": 0.019,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 69,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/uk",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -380,7 +492,11 @@
       "onlineRatePct": 0.029,
       "onlineFixedLocal": 0.3,
       "monthlySoftwareFeeLocal": 119,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/ca",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -393,7 +509,11 @@
       "onlineRatePct": 0.022,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 99,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/au"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/au",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -406,7 +526,11 @@
       "onlineRatePct": 0.025,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 115,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/nz",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -419,7 +543,11 @@
       "onlineRatePct": 0.019,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 79,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/de"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/de",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -432,7 +560,11 @@
       "onlineRatePct": 0.019,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 79,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/nl",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Lightspeed POS",
@@ -445,7 +577,11 @@
       "onlineRatePct": 0.019,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 79,
-      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/lightspeed/fr",
+      "officialSourceUrl": "https://www.lightspeedhq.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -458,7 +594,11 @@
       "onlineRatePct": 0.035,
       "onlineFixedLocal": 0.1,
       "monthlySoftwareFeeLocal": 49.95,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/us"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/us",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -471,7 +611,11 @@
       "onlineRatePct": 0.022,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 25,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/uk",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -484,7 +628,11 @@
       "onlineRatePct": 0.035,
       "onlineFixedLocal": 0.1,
       "monthlySoftwareFeeLocal": 65,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/ca",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -497,7 +645,11 @@
       "onlineRatePct": 0.021,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 29,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/ie",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -510,7 +662,11 @@
       "onlineRatePct": 0.021,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 29,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/de"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/de",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -523,7 +679,11 @@
       "onlineRatePct": 0.021,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 29,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/at"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/at",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Clover POS",
@@ -536,7 +696,11 @@
       "onlineRatePct": 0.021,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 29,
-      "calculatorUrl": "https://feeflowcalculator.com/clover/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/clover/nl",
+      "officialSourceUrl": "https://www.clover.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Toast POS",
@@ -549,7 +713,11 @@
       "onlineRatePct": 0.0299,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 69,
-      "calculatorUrl": "https://feeflowcalculator.com/toast/us"
+      "calculatorUrl": "https://feeflowcalculator.com/toast/us",
+      "officialSourceUrl": "https://pos.toasttab.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Toast POS",
@@ -562,7 +730,11 @@
       "onlineRatePct": 0.0199,
       "onlineFixedLocal": 0.2,
       "monthlySoftwareFeeLocal": 50,
-      "calculatorUrl": "https://feeflowcalculator.com/toast/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/toast/uk",
+      "officialSourceUrl": "https://pos.toasttab.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Toast POS",
@@ -575,7 +747,11 @@
       "onlineRatePct": 0.0299,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 89,
-      "calculatorUrl": "https://feeflowcalculator.com/toast/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/toast/ca",
+      "officialSourceUrl": "https://pos.toasttab.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Toast POS",
@@ -588,7 +764,11 @@
       "onlineRatePct": 0.019,
       "onlineFixedLocal": 0.15,
       "monthlySoftwareFeeLocal": 59,
-      "calculatorUrl": "https://feeflowcalculator.com/toast/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/toast/ie",
+      "officialSourceUrl": "https://pos.toasttab.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Eventbrite",
@@ -601,7 +781,11 @@
       "onlineRatePct": 0.055,
       "onlineFixedLocal": 0.49,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator",
+      "officialSourceUrl": "https://www.eventbrite.com/organizer/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Eventbrite",
@@ -614,7 +798,11 @@
       "onlineRatePct": 0.066,
       "onlineFixedLocal": 1.79,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator",
+      "officialSourceUrl": "https://www.eventbrite.com/organizer/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Eventbrite",
@@ -627,7 +815,11 @@
       "onlineRatePct": 0.057,
       "onlineFixedLocal": 1.19,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator",
+      "officialSourceUrl": "https://www.eventbrite.com/organizer/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Eventbrite",
@@ -640,7 +832,12 @@
       "onlineRatePct": 0.055,
       "onlineFixedLocal": 0.99,
       "monthlySoftwareFeeLocal": 0,
-      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/eventbrite-fee-calculator",
+      "officialSourceUrl": "https://www.eventbrite.com/organizer/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

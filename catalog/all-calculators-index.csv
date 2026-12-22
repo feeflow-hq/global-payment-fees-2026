@@ -1,10 +1,10 @@
 slug,name,category,tier,url
 2checkout-fee-calculator,2Checkout Fee Calculator 2026 | MoR Math,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/2checkout-fee-calculator
-affirm-adaptive-checkout-fee-calculator,Affirm Adaptive Checkout Fee Calculator 2026 | 0% APR Subsidized Rate Auditor,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/affirm-adaptive-checkout-fee-calculator
+affirm-adaptive-checkout-fee-calculator,Affirm Adaptive Checkout Fee Calculator 2026 | MDR vs AOV Lift Breakeven,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/affirm-adaptive-checkout-fee-calculator
 allegro-fee-calculator,Kalkulator Prowizji Allegro 2026 | Zysk Sprzedawcy,Marketplace,tier_b_standard,https://feeflowcalculator.com/allegro-fee-calculator
 allegro-seller-fee-calculator,Allegro Seller Fee Calculator 2026 | Polish Marketplace Commission & Smart! Audit,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/allegro-seller-fee-calculator
-aloha-ncr-pos-fee-calculator,NCR Aloha POS Fee Calculator 2026: Enterprise IC+ vs Blended Rates,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/aloha-ncr-pos-fee-calculator
-amazon-fee-calculator,Amazon FBA Fee Calculator 2026 | Profit Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/amazon-fee-calculator
+aloha-ncr-pos-fee-calculator,NCR Aloha POS Fee Calculator 2026: Enterprise IC+ vs Blended Rates,POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/aloha-ncr-pos-fee-calculator
+amazon-fee-calculator,Amazon FBA Fee Calculator 2026 | Profit Math,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/amazon-fee-calculator
 argentina-mercadopago-iibb-calculator,Calculadora Mercado Pago IIBB y Comisiones Argentina (2026) | SIRCUPA,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/argentina-mercadopago-iibb-calculator
 australia-payment-gateway-fees,Fee Calculator Australia (2026) [AUD],Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/australia-payment-gateway-fees
 backmarket-refurbished-fee-calculator,Back Market Seller Fee Calculator (2026) | Refurbished Electronics,Marketplace,tier_b_standard,https://feeflowcalculator.com/backmarket-refurbished-fee-calculator
@@ -12,9 +12,10 @@ beehiiv-fee-calculator,beehiiv Fee Calculator [2026] | Net Creator Payout,Creato
 benefit-bahrain-fee-calculator,BenefitPay Fee Calculator Bahrain | CBB 0.5% Cap vs Credit Cards,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/benefit-bahrain-fee-calculator
 bigcommerce-fee-calculator,BigCommerce Fee Calculator 2026 | Platform Math,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/bigcommerce-fee-calculator
 bizum-ecommerce-fee-calculator,Calculadora Bizum Empresas y eCommerce (2026) | España,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/bizum-ecommerce-fee-calculator
+bnpl,"BNPL & Patient Financing Fee Calculators (2026) — Klarna, Afterpay, Affirm, CareCredit",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/bnpl
 bol-com-fee-calculator,Bol.com Fee Calculator 2026 | Verkoper Commissie,Marketplace,tier_b_standard,https://feeflowcalculator.com/bol-com-fee-calculator
 bol-com-partner-fee-calculator,Bol.com Partner Fee Calculator 2026 | Dutch & Belgian Commission Auditor,Marketplace,tier_b_standard,https://feeflowcalculator.com/bol-com-partner-fee-calculator
-bold-pos-fee-calculator,Calculadora Bold Datáfono Colombia 2026 | Comisiones e IVA,Marketplace,tier_b_standard,https://feeflowcalculator.com/bold-pos-fee-calculator
+bold-pos-fee-calculator,Calculadora Bold Datáfono Colombia 2026 | Comisiones e IVA,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/bold-pos-fee-calculator
 braintree-custom-interchange-calculator,Braintree Custom Interchange-Plus Calculator 2026: Flat vs IC+ Rates,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/braintree-custom-interchange-calculator
 brazil-pix-vs-parcelado-antecipacao-calculator,Calculadora Pix vs Parcelado com Antecipação (2026) | Taxa Maquininha,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/brazil-pix-vs-parcelado-antecipacao-calculator
 buy-me-a-coffee-fee-calculator,Buy Me a Coffee Fee Calculator 2026 | Take-Home Math,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/buy-me-a-coffee-fee-calculator
@@ -27,11 +28,11 @@ cdiscount-octopia-fee-calculator,Cdiscount Fee Calculator 2026: Octopia Seller C
 chargebee-fee-calculator,Chargebee Subscription Fee Calculator 2026 | SaaS Billing & Overage Audit,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/chargebee-fee-calculator
 chase-merchant-services-fee-calculator,"Chase Merchant Services Fee Calculator 2026: In-Person, Online & VT",Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/chase-merchant-services-fee-calculator
 chile-transbank-vs-getnet-calculator,Transbank vs Getnet Comisiones Calculadora Chile | Webpay Plus vs Santander,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/chile-transbank-vs-getnet-calculator
-chrono24-fee-calculator,Chrono24 Fee Calculator 2026 | Dealer Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/chrono24-fee-calculator
-circle-so-community-fee-calculator,Circle.so Community Fee Calculator 2026 | Platform Cuts & Break-Even Analysis,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/circle-so-community-fee-calculator
+chrono24-fee-calculator,Chrono24 Fee Calculator 2026 | Dealer Math,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/chrono24-fee-calculator
+circle-so-community-fee-calculator,Circle.so Community Fee Calculator 2026 | 2% Pro vs 1% Business Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/circle-so-community-fee-calculator
 cleverbridge-fee-calculator,Cleverbridge Fee Calculator 2026 | MoR Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/cleverbridge-fee-calculator
 clickbank-fee-calculator,ClickBank Fee Calculator 2026 | Affiliate Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/clickbank-fee-calculator
-clip-pos-fee-calculator,Calculadora Clip (2026) – Comisiones México,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/clip-pos-fee-calculator
+clip-pos-fee-calculator,Calculadora Clip (2026) – Comisiones México,POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/clip-pos-fee-calculator
 clover-flex-mobile-fee-calculator,Clover Flex Fee Calculator 2026: 2.3% Retail vs 2.6% Restaurant Rates,POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/clover-flex-mobile-fee-calculator
 colombia-wompi-vs-pse-tax-calculator,Calculadora Wompi vs PSE Colombia (2026) | Retefuente DIAN,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/colombia-wompi-vs-pse-tax-calculator
 coupang-fee-calculator,Coupang Fee Calculator 2026 | Seller Fees Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/coupang-fee-calculator
@@ -41,8 +42,8 @@ deel-fee-calculator,Deel Fee Calculator 2026 | Contractor & EoR Payroll Math,Fre
 depop-fee-calculator,Depop Fee Calculator 2026 | Reseller Profit Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/depop-fee-calculator
 digistore24-fee-calculator,Digistore24 Fee Calculator 2026 | Vendor Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/digistore24-fee-calculator
 dodo-payments-fee-calculator,Dodo Payments Fee Calculator 2026 | AI & Developer MoR,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/dodo-payments-fee-calculator
-ebay-fee-calculator,eBay Fee & Profit Calculator 2026: Exact Seller Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/ebay-fee-calculator
-elavon-merchant-fee-calculator,Elavon Merchant Fee Calculator 2026: Tiered & Interchange-Plus Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/elavon-merchant-fee-calculator
+ebay-fee-calculator,eBay Fee & Profit Calculator 2026: Exact Seller Math,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/ebay-fee-calculator
+elavon-merchant-fee-calculator,Elavon Merchant Fee Calculator 2026: Tiered & Interchange-Plus Rates,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/elavon-merchant-fee-calculator
 etsy-fee-calculator,Etsy Fee Calculator 2026: Exact Seller Profit & Cut,Marketplace,tier_b_standard,https://feeflowcalculator.com/etsy-fee-calculator
 etsy-offsite-ads-fee-calculator,Etsy Offsite Ads Fee Calculator 2026 | 12% vs 15% Stacked Fee Audit,Marketplace,tier_b_standard,https://feeflowcalculator.com/etsy-offsite-ads-fee-calculator
 eu-psd2-surcharge-compliance-calculator,EU PSD2 Credit Card Surcharge Compliance Calculator | Article 62(4),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/eu-psd2-surcharge-compliance-calculator
@@ -54,16 +55,17 @@ fiverr-fee-calculator,Fiverr Fee Calculator 2026: Exact Seller Take-Home,Freelan
 flipkart-fee-calculator,Flipkart Fee Calculator 2026 | Commission Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/flipkart-fee-calculator
 fourthwall-fee-calculator,Fourthwall Fee Calculator [2026] | Net Creator Profit,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/fourthwall-fee-calculator
 france-carte-bancaire-vs-visa-calculator,Carte Bancaire CB vs Visa / Mastercard Commission Calculateur | France,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/france-carte-bancaire-vs-visa-calculator
+freelance,"Freelance, Creator, Events & SaaS MoR Fee Calculators (2026) — Upwork, Gumroad, Paddle, Eventbrite",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/freelance
 freelancer-fee-calculator,Freelancer.com Fee Calculator 2026,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/freelancer-fee-calculator
-freshbooks-fee-calculator,FreshBooks Stripe Charges & Fee Calculator 2026,Accounting & Treasury FX,tier_a_multi_tier,https://feeflowcalculator.com/freshbooks-fee-calculator
+freshbooks-fee-calculator,FreshBooks Stripe Charges & Fee Calculator 2026,Accounting & Treasury FX,tier_b_standard,https://feeflowcalculator.com/freshbooks-fee-calculator
 g2a-fee-calculator,G2A Fee Calculator 2026 | Digital Game Key & Payout Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/g2a-fee-calculator
+gateways,"Payment Gateway Fee Calculators (2026) — Online, Regional & Invoicing",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/gateways
 germany-girocard-vs-credit-card-calculator,Girocard vs Kreditkarte Gebühren Rechner für Händler | Deutschland,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/germany-girocard-vs-credit-card-calculator
 ghost-org-membership-fee-calculator,Ghost CMS Membership Fee Calculator 2026 | 0% Platform Cut vs Substack 10%,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/ghost-org-membership-fee-calculator
 global-payments-fee-calculator,Global Payments Fee Calculator 2026: Heartland & Acquirer Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/global-payments-fee-calculator
 goat-fee-calculator,GOAT Fee Calculator 2026 | Reseller Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/goat-fee-calculator
 grailed-fee-calculator,Grailed Fee Calculator 2026 | Resale Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/grailed-fee-calculator
 gumroad-fee-calculator,Gumroad Fee Calculator (2026) | 10% Math,Creator & MoR,tier_a_multi_tier,https://feeflowcalculator.com/gumroad-fee-calculator
-gumroad-vs-lemon-squeezy-fee-calculator,Gumroad vs Lemon Squeezy Fee Calculator 2026 | Side-by-Side MoR Margin Comparison,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/gumroad-vs-lemon-squeezy-fee-calculator
 guru-fee-calculator,Guru.com Fee Calculator 2026 | Escrow Math,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/guru-fee-calculator
 housecall-pro-fee-calculator,Housecall Pro Fee Calculator (2026),Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/housecall-pro-fee-calculator
 india-freelance-usd-inward-remittance-calculator,India Freelance USD Inward Remittance Calculator | Wise vs Skydo vs PayPal,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/india-freelance-usd-inward-remittance-calculator
@@ -79,20 +81,21 @@ knet-kuwait-fee-calculator,KNET Fee Calculator Kuwait | Domestic Debit vs Visa &
 ko-fi-fee-calculator,Ko-fi Fee Calculator 2026 | 0% Tip Cut & Gold Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/ko-fi-fee-calculator
 kogan-fee-calculator,Kogan Marketplace Fee Calculator 2026 | Seller Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/kogan-fee-calculator
 kushki-fee-calculator,Kushki Fee Calculator (2026),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/kushki-fee-calculator
-lavu-pos-fee-calculator,Lavu POS Fee Calculator 2026: 2.49% Standard vs 0% Dual Pricing,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/lavu-pos-fee-calculator
-lazada-fee-calculator,Lazada Fee Calculator 2026 | Seller Commission Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/lazada-fee-calculator
+lavu-pos-fee-calculator,Lavu POS Fee Calculator 2026: 2.49% Standard vs 0% Dual Pricing,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/lavu-pos-fee-calculator
+lazada-fee-calculator,Lazada Fee Calculator 2026 | Seller Commission Math,Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/lazada-fee-calculator
 lemon-squeezy-fee-calculator,Lemon Squeezy Fee Calculator 2026: 5% + 50¢ MoR & Net Pay,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/lemon-squeezy-fee-calculator
 lianlian-global-fee-calculator,LianLian Global Fee Calculator 2026 | Cross-Border Payout Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/lianlian-global-fee-calculator
-lightspeed-restaurant-pos-fee-calculator,Lightspeed Restaurant POS Fee Calculator 2026: 2.60% vs 0.50% Gateway Penalty,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/lightspeed-restaurant-pos-fee-calculator
-maxio-chargify-fee-calculator,Maxio (Chargify) Fee Calculator 2026 | B2B SaaS Billing & TCO Engine,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/maxio-chargify-fee-calculator
+lightspeed-restaurant-pos-fee-calculator,Lightspeed Restaurant POS Fee Calculator 2026: 2.60% vs 0.50% Gateway Penalty,POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/lightspeed-restaurant-pos-fee-calculator
+marketplaces,"Marketplace & Fulfillment Fee Calculators (2026) — Amazon, Walmart WFS, Shopee, eBay, Etsy",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/marketplaces
+maxio-chargify-fee-calculator,Maxio (Chargify) Fee Calculator 2026 | B2B SaaS Billing & TCO Engine,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/maxio-chargify-fee-calculator
 meesho-fee-calculator,Meesho Fee & RTO Calculator 2026 | Courier Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/meesho-fee-calculator
-mercadolibre-fee-calculator,Calculadora Comisiones Mercado Libre 2026,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/mercadolibre-fee-calculator
+mercadolibre-fee-calculator,Calculadora Comisiones Mercado Libre 2026,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/mercadolibre-fee-calculator
 mercari-buyer-vs-seller-fee-calculator,Mercari Buyer vs Seller Fee Calculator 2026 | Dynamic Service Fee & Payout Audit,Marketplace,tier_b_standard,https://feeflowcalculator.com/mercari-buyer-vs-seller-fee-calculator
 mercari-fee-calculator,Mercari Fee Calculator 2026: Exact Seller Payout,Marketplace,tier_b_standard,https://feeflowcalculator.com/mercari-fee-calculator
 mexico-sat-tax-retention-calculator,"Calculadora Retenciones SAT México (2026) | Clip, Stripe, Mercado Pago",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/mexico-sat-tax-retention-calculator
 mighty-networks-fee-calculator,Mighty Networks Fee Calculator 2026 | Platform Cuts & Stripe Connect Breakdown,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/mighty-networks-fee-calculator
-mindbody-merchant-fee-calculator,Mindbody Payments Fee Calculator 2026: In-Person vs Recurring Autopay Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/mindbody-merchant-fee-calculator
-moniepoint-pos-fee-calculator,Moniepoint POS Fee Calculator (2026),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/moniepoint-pos-fee-calculator
+mindbody-merchant-fee-calculator,Mindbody Payments Fee Calculator 2026: Autopay vs Swiped & ACH Benchmarks,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/mindbody-merchant-fee-calculator
+moniepoint-pos-fee-calculator,Moniepoint POS Fee Calculator (2026),Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/moniepoint-pos-fee-calculator
 netcash-south-africa-fee-calculator,Netcash Fee Calculator South Africa | Debit Orders vs Cards vs Instant EFT,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/netcash-south-africa-fee-calculator
 new-zealand-payment-gateway-comparison,New Zealand Payment Gateway Fee Comparison | EFTPOS vs Stripe NZ,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/new-zealand-payment-gateway-comparison
 nigeria-paystack-vs-moniepoint-calculator,Paystack vs Moniepoint Fee Calculator Nigeria | POS & Online Checkout,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/nigeria-paystack-vs-moniepoint-calculator
@@ -102,36 +105,35 @@ noon-uae-seller-fee-calculator,Noon UAE Seller Fee Calculator 2026 | FBN vs Dire
 nowpayments-fee-calculator,NOWPayments Fee Calculator [2026] | Net Crypto Payout,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/nowpayments-fee-calculator
 ofx-international-transfer-fee-calculator,OFX International Transfer Fee Calculator 2026 | Corporate FX Spread & Bank Audit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/ofx-international-transfer-fee-calculator
 otto-fee-calculator,OTTO Gebührenrechner 2026 | Provision & Gewinn,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/otto-fee-calculator
-otto-market-fee-calculator,OTTO Market Fee Calculator 2026: German Seller Commission & VAT Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/otto-market-fee-calculator
+otto-market-fee-calculator,"OTTO Market Fee Calculator 2026 | â‚¬99.90/mo Base, 7%â€“22% Commission & EU VAT",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/otto-market-fee-calculator
 oxxo-pay-mexico-fee-calculator,OXXO Pay Calculadora Comisiones México | Conekta vs Openpay vs Stripe,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/oxxo-pay-mexico-fee-calculator
 paddle-fee-calculator,Paddle Fee Calculator 2026 | SaaS MoR Math,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/paddle-fee-calculator
-par-brink-pos-fee-calculator,PAR Brink POS Fee Calculator 2026 | Enterprise QSR & Franchise TCO Audit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/par-brink-pos-fee-calculator
+par-brink-pos-fee-calculator,PAR Brink POS Fee Calculator 2026 | Enterprise QSR & Franchise TCO Audit,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/par-brink-pos-fee-calculator
 patreon-fee-calculator,Patreon Fee Calculator 2026 | Creator Math,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/patreon-fee-calculator
-paypal-fee-calculator,PayPal Fee Calculator 2026: Net Payout & Gross-Up Math,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/paypal-fee-calculator
 paypal-goods-and-services-fee-calculator,PayPal Goods & Services Fee Calculator (2026),Payment Gateway,tier_b_standard,https://feeflowcalculator.com/paypal-goods-and-services-fee-calculator
 paypal-pay-in-4-merchant-fee-calculator,PayPal Pay in 4 Fee Calculator 2026 | BNPL Merchant Processing & Klarna Comparison,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/paypal-pay-in-4-merchant-fee-calculator
 paytm,"Paytm Fee & Soundbox Calculator 2026: UPI, Cards & 18% GST",Payment Gateway,tier_a_multi_tier,https://feeflowcalculator.com/paytm
 peopleperhour-fee-calculator,PeoplePerHour Fee Calculator 2026: 20% / 7.5% / 3.5% Tiers,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/peopleperhour-fee-calculator
 philippines-gcash-vs-cod-calculator,GCash Merchant Fee vs COD Failure Loss Calculator | Philippines (QR Ph),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/philippines-gcash-vs-cod-calculator
 pingpong-cross-border-fee-calculator,PingPong Payments Fee Calculator 2026 | Amazon Seller Payout Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/pingpong-cross-border-fee-calculator
-podia-creator-fee-calculator,Podia Fee Calculator 2026: Free 10% vs Mover 0% Tipping Point,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/podia-creator-fee-calculator
+podia-creator-fee-calculator,Podia Fee Calculator 2026: Mover 5% vs Shaker 0% Breakeven Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/podia-creator-fee-calculator
 polar-fee-calculator,Polar.sh Fee Calculator [2026] | MoR Net Payout,Creator & MoR,tier_b_standard,https://feeflowcalculator.com/polar-fee-calculator
+pos,"POS & In-Person Terminal Fee Calculators (2026) — Square, Toast, Clover, SumUp, Clip",Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/pos
 poshmark-fee-calculator,Poshmark Fee Calculator 2026 | Reseller Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/poshmark-fee-calculator
 poshmark-under-15-dollar-fee-calculator,Poshmark Under $15 Fee Calculator 2026 | $2.95 Flat Fee Penalty & Net Payout,Marketplace,tier_b_standard,https://feeflowcalculator.com/poshmark-under-15-dollar-fee-calculator
 privacy-policy,Privacy Policy (2026),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/privacy-policy
-quickbooks-ach-fee-calculator,QuickBooks ACH Fee Calculator 2026 | $10 Cap Math,Accounting & Treasury FX,tier_b_standard,https://feeflowcalculator.com/quickbooks-ach-fee-calculator
+quickbooks-ach-fee-calculator,QuickBooks ACH Fee Calculator 2026 | $10 Cap Math,Accounting & Treasury FX,tier_a_multi_tier,https://feeflowcalculator.com/quickbooks-ach-fee-calculator
 rakuten-fee-calculator,Rakuten Ichiba Fee Calculator 2026 | Merchant Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/rakuten-fee-calculator
 rakuten-ichiba-fee-calculator,Rakuten Ichiba Seller Fee Calculator 2026 | Japan Marketplace Commission & Plan Auditor,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/rakuten-ichiba-fee-calculator
-recurly-fee-calculator,Recurly Subscription Fee Calculator 2026 | SaaS Billing & Churn ROI Audit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/recurly-fee-calculator
+recurly-fee-calculator,Recurly Subscription Fee Calculator 2026 | SaaS Billing & Churn ROI Audit,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/recurly-fee-calculator
 redsys-tpv-virtual-fee-calculator,Redsys TPV Virtual Calculadora Comisiones | España Bancos vs Stripe,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/redsys-tpv-virtual-fee-calculator
 remitly-business-remittance-calculator,Remitly Business Remittance Fee Calculator 2026 | Contractor Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/remitly-business-remittance-calculator
 remote-com-fee-calculator,Remote.com Fee Calculator 2026 ($29/mo Contractor & EoR),Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/remote-com-fee-calculator
-revel-systems-pos-fee-calculator,Revel Systems POS Fee Calculator 2026: Revel Advantage 2.15% Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/revel-systems-pos-fee-calculator
+revel-systems-pos-fee-calculator,Revel Systems POS Fee Calculator 2026: Revel Advantage 2.15% Rates,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/revel-systems-pos-fee-calculator
 reverb-fee-calculator,Reverb Fee Calculator [2026] | Net Musician Profit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/reverb-fee-calculator
 saudi-mada-fee-cap-calculator,Saudi Mada Fee Cap Calculator (2026) | SAMA SAR 40 Limit & VAT,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/saudi-mada-fee-cap-calculator
-servicetitan-payments-fee-calculator,ServiceTitan Payments Fee Calculator 2026: Card vs ACH Savings Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/servicetitan-payments-fee-calculator
-sezzle-merchant-fee-calculator,Sezzle Merchant Fee Calculator 2026 | BNPL Take Rate & Margin Audit,BNPL & Financing,tier_b_standard,https://feeflowcalculator.com/sezzle-merchant-fee-calculator
-shopee-fee-calculator,Shopee Seller Fee Calculator (2026),Marketplace,tier_b_standard,https://feeflowcalculator.com/shopee-fee-calculator
+servicetitan-payments-fee-calculator,ServiceTitan Payments Fee Calculator 2026: Card vs ACH & Surcharge Math,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/servicetitan-payments-fee-calculator
+shopee-fee-calculator,Shopee Seller Fee Calculator (2026),Marketplace,tier_a_multi_tier,https://feeflowcalculator.com/shopee-fee-calculator
 shopify-fee-calculator,Shopify Fee Calculator 2026 | Gateway Math,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/shopify-fee-calculator
 shopify-third-party-penalty-calculator,"Shopify Third-Party Payment Fee Calculator 2026: 2%, 1% & 0.5% Tax",POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/shopify-third-party-penalty-calculator
 singapore-paynow-vs-stripe-calculator,PayNow Corporate vs Stripe Singapore Fee Calculator | Save 99% MDR,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/singapore-paynow-vs-stripe-calculator
@@ -139,15 +141,14 @@ skool-fee-calculator,Skool Fee Calculator 2026 | Community Net Take-Home,Creator
 skydo-freelance-remittance-calculator,Skydo B2B Remittance Calculator 2026 | Flat $19/$29 Fee vs PayPal 8% FX Spread,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/skydo-freelance-remittance-calculator
 south-africa-yoco-vs-payfast-calculator,Yoco vs PayFast Fee Calculator | South Africa (SARS 15% VAT),Payment Gateway,tier_b_standard,https://feeflowcalculator.com/south-africa-yoco-vs-payfast-calculator
 spain-bizum-vs-redsys-calculator,Bizum vs Redsys TPV Virtual Comisiones Calculadora | España e-Commerce,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/spain-bizum-vs-redsys-calculator
-spoton-pos-fee-calculator,SpotOn POS Fee Calculator 2026: 2.49% Standard vs 0% Dual Pricing Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/spoton-pos-fee-calculator
-square-register-pos-fee-calculator,Square Register Fee Calculator 2026: 2.6% In-Person vs Afterpay BNPL Rates,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/square-register-pos-fee-calculator
-square-virtual-terminal-fee-calculator,Square Virtual Terminal Fee Calculator 2026: Manual Entry (3.5% + $0.15),POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/square-virtual-terminal-fee-calculator
+spoton-pos-fee-calculator,SpotOn POS Fee Calculator 2026: Blended vs Interchange-Plus vs Dual Pricing,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/spoton-pos-fee-calculator
+square-register-pos-fee-calculator,Square Register Fee Calculator 2026: 2.6% In-Person vs Afterpay BNPL Rates,POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/square-register-pos-fee-calculator
+square-virtual-terminal-fee-calculator,Square Virtual Terminal Fee Calculator 2026: Manual Entry (3.5% + $0.15),POS & Ecommerce,tier_a_multi_tier,https://feeflowcalculator.com/square-virtual-terminal-fee-calculator
 squarespace-fee-calculator,Squarespace Fee Calculator 2026 | Store Math,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/squarespace-fee-calculator
 stan-store-fee-calculator,Stan Store Fee Calculator 2026 | Creator Take-Home,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/stan-store-fee-calculator
 statrys-business-account-calculator,Statrys Business Account Fee Calculator 2026 | Multi-Currency Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/statrys-business-account-calculator
 stockx-fee-calculator,StockX Fee Calculator 2026 | Level 1–5 Sneaker Reseller Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/stockx-fee-calculator
-stripe-billing-metered-usage-calculator,Stripe Billing & Metered Usage Fee Calculator 2026 | True Stacking TCO,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-billing-metered-usage-calculator
-stripe-fee-calculator,Stripe Fee Calculator 2026: Net Payout & Gross-Up Math,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-fee-calculator
+stripe-billing-metered-usage-calculator,Stripe Billing & Metered Usage Fee Calculator 2026 | 0.7% Stack & Tier Breakeven,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-billing-metered-usage-calculator
 stripe-keyed-in-fee-calculator,Stripe Keyed-In Fee Calculator 2026: Manual Card Entry (3.4% + $0.30),Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-keyed-in-fee-calculator
 stripe-tax-and-billing-calculator,Stripe Tax and Billing Calculator 2026: Total SaaS Stack Take Rate,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-tax-and-billing-calculator
 stripe-vs-paypal,Stripe vs PayPal Fees Calculator 2026: Which Is Cheaper?,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/stripe-vs-paypal
@@ -162,23 +163,21 @@ tebex-fee-calculator,Tebex Gaming Fee Calculator [2026] | Game Server Math,Regio
 terms-of-service,Terms of Service (2026),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/terms-of-service
 thinkific-course-fee-calculator,Thinkific Course Fee Calculator 2026: 0% Platform vs Thinkific Payments Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/thinkific-course-fee-calculator
 tiktok-shop-fee-calculator,TikTok Shop Fee Calculator 2026 | Commission Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/tiktok-shop-fee-calculator
-toast-pos-fee-calculator,Toast POS Fee Calculator 2026: 2.49% vs 2.99% Pay-As-You-Go Math,POS & Ecommerce,tier_b_standard,https://feeflowcalculator.com/toast-pos-fee-calculator
 tokopedia-fee-calculator,Kalkulator Biaya Admin Tokopedia 2026,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/tokopedia-fee-calculator
 toptal-fee-calculator,Toptal Fee Calculator 2026 | 0% Freelancer Fee Engine,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/toptal-fee-calculator
-touchbistro-pos-fee-calculator,TouchBistro POS Fee Calculator 2026: 2.49% Restaurant Rate Schedule,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/touchbistro-pos-fee-calculator
-trademe-fee-calculator,Trade Me Fee Calculator (2026) | NZ Success Fees,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/trademe-fee-calculator
+touchbistro-pos-fee-calculator,TouchBistro POS Fee Calculator 2026: 2.49% Restaurant Rate Schedule,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/touchbistro-pos-fee-calculator
+trademe-fee-calculator,Trade Me Fee Calculator (2026) | NZ Success Fees,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/trademe-fee-calculator
 twint-fee-calculator,TWINT Gebühren Rechner Schweiz 2026 | Händler,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/twint-fee-calculator
 uae-jaywan-vs-visa-calculator,UAE Jaywan vs Visa Credit Card Fee Calculator | CBUAE 0.8% Rail,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/uae-jaywan-vs-visa-calculator
 uk-interchange-cap-markup-calculator,UK Merchant Processing Markup Above Interchange Cap Calculator,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/uk-interchange-cap-markup-calculator
 upwork-fee-calculator,Upwork Fee Calculator (2026) | Freelancer Payouts,Freelance & Global Pay,tier_b_standard,https://feeflowcalculator.com/upwork-fee-calculator
 uscreen-video-streaming-fee-calculator,Uscreen Video Streaming Fee Calculator 2026 | Per-Subscriber Take Rate Audit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/uscreen-video-streaming-fee-calculator
-vagaro-pos-fee-calculator,Vagaro POS Fee Calculator 2026: 2.20% In-Person vs 2.75% Online Rates,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/vagaro-pos-fee-calculator
+vagaro-pos-fee-calculator,Vagaro POS Fee Calculator 2026: 2.20% In-Person vs 2.75% Online Rates,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/vagaro-pos-fee-calculator
 vimeo-ott-streaming-fee-calculator,Vimeo OTT Streaming Fee Calculator 2026 | Per-Sub Take Rate & PPV Math,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/vimeo-ott-streaming-fee-calculator
 vinted-fee-calculator,Vinted Fee Calculator 2026 | Buyer Protection Math,Marketplace,tier_b_standard,https://feeflowcalculator.com/vinted-fee-calculator
 walmart-marketplace-fee-calculator,Walmart Marketplace Seller Fee Calculator (2026),Marketplace,tier_b_standard,https://feeflowcalculator.com/walmart-marketplace-fee-calculator
 walmart-referral-fee-calculator,Walmart Referral Fee Calculator 2026 | Category Commission & Payout Audit,Marketplace,tier_b_standard,https://feeflowcalculator.com/walmart-referral-fee-calculator
 walmart-wfs-storage-fee-calculator,Walmart WFS Storage Fee Calculator (2026),Marketplace,tier_b_standard,https://feeflowcalculator.com/walmart-wfs-storage-fee-calculator
-wave-fee-calculator,Wave Invoicing Fee Calculator 2026 | Starter vs Pro,Accounting & Treasury FX,tier_a_multi_tier,https://feeflowcalculator.com/wave-fee-calculator
 western-union-business-fee-calculator,Western Union Business (Convera) Fee Calculator 2026 | B2B FX & Wire Audit,Accounting & Treasury FX,tier_b_standard,https://feeflowcalculator.com/western-union-business-fee-calculator
 wfs-fee-calculator,Walmart WFS Fee Calculator 2026 ($3.45+ Pick & Net Profit),Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/wfs-fee-calculator
 whatnot-fee-calculator,Whatnot Fee Calculator [2026] | Live Seller Payout,Marketplace,tier_b_standard,https://feeflowcalculator.com/whatnot-fee-calculator
@@ -190,5 +189,4 @@ woocommerce-fee-calculator,WooCommerce Fee Calculator 2026 | Platform Math,POS &
 worldfirst-cross-border-fee-calculator,WorldFirst Cross-Border Fee Calculator 2026 | 0.40% Capped FX vs Amazon ACCS,Accounting & Treasury FX,tier_b_standard,https://feeflowcalculator.com/worldfirst-cross-border-fee-calculator
 worldpay-fee-calculator,Worldpay Fee Calculator 2026: FIS Terminal & Gateway Rates,Payment Gateway,tier_b_standard,https://feeflowcalculator.com/worldpay-fee-calculator
 xe-money-transfer-fee-calculator,XE Money Transfer Fee Calculator 2026 | FX Spread & Mid-Market Rate Auditor,Accounting & Treasury FX,tier_b_standard,https://feeflowcalculator.com/xe-money-transfer-fee-calculator
-zip-merchant-fee-calculator,Zip Co Merchant Fee Calculator 2026 | BNPL Take Rate & Payout Audit,BNPL & Financing,tier_b_standard,https://feeflowcalculator.com/zip-merchant-fee-calculator
-zuora-enterprise-billing-calculator,Zuora Enterprise Billing Fee Calculator 2026 | SaaS TCO & ASC 606 Audit,Regional & Specialized Calculator,tier_b_standard,https://feeflowcalculator.com/zuora-enterprise-billing-calculator
+zuora-enterprise-billing-calculator,Zuora Enterprise Billing TCO Calculator 2026 | Custom ACV vs Stripe Billing,Regional & Specialized Calculator,tier_a_multi_tier,https://feeflowcalculator.com/zuora-enterprise-billing-calculator

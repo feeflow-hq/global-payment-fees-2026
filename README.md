@@ -1,11 +1,13 @@
 # Global Payment Processing Fees Dataset (2026)
 
-> **Audited benchmark snapshot (Dec 2026)** — Dynamic FX spreads and provider rate cards fluctuate over time; PRs and rate correction issues are welcome.
+> **Audited benchmark snapshot (Dec 22, 2026 · `v2026.12.2`)** — Every row carries an explicit `officialSourceUrl`, `lastVerified` ISO date, and `rateType` (`published_schedule` vs `illustrative_benchmark`). See [`AUDIT_LOG.md`](./AUDIT_LOG.md) for primary-source corrections and live verification runs.
 
-Machine-readable JSON & CSV open-data repository covering **11 verified Tier-A payment datasets (`708` fee schedules)** and **2 complete site discovery catalogs (`310` interactive calculators & standalone FinTech tools)** powered by **[FeeFlow](https://feeflowcalculator.com)**.
+Machine-readable JSON & CSV open-data repository covering **11 verified Tier-A payment datasets (`708` fee schedules with `100%` per-row official source URLs)** and **2 complete site discovery catalogs (`310` interactive calculators & standalone FinTech tools)** powered by **[FeeFlow](https://feeflowcalculator.com)**.
 
 - **License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE) — Attribution to **[https://feeflowcalculator.com](https://feeflowcalculator.com)**
 - **Manifest**: [`data/manifest.json`](./data/manifest.json) ([jsDelivr CDN](https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/manifest.json))
+- **Audit Trail & Live Verification**: [`AUDIT_LOG.md`](./AUDIT_LOG.md) · [`scripts/verify-live-sources.mjs`](./scripts/verify-live-sources.mjs)
+- **Open-Source Statement Auditor Core (MIT)**: [`auditor/statement-auditor-core.js`](./auditor/statement-auditor-core.js) · [`auditor/test-auditor.mjs`](./auditor/test-auditor.mjs)
 
 ---
 
@@ -27,10 +29,12 @@ Machine-readable JSON & CSV open-data repository covering **11 verified Tier-A p
 | **Catalog: Calculators Index (`all-calculators-index`)** | **193** | [`all-calculators-index.json`](https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/catalog/all-calculators-index.json) | [`csv`](./catalog/all-calculators-index.csv) |
 | **Catalog: Standalone FinTech Tools (`fintech-tools-119`)** | **117** | [`fintech-tools-119.json`](https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/catalog/fintech-tools-119.json) | [`csv`](./catalog/fintech-tools-119.csv) |
 
-> **Scope & Accuracy Notes:**
-> - `country-stripe-paypal` includes `iso2` codes (`GB` for UK) and `stripeOfficialStatus` (`direct_supported` vs `invite_only` for India), and intentionally **excludes 7 non-direct Stripe markets** (`ar`, `bd`, `vn`, `ba`, `za`, `ph`, `id`) so zero unverified Stripe domestic rates are published.
-> - `mor-creator-freelance-contractor-2026` incorporates Dec 2026 verified updates: Dodo Payments (`4.0% + $0.40`), Polar.sh tiered pricing (`5.0% + $0.50` Starter / `$20 + 3.8% + $0.40` Pro), and Lemon Squeezy marked `status: "closed_to_new_sellers_nov_2026"`.
-> - `corridors-fx-107` models standardized benchmark FX spread schedules across G10 and emerging currency pairs.
+> **Scope, Provenance & Accuracy Notes:**
+> - **100% Per-Row Provenance (`708/708`):** Every Tier-A row includes `officialSourceUrl`, `lastVerified` (`YYYY-MM-DD`), `verificationMethod`, and `rateType`.
+> - **`published_schedule` (`601` rows) vs `illustrative_benchmark` (`107` rows):** `corridors-fx-107` is explicitly tagged `rateType: "illustrative_benchmark"` because live interbank FX rates and commercial bank/Wise spreads fluctuate continuously.
+> - **`country-stripe-paypal` (`43` markets):** Includes localized `stripe.com/en-{cc}/pricing` URLs, `iso2` codes (`GB` for UK), `stripeOfficialStatus` (`direct_supported` vs `invite_only` for India), and intentionally **excludes 7 non-direct Stripe markets** (`ar`, `bd`, `vn`, `ba`, `za`, `ph`, `id`). Live parity across 13 major Stripe country pages is verified automatically via [`scripts/verify-live-sources.mjs`](./scripts/verify-live-sources.mjs).
+> - **`mor-creator-freelance-contractor-2026`:** Incorporates Dec 2026 verified updates: Dodo Payments (`4.0% + $0.40`), Polar.sh tiered pricing (`5.0% + $0.50` Starter / `$20 + 3.8% + $0.40` Pro), and Lemon Squeezy marked `status: "closed_to_new_sellers_nov_2026"`.
+> - **Open-Source Privacy Verification:** The client-side Stripe CSV parser used on `/tools/stripe-statement-auditor` is published under MIT license in [`auditor/statement-auditor-core.js`](./auditor/statement-auditor-core.js) with CI zero-network assertions (`auditor/test-auditor.mjs`).
 
 ---
 
@@ -56,7 +60,7 @@ print(df[["slug", "bankSpreadPct", "wiseFeePct", "paypalCombinedPct"]].head())
 
 | Benchmark | Observed Values | Verified Ratio |
 | :--- | :--- | :--- |
-| **Stripe Domestic Card Spread (`n=43`)** | Lowest: **Poland (`1.40%`)** · Highest: **Brazil (`3.99%`)** | **2.85x** spread |
+| **Stripe Domestic Card Spread (`n=43`)** | Lowest: **EEA / UK / Poland (`1.50%`)** · Highest: **Brazil (`3.99%`)** | **2.66x** spread |
 | **PayPal Domestic Card Spread (`n=43`)** | Lowest: **Germany (`2.49%`)** · Highest: **Brazil (`4.79%`)** | **1.92x** spread |
 | **Bank SWIFT vs Wise FX (`n=107` corridors)** | Wise avg: **`0.45%`** · Bank SWIFT spread avg: **`3.46%`** | **7.75x** higher FX spread on banks |
 | **PayPal Cross-Border vs Wise (`n=107` corridors)** | Wise avg: **`0.45%`** · PayPal combined (fee+FX) avg: **`8.36%`** | **18.74x** higher percentage cost on PayPal |

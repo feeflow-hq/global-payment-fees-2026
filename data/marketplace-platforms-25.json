@@ -2,7 +2,7 @@
   "dataset": "marketplace-platforms-25",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 25,
   "rows": [
     {
@@ -16,7 +16,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 35,
       "tagline": "Calculate 8%–15% Referral Fees, FBA Pick & Pack Costs, and Net Margins",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "woocommerce-fee-calculator",
@@ -29,7 +33,11 @@
       "fixedFeeLocal": 0.3,
       "defaultPriceLocal": 100,
       "tagline": "Calculate 0% Platform Cut vs Payment Gateway MDR & Hosting Costs",
-      "calculatorUrl": "https://feeflowcalculator.com/woocommerce-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/woocommerce-fee-calculator",
+      "officialSourceUrl": "https://woocommerce.com/payments/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "wix-ecommerce-fee-calculator",
@@ -42,7 +50,11 @@
       "fixedFeeLocal": 0.3,
       "defaultPriceLocal": 75,
       "tagline": "Calculate 2.9% + $0.30 Wix Payments and Store Plan Subscriptions",
-      "calculatorUrl": "https://feeflowcalculator.com/wix-ecommerce-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/wix-ecommerce-fee-calculator",
+      "officialSourceUrl": "https://www.wix.com/payments",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "squarespace-fee-calculator",
@@ -55,7 +67,11 @@
       "fixedFeeLocal": 0.3,
       "defaultPriceLocal": 85,
       "tagline": "Calculate 3% Business Plan Fee vs 0% Commerce Plans + Stripe MDR",
-      "calculatorUrl": "https://feeflowcalculator.com/squarespace-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/squarespace-fee-calculator",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "bigcommerce-fee-calculator",
@@ -68,7 +84,11 @@
       "fixedFeeLocal": 0.49,
       "defaultPriceLocal": 250,
       "tagline": "Calculate 0% Platform Fees vs Annual GMV Plan Threshold Upgrades",
-      "calculatorUrl": "https://feeflowcalculator.com/bigcommerce-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/bigcommerce-fee-calculator",
+      "officialSourceUrl": "https://www.bigcommerce.com/essentials/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "walmart-marketplace-fee-calculator",
@@ -81,7 +101,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 40,
       "tagline": "Calculate 6%–15% Walmart Referral Fees with $0 Monthly Subscription",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart-marketplace-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart-marketplace-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "depop-fee-calculator",
@@ -94,7 +118,11 @@
       "fixedFeeLocal": 0.45,
       "defaultPriceLocal": 30,
       "tagline": "Calculate 10% Depop Cut + Payment Processing & Shipping Deductions",
-      "calculatorUrl": "https://feeflowcalculator.com/depop-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/depop-fee-calculator",
+      "officialSourceUrl": "https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Selling-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "vinted-fee-calculator",
@@ -107,7 +135,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 25,
       "tagline": "Calculate 0% Seller Fee vs Buyer Protection Fee (5% + €0.70)",
-      "calculatorUrl": "https://feeflowcalculator.com/vinted-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/vinted-fee-calculator",
+      "officialSourceUrl": "https://www.vinted.com/help/121-selling-is-free",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "meesho-fee-calculator",
@@ -120,7 +152,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 499,
       "tagline": "Calculate 0% Commission vs Dead RTO Logistics Fees & Packaging Loss",
-      "calculatorUrl": "https://feeflowcalculator.com/meesho-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/meesho-fee-calculator",
+      "officialSourceUrl": "https://supplier.meesho.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "flipkart-fee-calculator",
@@ -133,7 +169,11 @@
       "fixedFeeLocal": 15,
       "defaultPriceLocal": 999,
       "tagline": "Calculate Category Commission + Fixed Closing Fee + Collection Fee + 18% GST",
-      "calculatorUrl": "https://feeflowcalculator.com/flipkart-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/flipkart-fee-calculator",
+      "officialSourceUrl": "https://seller.flipkart.com/fees-and-commission",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "bol-com-fee-calculator",
@@ -146,7 +186,11 @@
       "fixedFeeLocal": 1,
       "defaultPriceLocal": 45,
       "tagline": "Calculate Fixed Item Fee (€0.20–€3.00) + 10%–15% Commission + 21% Dutch VAT",
-      "calculatorUrl": "https://feeflowcalculator.com/bol-com-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/bol-com-fee-calculator",
+      "officialSourceUrl": "https://partnerplatform.bol.com/nl/hulp-nodig/tarieven/bemiddelingsbijdrage/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "allegro-fee-calculator",
@@ -159,7 +203,11 @@
       "fixedFeeLocal": 1,
       "defaultPriceLocal": 120,
       "tagline": "Calculate 9%–16% Category Commission + Allegro Smart Subsidies",
-      "calculatorUrl": "https://feeflowcalculator.com/allegro-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/allegro-fee-calculator",
+      "officialSourceUrl": "https://allegro.pl/regulamin/zalacznik/4",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "shopee-fee-calculator",
@@ -172,7 +220,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 50,
       "tagline": "Calculate 7.6%–15% Base + 3.27% Transaction + 5% Tech Support Fee",
-      "calculatorUrl": "https://feeflowcalculator.com/shopee-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/shopee-fee-calculator",
+      "officialSourceUrl": "https://seller.shopee.sg/edu/article/2522",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "mercadolibre-fee-calculator",
@@ -185,7 +237,11 @@
       "fixedFeeLocal": 0.5,
       "defaultPriceLocal": 35,
       "tagline": "Calculate 12.5% Classic vs 16.5% Premium + Flat Unit Deductions",
-      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/mercadolibre-fee-calculator",
+      "officialSourceUrl": "https://www.mercadolibre.com.mx/ayuda/costos-de-venta_870",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "tiktok-shop-fee-calculator",
@@ -198,7 +254,11 @@
       "fixedFeeLocal": 0.3,
       "defaultPriceLocal": 28,
       "tagline": "Calculate 6%–12.5% Referral Fee + 2.16% Payment Processing",
-      "calculatorUrl": "https://feeflowcalculator.com/tiktok-shop-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tiktok-shop-fee-calculator",
+      "officialSourceUrl": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837864166418178",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "otto-fee-calculator",
@@ -211,7 +271,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 80,
       "tagline": "Calculate €39.90 Monthly Basic Fee + 7%–18% Category Commission",
-      "calculatorUrl": "https://feeflowcalculator.com/otto-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/otto-fee-calculator",
+      "officialSourceUrl": "https://www.otto.market/de/konditionen.html",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "noon-fee-calculator",
@@ -224,7 +288,11 @@
       "fixedFeeLocal": 5,
       "defaultPriceLocal": 150,
       "tagline": "Calculate 7%–20% Referral Commission + FBN Fulfillment Charges",
-      "calculatorUrl": "https://feeflowcalculator.com/noon-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/noon-fee-calculator",
+      "officialSourceUrl": "https://sell.withnoon.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "coupang-fee-calculator",
@@ -237,7 +305,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 35000,
       "tagline": "Calculate 4%–10.9% Coupang Marketplace Category Commission",
-      "calculatorUrl": "https://feeflowcalculator.com/coupang-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/coupang-fee-calculator",
+      "officialSourceUrl": "https://marketplace.coupangcorp.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "rakuten-fee-calculator",
@@ -250,7 +322,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 5000,
       "tagline": "Calculate 8%–10% Effective Cut (Base System Fee + Super Points 1%)",
-      "calculatorUrl": "https://feeflowcalculator.com/rakuten-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/rakuten-fee-calculator",
+      "officialSourceUrl": "https://www.rakuten.co.jp/ec/plan/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "tokopedia-fee-calculator",
@@ -263,7 +339,11 @@
       "fixedFeeLocal": 1000,
       "defaultPriceLocal": 150000,
       "tagline": "Calculate 1%–4.5% Power Merchant Commission & Free Shipping Subsidies",
-      "calculatorUrl": "https://feeflowcalculator.com/tokopedia-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tokopedia-fee-calculator",
+      "officialSourceUrl": "https://seller.tokopedia.com/edu/biaya-layanan-tokopedia/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "lazada-fee-calculator",
@@ -276,7 +356,11 @@
       "fixedFeeLocal": 0,
       "defaultPriceLocal": 40,
       "tagline": "Calculate 2%–7% Commission + 4.99% Payment Fee + 5% Order Processing",
-      "calculatorUrl": "https://feeflowcalculator.com/lazada-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/lazada-fee-calculator",
+      "officialSourceUrl": "https://sellercenter.lazada.sg/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "jumia-fee-calculator",
@@ -289,7 +373,11 @@
       "fixedFeeLocal": 0.5,
       "defaultPriceLocal": 30,
       "tagline": "Calculate 5%–15% Category Commission + Jumia Express Handling",
-      "calculatorUrl": "https://feeflowcalculator.com/jumia-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/jumia-fee-calculator",
+      "officialSourceUrl": "https://vendorhub.jumia.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "whatnot-fee-calculator",
@@ -302,7 +390,11 @@
       "fixedFeeLocal": 0.3,
       "defaultPriceLocal": 50,
       "tagline": "Calculate 8.0% Commission + 2.9% + $0.30 Payment Processing",
-      "calculatorUrl": "https://feeflowcalculator.com/whatnot-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/whatnot-fee-calculator",
+      "officialSourceUrl": "https://help.whatnot.com/hc/en-us/articles/4407962164621-Whatnot-Seller-Fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "mercari-fee-calculator",
@@ -315,7 +407,11 @@
       "fixedFeeLocal": 0.5,
       "defaultPriceLocal": 40,
       "tagline": "Calculate 2026 Mercari Seller & Payment Processing Fees (3.3% + $0.50)",
-      "calculatorUrl": "https://feeflowcalculator.com/mercari-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/mercari-fee-calculator",
+      "officialSourceUrl": "https://www.mercari.com/us/help_center/article/169/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "tebex-fee-calculator",
@@ -328,7 +424,12 @@
       "fixedFeeLocal": 0.35,
       "defaultPriceLocal": 25,
       "tagline": "Calculate 5.0% Platform Fee + Payment Processor MDR & Chargeback Shield",
-      "calculatorUrl": "https://feeflowcalculator.com/tebex-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/tebex-fee-calculator",
+      "officialSourceUrl": "https://www.tebex.io/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

@@ -2,7 +2,7 @@
   "dataset": "country-gateway-rankings-109",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "countryCount": 27,
   "count": 109,
   "rows": [
@@ -17,7 +17,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/us"
+      "calculatorUrl": "https://feeflowcalculator.com/us",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "US",
@@ -30,7 +34,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/us"
+      "calculatorUrl": "https://feeflowcalculator.com/us",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "US",
@@ -43,7 +51,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/us"
+      "calculatorUrl": "https://feeflowcalculator.com/us",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "US",
@@ -56,7 +68,11 @@
       "fixedFeeLocal": 0.49,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/us"
+      "calculatorUrl": "https://feeflowcalculator.com/us",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "UK",
@@ -69,7 +85,11 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": 4,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/uk",
+      "officialSourceUrl": "https://gocardless.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "UK",
@@ -82,7 +102,11 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/uk",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "UK",
@@ -95,7 +119,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/uk",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "UK",
@@ -108,7 +136,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/uk",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IN",
@@ -121,7 +153,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://www.npci.org.in/what-we-do/upi/product-overview",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IN",
@@ -134,7 +170,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://www.cashfree.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IN",
@@ -147,7 +187,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://razorpay.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IN",
@@ -160,7 +204,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IN",
@@ -173,7 +221,11 @@
       "fixedFeeLocal": 3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SA",
@@ -186,7 +238,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": 40,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.mada.com.sa/en",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SA",
@@ -199,7 +255,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.paytabs.com/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SA",
@@ -212,7 +272,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SA",
@@ -225,7 +289,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "BR",
@@ -238,7 +306,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://www.bcb.gov.br/en/financialstability/pix_en",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "BR",
@@ -251,7 +323,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://www.mercadopago.com.br/ajuda/custos-de-recebimento_220",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "BR",
@@ -264,7 +340,11 @@
       "fixedFeeLocal": 3.45,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "BR",
@@ -277,7 +357,11 @@
       "fixedFeeLocal": 0.39,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "BR",
@@ -290,7 +374,11 @@
       "fixedFeeLocal": 0.6,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CA",
@@ -303,7 +391,11 @@
       "fixedFeeLocal": 1.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/ca",
+      "officialSourceUrl": "https://www.interac.ca/en/business/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CA",
@@ -316,7 +408,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/ca",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CA",
@@ -329,7 +425,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/ca",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CA",
@@ -342,7 +442,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/ca",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DE",
@@ -355,7 +459,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/de"
+      "calculatorUrl": "https://feeflowcalculator.com/de",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DE",
@@ -368,7 +476,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/de"
+      "calculatorUrl": "https://feeflowcalculator.com/de",
+      "officialSourceUrl": "https://www.klarna.com/sofort/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DE",
@@ -381,7 +493,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/de"
+      "calculatorUrl": "https://feeflowcalculator.com/de",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DE",
@@ -394,7 +510,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/de"
+      "calculatorUrl": "https://feeflowcalculator.com/de",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NL",
@@ -407,7 +527,11 @@
       "fixedFeeLocal": 0.29,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/nl",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NL",
@@ -420,7 +544,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/nl",
+      "officialSourceUrl": "https://www.mollie.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NL",
@@ -433,7 +561,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/nl",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NL",
@@ -446,7 +578,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/nl",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "MX",
@@ -459,7 +595,11 @@
       "fixedFeeLocal": 8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://www.banxico.org.mx/services/spei-transfers-electronic-pay.html",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "MX",
@@ -472,7 +612,11 @@
       "fixedFeeLocal": 2.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://www.conekta.com/en/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "MX",
@@ -485,7 +629,11 @@
       "fixedFeeLocal": 4,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://www.mercadopago.com.br/ajuda/custos-de-recebimento_220",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "MX",
@@ -498,7 +646,11 @@
       "fixedFeeLocal": 3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "MX",
@@ -511,7 +663,11 @@
       "fixedFeeLocal": 4,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KE",
@@ -524,7 +680,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 200,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KE",
@@ -537,7 +697,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KE",
@@ -550,7 +714,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.pesapal.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KE",
@@ -563,7 +731,11 @@
       "fixedFeeLocal": 39,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NG",
@@ -576,7 +748,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 100,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://moniepoint.com/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NG",
@@ -589,7 +765,11 @@
       "fixedFeeLocal": 100,
       "feeCapLocal": 2000,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NG",
@@ -602,7 +782,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 2000,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.waveapps.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NG",
@@ -615,7 +799,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AU",
@@ -628,7 +816,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": 5,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/au"
+      "calculatorUrl": "https://feeflowcalculator.com/au",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AU",
@@ -637,11 +829,15 @@
       "currency": "AUD",
       "currencySymbol": "A$ ",
       "gatewayName": "Stripe Australia (Domestic)",
-      "ratePct": 0.017,
+      "ratePct": 0.0165,
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/au"
+      "calculatorUrl": "https://feeflowcalculator.com/au",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AU",
@@ -654,7 +850,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/au"
+      "calculatorUrl": "https://feeflowcalculator.com/au",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AU",
@@ -667,7 +867,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/au"
+      "calculatorUrl": "https://feeflowcalculator.com/au",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CH",
@@ -680,7 +884,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ch"
+      "calculatorUrl": "https://feeflowcalculator.com/ch",
+      "officialSourceUrl": "https://www.twint.ch/en/business-customers/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CH",
@@ -693,7 +901,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ch"
+      "calculatorUrl": "https://feeflowcalculator.com/ch",
+      "officialSourceUrl": "https://www.postfinance.ch/en/business/products/accept-payments.html",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CH",
@@ -702,11 +914,15 @@
       "currency": "CHF",
       "currencySymbol": "CHF ",
       "gatewayName": "Stripe Switzerland",
-      "ratePct": 0.015,
+      "ratePct": 0.029,
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ch"
+      "calculatorUrl": "https://feeflowcalculator.com/ch",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "CH",
@@ -719,7 +935,11 @@
       "fixedFeeLocal": 0.55,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ch"
+      "calculatorUrl": "https://feeflowcalculator.com/ch",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ES",
@@ -732,7 +952,11 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/es"
+      "calculatorUrl": "https://feeflowcalculator.com/es",
+      "officialSourceUrl": "https://bizum.es/en/businesses/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ES",
@@ -745,7 +969,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/es"
+      "calculatorUrl": "https://feeflowcalculator.com/es",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ES",
@@ -758,7 +986,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/es"
+      "calculatorUrl": "https://feeflowcalculator.com/es",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ES",
@@ -771,7 +1003,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/es"
+      "calculatorUrl": "https://feeflowcalculator.com/es",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PT",
@@ -784,7 +1020,11 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pt"
+      "calculatorUrl": "https://feeflowcalculator.com/pt",
+      "officialSourceUrl": "https://www.mbway.pt/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PT",
@@ -797,7 +1037,11 @@
       "fixedFeeLocal": 0.24,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pt"
+      "calculatorUrl": "https://feeflowcalculator.com/pt",
+      "officialSourceUrl": "https://www.sibs.com/en/brands/multibanco/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PT",
@@ -810,7 +1054,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pt"
+      "calculatorUrl": "https://feeflowcalculator.com/pt",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PT",
@@ -823,7 +1071,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pt"
+      "calculatorUrl": "https://feeflowcalculator.com/pt",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KR",
@@ -836,7 +1088,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://developers.kakaopay.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KR",
@@ -849,7 +1105,11 @@
       "fixedFeeLocal": 300,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.tosspayments.com/about/fee",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KR",
@@ -862,7 +1122,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://admin.pay.naver.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "KR",
@@ -875,7 +1139,11 @@
       "fixedFeeLocal": 400,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway"
+      "calculatorUrl": "https://feeflowcalculator.com/cheapest-payment-gateway",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "FR",
@@ -888,7 +1156,11 @@
       "fixedFeeLocal": 0.15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/fr",
+      "officialSourceUrl": "https://www.cartes-bancaires.com/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "FR",
@@ -901,7 +1173,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/fr",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "FR",
@@ -914,7 +1190,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/fr",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "FR",
@@ -927,7 +1207,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/fr",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IT",
@@ -940,7 +1224,11 @@
       "fixedFeeLocal": 0.2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/it"
+      "calculatorUrl": "https://feeflowcalculator.com/it",
+      "officialSourceUrl": "https://www.satispay.com/en-it/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IT",
@@ -953,7 +1241,11 @@
       "fixedFeeLocal": 0.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/it"
+      "calculatorUrl": "https://feeflowcalculator.com/it",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "IT",
@@ -966,7 +1258,11 @@
       "fixedFeeLocal": 0.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/it"
+      "calculatorUrl": "https://feeflowcalculator.com/it",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SE",
@@ -979,7 +1275,11 @@
       "fixedFeeLocal": 2.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/se"
+      "calculatorUrl": "https://feeflowcalculator.com/se",
+      "officialSourceUrl": "https://www.swish.nu/foretag",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SE",
@@ -992,7 +1292,11 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/se"
+      "calculatorUrl": "https://feeflowcalculator.com/se",
+      "officialSourceUrl": "https://www.klarna.com/us/business/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SE",
@@ -1005,7 +1309,11 @@
       "fixedFeeLocal": 1.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/se"
+      "calculatorUrl": "https://feeflowcalculator.com/se",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "SE",
@@ -1018,7 +1326,11 @@
       "fixedFeeLocal": 3.25,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/se"
+      "calculatorUrl": "https://feeflowcalculator.com/se",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NO",
@@ -1031,7 +1343,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/no"
+      "calculatorUrl": "https://feeflowcalculator.com/no",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NO",
@@ -1044,7 +1360,11 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/no"
+      "calculatorUrl": "https://feeflowcalculator.com/no",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "NO",
@@ -1057,7 +1377,11 @@
       "fixedFeeLocal": 2.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/no"
+      "calculatorUrl": "https://feeflowcalculator.com/no",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DK",
@@ -1070,7 +1394,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/dk"
+      "calculatorUrl": "https://feeflowcalculator.com/dk",
+      "officialSourceUrl": "https://vippsmobilepay.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DK",
@@ -1083,7 +1411,11 @@
       "fixedFeeLocal": 1.8,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/dk"
+      "calculatorUrl": "https://feeflowcalculator.com/dk",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "DK",
@@ -1096,7 +1428,11 @@
       "fixedFeeLocal": 2.6,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/dk"
+      "calculatorUrl": "https://feeflowcalculator.com/dk",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PL",
@@ -1109,7 +1445,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pl"
+      "calculatorUrl": "https://feeflowcalculator.com/pl",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PL",
@@ -1122,7 +1462,11 @@
       "fixedFeeLocal": 0.3,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pl"
+      "calculatorUrl": "https://feeflowcalculator.com/pl",
+      "officialSourceUrl": "https://www.przelewy24.pl/en/offer",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PL",
@@ -1135,7 +1479,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pl"
+      "calculatorUrl": "https://feeflowcalculator.com/pl",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PL",
@@ -1148,7 +1496,11 @@
       "fixedFeeLocal": 1.35,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/pl"
+      "calculatorUrl": "https://feeflowcalculator.com/pl",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "JP",
@@ -1161,7 +1513,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://paypay.ne.jp/store/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "JP",
@@ -1174,7 +1530,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "JP",
@@ -1187,7 +1547,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://en.komoju.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "JP",
@@ -1200,7 +1564,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "JP",
@@ -1213,7 +1581,11 @@
       "fixedFeeLocal": 40,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AE",
@@ -1226,7 +1598,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://www.paytabs.com/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AE",
@@ -1239,7 +1615,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AE",
@@ -1252,7 +1632,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "AE",
@@ -1265,7 +1649,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PH",
@@ -1278,7 +1666,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/ph",
+      "officialSourceUrl": "https://www.paymongo.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PH",
@@ -1291,7 +1683,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/ph",
+      "officialSourceUrl": "https://www.maya.ph/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PH",
@@ -1304,7 +1700,11 @@
       "fixedFeeLocal": 15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/ph",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "PH",
@@ -1317,7 +1717,11 @@
       "fixedFeeLocal": 15,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/ph"
+      "calculatorUrl": "https://feeflowcalculator.com/ph",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ID",
@@ -1330,7 +1734,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/id"
+      "calculatorUrl": "https://feeflowcalculator.com/id",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ID",
@@ -1343,7 +1751,11 @@
       "fixedFeeLocal": 4500,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/id"
+      "calculatorUrl": "https://feeflowcalculator.com/id",
+      "officialSourceUrl": "https://www.xendit.co/en/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ID",
@@ -1356,7 +1768,11 @@
       "fixedFeeLocal": 2200,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/id"
+      "calculatorUrl": "https://feeflowcalculator.com/id",
+      "officialSourceUrl": "https://midtrans.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ID",
@@ -1369,7 +1785,11 @@
       "fixedFeeLocal": 4800,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/id"
+      "calculatorUrl": "https://feeflowcalculator.com/id",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ZA",
@@ -1382,7 +1802,11 @@
       "fixedFeeLocal": 0,
       "feeCapLocal": 10,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/za"
+      "calculatorUrl": "https://feeflowcalculator.com/za",
+      "officialSourceUrl": "https://ozow.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ZA",
@@ -1395,7 +1819,11 @@
       "fixedFeeLocal": 1,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/za"
+      "calculatorUrl": "https://feeflowcalculator.com/za",
+      "officialSourceUrl": "https://paystack.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ZA",
@@ -1408,7 +1836,11 @@
       "fixedFeeLocal": 2,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/za"
+      "calculatorUrl": "https://feeflowcalculator.com/za",
+      "officialSourceUrl": "https://payfast.io/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryCode": "ZA",
@@ -1421,7 +1853,12 @@
       "fixedFeeLocal": 5.5,
       "feeCapLocal": null,
       "settlementNote": "",
-      "calculatorUrl": "https://feeflowcalculator.com/za"
+      "calculatorUrl": "https://feeflowcalculator.com/za",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

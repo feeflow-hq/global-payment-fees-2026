@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
   "updatedAt": "2026-12-03",
-  "count": 193,
+  "count": 191,
   "rows": [
     {
       "slug": "2checkout-fee-calculator",
@@ -14,7 +14,7 @@
     },
     {
       "slug": "affirm-adaptive-checkout-fee-calculator",
-      "name": "Affirm Adaptive Checkout Fee Calculator 2026 | 0% APR Subsidized Rate Auditor",
+      "name": "Affirm Adaptive Checkout Fee Calculator 2026 | MDR vs AOV Lift Breakeven",
       "category": "Payment Gateway",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/affirm-adaptive-checkout-fee-calculator"
@@ -37,14 +37,14 @@
       "slug": "aloha-ncr-pos-fee-calculator",
       "name": "NCR Aloha POS Fee Calculator 2026: Enterprise IC+ vs Blended Rates",
       "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/aloha-ncr-pos-fee-calculator"
     },
     {
       "slug": "amazon-fee-calculator",
       "name": "Amazon FBA Fee Calculator 2026 | Profit Math",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/amazon-fee-calculator"
     },
     {
@@ -97,6 +97,13 @@
       "url": "https://feeflowcalculator.com/bizum-ecommerce-fee-calculator"
     },
     {
+      "slug": "bnpl",
+      "name": "BNPL & Patient Financing Fee Calculators (2026) — Klarna, Afterpay, Affirm, CareCredit",
+      "category": "Regional & Specialized Calculator",
+      "tier": "tier_b_standard",
+      "url": "https://feeflowcalculator.com/bnpl"
+    },
+    {
       "slug": "bol-com-fee-calculator",
       "name": "Bol.com Fee Calculator 2026 | Verkoper Commissie",
       "category": "Marketplace",
@@ -114,7 +121,7 @@
       "slug": "bold-pos-fee-calculator",
       "name": "Calculadora Bold Datáfono Colombia 2026 | Comisiones e IVA",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/bold-pos-fee-calculator"
     },
     {
@@ -205,12 +212,12 @@
       "slug": "chrono24-fee-calculator",
       "name": "Chrono24 Fee Calculator 2026 | Dealer Math",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/chrono24-fee-calculator"
     },
     {
       "slug": "circle-so-community-fee-calculator",
-      "name": "Circle.so Community Fee Calculator 2026 | Platform Cuts & Break-Even Analysis",
+      "name": "Circle.so Community Fee Calculator 2026 | 2% Pro vs 1% Business Math",
       "category": "Regional & Specialized Calculator",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/circle-so-community-fee-calculator"
@@ -233,7 +240,7 @@
       "slug": "clip-pos-fee-calculator",
       "name": "Calculadora Clip (2026) – Comisiones México",
       "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/clip-pos-fee-calculator"
     },
     {
@@ -303,14 +310,14 @@
       "slug": "ebay-fee-calculator",
       "name": "eBay Fee & Profit Calculator 2026: Exact Seller Math",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/ebay-fee-calculator"
     },
     {
       "slug": "elavon-merchant-fee-calculator",
       "name": "Elavon Merchant Fee Calculator 2026: Tiered & Interchange-Plus Rates",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/elavon-merchant-fee-calculator"
     },
     {
@@ -391,6 +398,13 @@
       "url": "https://feeflowcalculator.com/france-carte-bancaire-vs-visa-calculator"
     },
     {
+      "slug": "freelance",
+      "name": "Freelance, Creator, Events & SaaS MoR Fee Calculators (2026) — Upwork, Gumroad, Paddle, Eventbrite",
+      "category": "Regional & Specialized Calculator",
+      "tier": "tier_b_standard",
+      "url": "https://feeflowcalculator.com/freelance"
+    },
+    {
       "slug": "freelancer-fee-calculator",
       "name": "Freelancer.com Fee Calculator 2026",
       "category": "Freelance & Global Pay",
@@ -401,7 +415,7 @@
       "slug": "freshbooks-fee-calculator",
       "name": "FreshBooks Stripe Charges & Fee Calculator 2026",
       "category": "Accounting & Treasury FX",
-      "tier": "tier_a_multi_tier",
+      "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/freshbooks-fee-calculator"
     },
     {
@@ -410,6 +424,13 @@
       "category": "Regional & Specialized Calculator",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/g2a-fee-calculator"
+    },
+    {
+      "slug": "gateways",
+      "name": "Payment Gateway Fee Calculators (2026) — Online, Regional & Invoicing",
+      "category": "Regional & Specialized Calculator",
+      "tier": "tier_b_standard",
+      "url": "https://feeflowcalculator.com/gateways"
     },
     {
       "slug": "germany-girocard-vs-credit-card-calculator",
@@ -452,13 +473,6 @@
       "category": "Creator & MoR",
       "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/gumroad-fee-calculator"
-    },
-    {
-      "slug": "gumroad-vs-lemon-squeezy-fee-calculator",
-      "name": "Gumroad vs Lemon Squeezy Fee Calculator 2026 | Side-by-Side MoR Margin Comparison",
-      "category": "Creator & MoR",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/gumroad-vs-lemon-squeezy-fee-calculator"
     },
     {
       "slug": "guru-fee-calculator",
@@ -569,14 +583,14 @@
       "slug": "lavu-pos-fee-calculator",
       "name": "Lavu POS Fee Calculator 2026: 2.49% Standard vs 0% Dual Pricing",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/lavu-pos-fee-calculator"
     },
     {
       "slug": "lazada-fee-calculator",
       "name": "Lazada Fee Calculator 2026 | Seller Commission Math",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/lazada-fee-calculator"
     },
     {
@@ -597,14 +611,21 @@
       "slug": "lightspeed-restaurant-pos-fee-calculator",
       "name": "Lightspeed Restaurant POS Fee Calculator 2026: 2.60% vs 0.50% Gateway Penalty",
       "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/lightspeed-restaurant-pos-fee-calculator"
+    },
+    {
+      "slug": "marketplaces",
+      "name": "Marketplace & Fulfillment Fee Calculators (2026) — Amazon, Walmart WFS, Shopee, eBay, Etsy",
+      "category": "Regional & Specialized Calculator",
+      "tier": "tier_b_standard",
+      "url": "https://feeflowcalculator.com/marketplaces"
     },
     {
       "slug": "maxio-chargify-fee-calculator",
       "name": "Maxio (Chargify) Fee Calculator 2026 | B2B SaaS Billing & TCO Engine",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/maxio-chargify-fee-calculator"
     },
     {
@@ -618,7 +639,7 @@
       "slug": "mercadolibre-fee-calculator",
       "name": "Calculadora Comisiones Mercado Libre 2026",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/mercadolibre-fee-calculator"
     },
     {
@@ -651,16 +672,16 @@
     },
     {
       "slug": "mindbody-merchant-fee-calculator",
-      "name": "Mindbody Payments Fee Calculator 2026: In-Person vs Recurring Autopay Rates",
+      "name": "Mindbody Payments Fee Calculator 2026: Autopay vs Swiped & ACH Benchmarks",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/mindbody-merchant-fee-calculator"
     },
     {
       "slug": "moniepoint-pos-fee-calculator",
       "name": "Moniepoint POS Fee Calculator (2026)",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/moniepoint-pos-fee-calculator"
     },
     {
@@ -728,7 +749,7 @@
     },
     {
       "slug": "otto-market-fee-calculator",
-      "name": "OTTO Market Fee Calculator 2026: German Seller Commission & VAT Math",
+      "name": "OTTO Market Fee Calculator 2026 | â‚¬99.90/mo Base, 7%â€“22% Commission & EU VAT",
       "category": "Regional & Specialized Calculator",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/otto-market-fee-calculator"
@@ -751,7 +772,7 @@
       "slug": "par-brink-pos-fee-calculator",
       "name": "PAR Brink POS Fee Calculator 2026 | Enterprise QSR & Franchise TCO Audit",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/par-brink-pos-fee-calculator"
     },
     {
@@ -760,13 +781,6 @@
       "category": "Creator & MoR",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/patreon-fee-calculator"
-    },
-    {
-      "slug": "paypal-fee-calculator",
-      "name": "PayPal Fee Calculator 2026: Net Payout & Gross-Up Math",
-      "category": "Payment Gateway",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/paypal-fee-calculator"
     },
     {
       "slug": "paypal-goods-and-services-fee-calculator",
@@ -812,7 +826,7 @@
     },
     {
       "slug": "podia-creator-fee-calculator",
-      "name": "Podia Fee Calculator 2026: Free 10% vs Mover 0% Tipping Point",
+      "name": "Podia Fee Calculator 2026: Mover 5% vs Shaker 0% Breakeven Math",
       "category": "Regional & Specialized Calculator",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/podia-creator-fee-calculator"
@@ -823,6 +837,13 @@
       "category": "Creator & MoR",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/polar-fee-calculator"
+    },
+    {
+      "slug": "pos",
+      "name": "POS & In-Person Terminal Fee Calculators (2026) — Square, Toast, Clover, SumUp, Clip",
+      "category": "Regional & Specialized Calculator",
+      "tier": "tier_b_standard",
+      "url": "https://feeflowcalculator.com/pos"
     },
     {
       "slug": "poshmark-fee-calculator",
@@ -849,7 +870,7 @@
       "slug": "quickbooks-ach-fee-calculator",
       "name": "QuickBooks ACH Fee Calculator 2026 | $10 Cap Math",
       "category": "Accounting & Treasury FX",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/quickbooks-ach-fee-calculator"
     },
     {
@@ -870,7 +891,7 @@
       "slug": "recurly-fee-calculator",
       "name": "Recurly Subscription Fee Calculator 2026 | SaaS Billing & Churn ROI Audit",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/recurly-fee-calculator"
     },
     {
@@ -898,7 +919,7 @@
       "slug": "revel-systems-pos-fee-calculator",
       "name": "Revel Systems POS Fee Calculator 2026: Revel Advantage 2.15% Rates",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/revel-systems-pos-fee-calculator"
     },
     {
@@ -917,23 +938,16 @@
     },
     {
       "slug": "servicetitan-payments-fee-calculator",
-      "name": "ServiceTitan Payments Fee Calculator 2026: Card vs ACH Savings Math",
+      "name": "ServiceTitan Payments Fee Calculator 2026: Card vs ACH & Surcharge Math",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/servicetitan-payments-fee-calculator"
-    },
-    {
-      "slug": "sezzle-merchant-fee-calculator",
-      "name": "Sezzle Merchant Fee Calculator 2026 | BNPL Take Rate & Margin Audit",
-      "category": "BNPL & Financing",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/sezzle-merchant-fee-calculator"
     },
     {
       "slug": "shopee-fee-calculator",
       "name": "Shopee Seller Fee Calculator (2026)",
       "category": "Marketplace",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/shopee-fee-calculator"
     },
     {
@@ -987,23 +1001,23 @@
     },
     {
       "slug": "spoton-pos-fee-calculator",
-      "name": "SpotOn POS Fee Calculator 2026: 2.49% Standard vs 0% Dual Pricing Math",
+      "name": "SpotOn POS Fee Calculator 2026: Blended vs Interchange-Plus vs Dual Pricing",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/spoton-pos-fee-calculator"
     },
     {
       "slug": "square-register-pos-fee-calculator",
       "name": "Square Register Fee Calculator 2026: 2.6% In-Person vs Afterpay BNPL Rates",
       "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/square-register-pos-fee-calculator"
     },
     {
       "slug": "square-virtual-terminal-fee-calculator",
       "name": "Square Virtual Terminal Fee Calculator 2026: Manual Entry (3.5% + $0.15)",
       "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/square-virtual-terminal-fee-calculator"
     },
     {
@@ -1036,17 +1050,10 @@
     },
     {
       "slug": "stripe-billing-metered-usage-calculator",
-      "name": "Stripe Billing & Metered Usage Fee Calculator 2026 | True Stacking TCO",
+      "name": "Stripe Billing & Metered Usage Fee Calculator 2026 | 0.7% Stack & Tier Breakeven",
       "category": "Payment Gateway",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/stripe-billing-metered-usage-calculator"
-    },
-    {
-      "slug": "stripe-fee-calculator",
-      "name": "Stripe Fee Calculator 2026: Net Payout & Gross-Up Math",
-      "category": "Payment Gateway",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/stripe-fee-calculator"
     },
     {
       "slug": "stripe-keyed-in-fee-calculator",
@@ -1147,13 +1154,6 @@
       "url": "https://feeflowcalculator.com/tiktok-shop-fee-calculator"
     },
     {
-      "slug": "toast-pos-fee-calculator",
-      "name": "Toast POS Fee Calculator 2026: 2.49% vs 2.99% Pay-As-You-Go Math",
-      "category": "POS & Ecommerce",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/toast-pos-fee-calculator"
-    },
-    {
       "slug": "tokopedia-fee-calculator",
       "name": "Kalkulator Biaya Admin Tokopedia 2026",
       "category": "Regional & Specialized Calculator",
@@ -1171,14 +1171,14 @@
       "slug": "touchbistro-pos-fee-calculator",
       "name": "TouchBistro POS Fee Calculator 2026: 2.49% Restaurant Rate Schedule",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/touchbistro-pos-fee-calculator"
     },
     {
       "slug": "trademe-fee-calculator",
       "name": "Trade Me Fee Calculator (2026) | NZ Success Fees",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/trademe-fee-calculator"
     },
     {
@@ -1220,7 +1220,7 @@
       "slug": "vagaro-pos-fee-calculator",
       "name": "Vagaro POS Fee Calculator 2026: 2.20% In-Person vs 2.75% Online Rates",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/vagaro-pos-fee-calculator"
     },
     {
@@ -1257,13 +1257,6 @@
       "category": "Marketplace",
       "tier": "tier_b_standard",
       "url": "https://feeflowcalculator.com/walmart-wfs-storage-fee-calculator"
-    },
-    {
-      "slug": "wave-fee-calculator",
-      "name": "Wave Invoicing Fee Calculator 2026 | Starter vs Pro",
-      "category": "Accounting & Treasury FX",
-      "tier": "tier_a_multi_tier",
-      "url": "https://feeflowcalculator.com/wave-fee-calculator"
     },
     {
       "slug": "western-union-business-fee-calculator",
@@ -1343,17 +1336,10 @@
       "url": "https://feeflowcalculator.com/xe-money-transfer-fee-calculator"
     },
     {
-      "slug": "zip-merchant-fee-calculator",
-      "name": "Zip Co Merchant Fee Calculator 2026 | BNPL Take Rate & Payout Audit",
-      "category": "BNPL & Financing",
-      "tier": "tier_b_standard",
-      "url": "https://feeflowcalculator.com/zip-merchant-fee-calculator"
-    },
-    {
       "slug": "zuora-enterprise-billing-calculator",
-      "name": "Zuora Enterprise Billing Fee Calculator 2026 | SaaS TCO & ASC 606 Audit",
+      "name": "Zuora Enterprise Billing TCO Calculator 2026 | Custom ACV vs Stripe Billing",
       "category": "Regional & Specialized Calculator",
-      "tier": "tier_b_standard",
+      "tier": "tier_a_multi_tier",
       "url": "https://feeflowcalculator.com/zuora-enterprise-billing-calculator"
     }
   ]

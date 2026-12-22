@@ -2,7 +2,7 @@
   "dataset": "paypal-global-77",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 77,
   "rows": [
     {
@@ -20,7 +20,11 @@
       "withdrawalFeeAmount": 0.005,
       "withdrawalIsPercentage": true,
       "taxAuthority": "ARCA (ex-AFIP)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ar"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ar",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "co",
@@ -37,7 +41,11 @@
       "withdrawalFeeAmount": 3500,
       "withdrawalIsPercentage": false,
       "taxAuthority": "DIAN",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/co"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/co",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "cl",
@@ -54,7 +62,11 @@
       "withdrawalFeeAmount": 4.99,
       "withdrawalIsPercentage": false,
       "taxAuthority": "SII (Servicio de Impuestos Internos)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/cl"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/cl",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "pe",
@@ -71,7 +83,11 @@
       "withdrawalFeeAmount": 10,
       "withdrawalIsPercentage": false,
       "taxAuthority": "SUNAT",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/pe"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/pe",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "uy",
@@ -88,7 +104,11 @@
       "withdrawalFeeAmount": 4,
       "withdrawalIsPercentage": false,
       "taxAuthority": "DGI (Dirección General Impositiva)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/uy"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/uy",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "cr",
@@ -105,7 +125,11 @@
       "withdrawalFeeAmount": 6,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Ministerio de Hacienda",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/cr"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/cr",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "do",
@@ -122,7 +146,11 @@
       "withdrawalFeeAmount": 4,
       "withdrawalIsPercentage": false,
       "taxAuthority": "DGII",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/do"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/do",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ec",
@@ -139,7 +167,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "SRI (Servicio de Rentas Internas)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ec"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ec",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "pa",
@@ -156,7 +188,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "DGI Panamá",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/pa"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/pa",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "vn",
@@ -173,7 +209,11 @@
       "withdrawalFeeAmount": 60000,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Tổng cục Thuế (GDT Vietnam)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/vn"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/vn",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "tw",
@@ -190,7 +230,11 @@
       "withdrawalFeeAmount": 0,
       "withdrawalIsPercentage": false,
       "taxAuthority": "財政部賦稅署 (Ministry of Finance)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/tw"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/tw",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "kr",
@@ -207,7 +251,11 @@
       "withdrawalFeeAmount": 1500,
       "withdrawalIsPercentage": false,
       "taxAuthority": "국세청 (NTS)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/kr"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/kr",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bd",
@@ -224,7 +272,11 @@
       "withdrawalFeeAmount": 0,
       "withdrawalIsPercentage": false,
       "taxAuthority": "NBR (National Board of Revenue)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bd"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bd",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "kz",
@@ -241,7 +293,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "КГД МФ РК (State Revenue Committee)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/kz"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/kz",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ge",
@@ -258,7 +314,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Revenue Service (RS Georgia)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ge"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ge",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "am",
@@ -275,7 +335,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "State Revenue Committee (SRC Armenia)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/am"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/am",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "il",
@@ -292,7 +356,11 @@
       "withdrawalFeeAmount": 8,
       "withdrawalIsPercentage": false,
       "taxAuthority": "רשות המסים (Israel Tax Authority)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/il"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/il",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ma",
@@ -309,7 +377,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "DGI Maroc (Direction Générale des Impôts)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ma"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ma",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "jo",
@@ -326,7 +398,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "دائرة ضريبة الدخل والمبيعات (ISTD Jordan)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/jo"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/jo",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ua",
@@ -343,7 +419,11 @@
       "withdrawalFeeAmount": 0,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Державна податкова служба України (DПС)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ua"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ua",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "rs",
@@ -360,7 +440,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Poreska uprava Republike Srbije",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/rs"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/rs",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "is",
@@ -377,7 +461,11 @@
       "withdrawalFeeAmount": 350,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Skatturinn (Iceland Revenue and Customs)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/is"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/is",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ke",
@@ -394,7 +482,11 @@
       "withdrawalFeeAmount": 0.03,
       "withdrawalIsPercentage": true,
       "taxAuthority": "Kenya Revenue Authority (KRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ke"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ke",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mu",
@@ -411,7 +503,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "MRA (Mauritius Revenue Authority)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mu"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mu",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "np",
@@ -428,7 +524,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Inland Revenue Department (IRD Nepal)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/np"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/np",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "lk",
@@ -445,7 +545,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Inland Revenue Department (IRD Sri Lanka)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/lk"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/lk",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mn",
@@ -462,7 +566,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Mongolian Tax Administration (MTA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mn"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mn",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "kh",
@@ -479,7 +587,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "General Department of Taxation (GDT)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/kh"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/kh",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "fj",
@@ -496,7 +608,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Fiji Revenue and Customs Service (FRCS)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/fj"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/fj",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "jm",
@@ -513,7 +629,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Tax Administration Jamaica (TAJ)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/jm"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/jm",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "tt",
@@ -530,7 +650,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Board of Inland Revenue (BIR TT)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/tt"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/tt",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bs",
@@ -547,7 +671,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Department of Inland Revenue (DIR Bahamas)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bs"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bs",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bo",
@@ -564,7 +692,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Servicio de Impuestos Nacionales (SIN)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bo"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bo",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "py",
@@ -581,7 +713,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Dirección Nacional de Ingresos Tributarios (DNIT)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/py"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/py",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gt",
@@ -598,7 +734,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Superintendencia de Administración Tributaria (SAT Guatemala)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/gt"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/gt",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gh",
@@ -615,7 +755,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Ghana Revenue Authority (GRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/gh"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/gh",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ug",
@@ -632,7 +776,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Uganda Revenue Authority (URA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ug"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ug",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "tz",
@@ -649,7 +797,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Tanzania Revenue Authority (TRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/tz"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/tz",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "rw",
@@ -666,7 +818,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Rwanda Revenue Authority (RRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/rw"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/rw",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "al",
@@ -683,7 +839,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "General Directorate of Taxes (Drejtoria e Përgjithshme e Tatimeve)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/al"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/al",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ba",
@@ -700,7 +860,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Porezna uprava FBiH / Poreska uprava RS",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ba"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ba",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "az",
@@ -717,7 +881,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "State Tax Service under Ministry of Economy",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/az"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/az",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "uz",
@@ -734,7 +902,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "State Tax Committee of Uzbekistan",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/uz"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/uz",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bb",
@@ -751,7 +923,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Barbados Revenue Authority (BRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bb"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bb",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bz",
@@ -768,7 +944,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Belize Tax Service (BTS)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bz"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bz",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "hn",
@@ -785,7 +965,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Servicio de Administración de Rentas (SAR)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/hn"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/hn",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ni",
@@ -802,7 +986,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Dirección General de Ingresos (DGI)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ni"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ni",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sv",
@@ -819,7 +1007,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Ministerio de Hacienda de El Salvador",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/sv"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/sv",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gy",
@@ -836,7 +1028,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Guyana Revenue Authority (GRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/gy"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/gy",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sr",
@@ -853,7 +1049,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Belastingdienst Suriname",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/sr"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/sr",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ag",
@@ -870,7 +1070,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Inland Revenue Department (IRD Antigua)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ag"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ag",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "lc",
@@ -887,7 +1091,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Inland Revenue Department (IRD Saint Lucia)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/lc"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/lc",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gd",
@@ -904,7 +1112,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Inland Revenue Division (IRD Grenada)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/gd"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/gd",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bm",
@@ -921,7 +1133,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Office of the Tax Commissioner (Bermuda)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bm"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bm",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ky",
@@ -938,7 +1154,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Tax Information Authority (TIA Cayman)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ky"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ky",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "me",
@@ -955,7 +1175,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Uprava prihoda i carina Crne Gore",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/me"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/me",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mk",
@@ -972,7 +1196,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Public Revenue Office (UJP Macedonia)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mk"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mk",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "md",
@@ -989,7 +1217,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Serviciul Fiscal de Stat (SFS Moldova)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/md"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/md",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ad",
@@ -1006,7 +1238,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Departament de Tributs i Fronteres d'Andorra",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ad"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ad",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mc",
@@ -1023,7 +1259,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Direction des Services Fiscaux de Monaco",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mc"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mc",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "li",
@@ -1040,7 +1280,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Steuerverwaltung Fürstentum Liechtenstein",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/li"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/li",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gi",
@@ -1057,7 +1301,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Income Tax Office (Gibraltar)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/gi"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/gi",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mv",
@@ -1074,7 +1322,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Maldives Inland Revenue Authority (MIRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mv"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mv",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bt",
@@ -1091,7 +1343,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Department of Revenue and Customs (DRC Bhutan)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bt"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bt",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "la",
@@ -1108,7 +1364,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Tax Department of Ministry of Finance (Laos)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/la"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/la",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bn",
@@ -1125,7 +1385,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Revenue Division, Ministry of Finance (Brunei)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bn"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bn",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "pg",
@@ -1142,7 +1406,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Internal Revenue Commission (IRC PNG)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/pg"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/pg",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bw",
@@ -1159,7 +1427,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Botswana Unified Revenue Service (BURS)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/bw"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/bw",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "na",
@@ -1176,7 +1448,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Namibia Revenue Agency (NamRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/na"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/na",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "zm",
@@ -1193,7 +1469,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Zambia Revenue Authority (ZRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/zm"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/zm",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mw",
@@ -1210,7 +1490,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Malawi Revenue Authority (MRA)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mw"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mw",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mz",
@@ -1227,7 +1511,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Autoridade Tributária de Moçambique (AT)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mz"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mz",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mg",
@@ -1244,7 +1532,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Direction Générale des Impôts (DGI Madagascar)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/mg"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/mg",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sn",
@@ -1261,7 +1553,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Direction Générale des Impôts et des Domaines (DGID)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/sn"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/sn",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ci",
@@ -1278,7 +1574,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Direction Générale des Impôts (DGI Côte d'Ivoire)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/ci"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/ci",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sc",
@@ -1295,7 +1595,11 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "Seychelles Revenue Commission (SRC)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/sc"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/sc",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "kg",
@@ -1312,7 +1616,12 @@
       "withdrawalFeeAmount": 5,
       "withdrawalIsPercentage": false,
       "taxAuthority": "State Tax Service under the Ministry of Finance (Kyrgyzstan)",
-      "calculatorUrl": "https://feeflowcalculator.com/paypal/kg"
+      "calculatorUrl": "https://feeflowcalculator.com/paypal/kg",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

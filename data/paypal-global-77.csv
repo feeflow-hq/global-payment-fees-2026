@@ -1,78 +1,78 @@
-countryId,iso2,countryName,region,currency,currencySymbol,standardRate,fixedFeeUsd,fixedFeeLocal,fxSpread,hasDomestic,withdrawalFeeAmount,withdrawalIsPercentage,taxAuthority,calculatorUrl
-ar,AR,Argentina,Latin America,USD,$,0.054,0.3,0.3,0.04,false,0.005,true,ARCA (ex-AFIP),https://feeflowcalculator.com/paypal/ar
-co,CO,Colombia,Latin America,COP,$,0.054,0.3,1200,0.035,false,3500,false,DIAN,https://feeflowcalculator.com/paypal/co
-cl,CL,Chile,Latin America,CLP,$,0.054,0.3,280,0.035,false,4.99,false,SII (Servicio de Impuestos Internos),https://feeflowcalculator.com/paypal/cl
-pe,PE,Peru,Latin America,PEN,S/,0.054,0.3,1.15,0.035,false,10,false,SUNAT,https://feeflowcalculator.com/paypal/pe
-uy,UY,Uruguay,Latin America,USD,$,0.054,0.3,0.3,0.04,false,4,false,DGI (Dirección General Impositiva),https://feeflowcalculator.com/paypal/uy
-cr,CR,Costa Rica,Latin America,CRC,₡,0.054,0.3,155,0.035,false,6,false,Ministerio de Hacienda,https://feeflowcalculator.com/paypal/cr
-do,DO,Dominican Republic,Latin America,DOP,RD$,0.054,0.3,18,0.035,false,4,false,DGII,https://feeflowcalculator.com/paypal/do
-ec,EC,Ecuador,Latin America,USD,$,0.054,0.3,0.3,0,false,5,false,SRI (Servicio de Rentas Internas),https://feeflowcalculator.com/paypal/ec
-pa,PA,Panama,Latin America,USD,$,0.054,0.3,0.3,0,false,5,false,DGI Panamá,https://feeflowcalculator.com/paypal/pa
-vn,VN,Vietnam,Asia-Pacific,VND,₫,0.044,0.3,7500,0.04,false,60000,false,Tổng cục Thuế (GDT Vietnam),https://feeflowcalculator.com/paypal/vn
-tw,TW,Taiwan,Asia-Pacific,TWD,NT$,0.044,0.3,10,0.04,false,0,false,財政部賦稅署 (Ministry of Finance),https://feeflowcalculator.com/paypal/tw
-kr,KR,South Korea,Asia-Pacific,KRW,₩,0.044,0.3,400,0.04,false,1500,false,국세청 (NTS),https://feeflowcalculator.com/paypal/kr
-bd,BD,Bangladesh,Asia-Pacific,BDT,৳,0.044,0.3,35,0.04,false,0,false,NBR (National Board of Revenue),https://feeflowcalculator.com/paypal/bd
-kz,KZ,Kazakhstan,Asia-Pacific,KZT,₸,0.044,0.3,150,0.04,false,5,false,КГД МФ РК (State Revenue Committee),https://feeflowcalculator.com/paypal/kz
-ge,GE,Georgia,Eastern Europe,GEL,₾,0.044,0.3,0.85,0.035,false,5,false,Revenue Service (RS Georgia),https://feeflowcalculator.com/paypal/ge
-am,AM,Armenia,Eastern Europe,AMD,֏,0.044,0.3,120,0.035,false,5,false,State Revenue Committee (SRC Armenia),https://feeflowcalculator.com/paypal/am
-il,IL,Israel,MENA,ILS,₪,0.034,0.3,1.2,0.035,true,8,false,רשות המסים (Israel Tax Authority),https://feeflowcalculator.com/paypal/il
-ma,MA,Morocco,MENA,MAD,د.م.,0.044,0.3,3,0.04,false,5,false,DGI Maroc (Direction Générale des Impôts),https://feeflowcalculator.com/paypal/ma
-jo,JO,Jordan,MENA,JOD,JD,0.044,0.3,0.21,0.035,false,5,false,دائرة ضريبة الدخل والمبيعات (ISTD Jordan),https://feeflowcalculator.com/paypal/jo
-ua,UA,Ukraine,Eastern Europe,UAH,₴,0.044,0.3,12.5,0.035,false,0,false,Державна податкова служба України (DПС),https://feeflowcalculator.com/paypal/ua
-rs,RS,Serbia,Eastern Europe,RSD,din.,0.044,0.3,35,0.04,true,5,false,Poreska uprava Republike Srbije,https://feeflowcalculator.com/paypal/rs
-is,IS,Iceland,Eastern Europe,ISK,kr,0.039,0.3,42,0.04,false,350,false,Skatturinn (Iceland Revenue and Customs),https://feeflowcalculator.com/paypal/is
-ke,KE,Kenya,Africa,KES,KSh,0.044,0.3,39,0.03,false,0.03,true,Kenya Revenue Authority (KRA),https://feeflowcalculator.com/paypal/ke
-mu,MU,Mauritius,Africa,MUR,Rs,0.044,0.3,14,0.035,false,5,false,MRA (Mauritius Revenue Authority),https://feeflowcalculator.com/paypal/mu
-np,NP,Nepal,Asia-Pacific,NPR,Rs. ,0.044,0.3,40,0.04,false,5,false,Inland Revenue Department (IRD Nepal),https://feeflowcalculator.com/paypal/np
-lk,LK,Sri Lanka,Asia-Pacific,LKR,Rs. ,0.044,0.3,95,0.04,false,5,false,Inland Revenue Department (IRD Sri Lanka),https://feeflowcalculator.com/paypal/lk
-mn,MN,Mongolia,Asia-Pacific,MNT,₮,0.044,0.3,1050,0.04,false,5,false,Mongolian Tax Administration (MTA),https://feeflowcalculator.com/paypal/mn
-kh,KH,Cambodia,Asia-Pacific,USD,$,0.044,0.3,0.3,0.035,false,5,false,General Department of Taxation (GDT),https://feeflowcalculator.com/paypal/kh
-fj,FJ,Fiji,Asia-Pacific,FJD,FJ$ ,0.044,0.3,0.68,0.04,false,5,false,Fiji Revenue and Customs Service (FRCS),https://feeflowcalculator.com/paypal/fj
-jm,JM,Jamaica,Latin America,JMD,J$ ,0.054,0.3,46,0.04,false,5,false,Tax Administration Jamaica (TAJ),https://feeflowcalculator.com/paypal/jm
-tt,TT,Trinidad and Tobago,Latin America,TTD,TT$ ,0.054,0.3,2.05,0.04,false,5,false,Board of Inland Revenue (BIR TT),https://feeflowcalculator.com/paypal/tt
-bs,BS,Bahamas,Latin America,BSD,B$ ,0.054,0.3,0.3,0.035,false,5,false,Department of Inland Revenue (DIR Bahamas),https://feeflowcalculator.com/paypal/bs
-bo,BO,Bolivia,Latin America,BOB,Bs ,0.054,0.3,2.1,0.04,false,5,false,Servicio de Impuestos Nacionales (SIN),https://feeflowcalculator.com/paypal/bo
-py,PY,Paraguay,Latin America,PYG,₲ ,0.054,0.3,2300,0.04,false,5,false,Dirección Nacional de Ingresos Tributarios (DNIT),https://feeflowcalculator.com/paypal/py
-gt,GT,Guatemala,Latin America,GTQ,Q ,0.054,0.3,2.35,0.04,false,5,false,Superintendencia de Administración Tributaria (SAT Guatemala),https://feeflowcalculator.com/paypal/gt
-gh,GH,Ghana,Africa,GHS,GH₵ ,0.044,0.3,4.6,0.04,false,5,false,Ghana Revenue Authority (GRA),https://feeflowcalculator.com/paypal/gh
-ug,UG,Uganda,Africa,UGX,USh ,0.044,0.3,1150,0.04,false,5,false,Uganda Revenue Authority (URA),https://feeflowcalculator.com/paypal/ug
-tz,TZ,Tanzania,Africa,TZS,TSh ,0.044,0.3,800,0.04,false,5,false,Tanzania Revenue Authority (TRA),https://feeflowcalculator.com/paypal/tz
-rw,RW,Rwanda,Africa,RWF,FRw ,0.044,0.3,400,0.04,false,5,false,Rwanda Revenue Authority (RRA),https://feeflowcalculator.com/paypal/rw
-al,AL,Albania,Eastern Europe,ALL,Lek ,0.044,0.3,29,0.04,false,5,false,General Directorate of Taxes (Drejtoria e Përgjithshme e Tatimeve),https://feeflowcalculator.com/paypal/al
-ba,BA,Bosnia and Herzegovina,Eastern Europe,BAM,KM ,0.044,0.3,0.55,0.04,false,5,false,Porezna uprava FBiH / Poreska uprava RS,https://feeflowcalculator.com/paypal/ba
-az,AZ,Azerbaijan,Eastern Europe,AZN,₼,0.044,0.3,0.51,0.04,false,5,false,State Tax Service under Ministry of Economy,https://feeflowcalculator.com/paypal/az
-uz,UZ,Uzbekistan,Asia-Pacific,UZS,so'm ,0.044,0.3,3800,0.04,false,5,false,State Tax Committee of Uzbekistan,https://feeflowcalculator.com/paypal/uz
-bb,BB,Barbados,Latin America,BBD,Bds$ ,0.054,0.3,0.6,0.04,false,5,false,Barbados Revenue Authority (BRA),https://feeflowcalculator.com/paypal/bb
-bz,BZ,Belize,Latin America,BZD,BZ$ ,0.054,0.3,0.6,0.04,false,5,false,Belize Tax Service (BTS),https://feeflowcalculator.com/paypal/bz
-hn,HN,Honduras,Latin America,HNL,L ,0.054,0.3,7.4,0.04,false,5,false,Servicio de Administración de Rentas (SAR),https://feeflowcalculator.com/paypal/hn
-ni,NI,Nicaragua,Latin America,NIO,C$ ,0.054,0.3,11,0.04,false,5,false,Dirección General de Ingresos (DGI),https://feeflowcalculator.com/paypal/ni
-sv,SV,El Salvador,Latin America,USD,$,0.054,0.3,0.3,0.035,false,5,false,Ministerio de Hacienda de El Salvador,https://feeflowcalculator.com/paypal/sv
-gy,GY,Guyana,Latin America,GYD,G$ ,0.054,0.3,63,0.04,false,5,false,Guyana Revenue Authority (GRA),https://feeflowcalculator.com/paypal/gy
-sr,SR,Suriname,Latin America,SRD,Sr$ ,0.054,0.3,10.5,0.04,false,5,false,Belastingdienst Suriname,https://feeflowcalculator.com/paypal/sr
-ag,AG,Antigua and Barbuda,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Department (IRD Antigua),https://feeflowcalculator.com/paypal/ag
-lc,LC,Saint Lucia,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Department (IRD Saint Lucia),https://feeflowcalculator.com/paypal/lc
-gd,GD,Grenada,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Division (IRD Grenada),https://feeflowcalculator.com/paypal/gd
-bm,BM,Bermuda,Latin America,BMD,BM$ ,0.054,0.3,0.3,0.035,false,5,false,Office of the Tax Commissioner (Bermuda),https://feeflowcalculator.com/paypal/bm
-ky,KY,Cayman Islands,Latin America,KYD,CI$ ,0.054,0.3,0.25,0.035,false,5,false,Tax Information Authority (TIA Cayman),https://feeflowcalculator.com/paypal/ky
-me,ME,Montenegro,Eastern Europe,EUR,€,0.044,0.3,0.35,0.04,false,5,false,Uprava prihoda i carina Crne Gore,https://feeflowcalculator.com/paypal/me
-mk,MK,North Macedonia,Eastern Europe,MKD,den ,0.044,0.3,17,0.04,false,5,false,Public Revenue Office (UJP Macedonia),https://feeflowcalculator.com/paypal/mk
-md,MD,Moldova,Eastern Europe,MDL,L ,0.044,0.3,5.5,0.04,false,5,false,Serviciul Fiscal de Stat (SFS Moldova),https://feeflowcalculator.com/paypal/md
-ad,AD,Andorra,Eastern Europe,EUR,€,0.039,0.3,0.35,0.035,false,5,false,Departament de Tributs i Fronteres d'Andorra,https://feeflowcalculator.com/paypal/ad
-mc,MC,Monaco,Eastern Europe,EUR,€,0.039,0.3,0.35,0.035,false,5,false,Direction des Services Fiscaux de Monaco,https://feeflowcalculator.com/paypal/mc
-li,LI,Liechtenstein,Eastern Europe,CHF,CHF ,0.034,0.3,0.3,0.035,false,5,false,Steuerverwaltung Fürstentum Liechtenstein,https://feeflowcalculator.com/paypal/li
-gi,GI,Gibraltar,Eastern Europe,GIP,£,0.029,0.3,0.2,0.035,false,5,false,Income Tax Office (Gibraltar),https://feeflowcalculator.com/paypal/gi
-mv,MV,Maldives,Asia-Pacific,MVR,Rf ,0.044,0.3,4.6,0.04,false,5,false,Maldives Inland Revenue Authority (MIRA),https://feeflowcalculator.com/paypal/mv
-bt,BT,Bhutan,Asia-Pacific,BTN,Nu. ,0.044,0.3,25,0.04,false,5,false,Department of Revenue and Customs (DRC Bhutan),https://feeflowcalculator.com/paypal/bt
-la,LA,Laos,Asia-Pacific,LAK,₭ ,0.044,0.3,6500,0.04,false,5,false,Tax Department of Ministry of Finance (Laos),https://feeflowcalculator.com/paypal/la
-bn,BN,Brunei,Asia-Pacific,BND,B$ ,0.044,0.3,0.4,0.035,false,5,false,"Revenue Division, Ministry of Finance (Brunei)",https://feeflowcalculator.com/paypal/bn
-pg,PG,Papua New Guinea,Asia-Pacific,PGK,K ,0.044,0.3,1.15,0.04,false,5,false,Internal Revenue Commission (IRC PNG),https://feeflowcalculator.com/paypal/pg
-bw,BW,Botswana,Africa,BWP,P ,0.044,0.3,4,0.04,false,5,false,Botswana Unified Revenue Service (BURS),https://feeflowcalculator.com/paypal/bw
-na,NA,Namibia,Africa,NAD,N$ ,0.044,0.3,5.5,0.04,false,5,false,Namibia Revenue Agency (NamRA),https://feeflowcalculator.com/paypal/na
-zm,ZM,Zambia,Africa,ZMW,ZK ,0.044,0.3,7.8,0.04,false,5,false,Zambia Revenue Authority (ZRA),https://feeflowcalculator.com/paypal/zm
-mw,MW,Malawi,Africa,MWK,MK ,0.044,0.3,520,0.04,false,5,false,Malawi Revenue Authority (MRA),https://feeflowcalculator.com/paypal/mw
-mz,MZ,Mozambique,Africa,MZN,MT ,0.044,0.3,19,0.04,false,5,false,Autoridade Tributária de Moçambique (AT),https://feeflowcalculator.com/paypal/mz
-mg,MG,Madagascar,Africa,MGA,Ar ,0.044,0.3,1350,0.04,false,5,false,Direction Générale des Impôts (DGI Madagascar),https://feeflowcalculator.com/paypal/mg
-sn,SN,Senegal,Africa,XOF,CFA ,0.044,0.3,180,0.04,false,5,false,Direction Générale des Impôts et des Domaines (DGID),https://feeflowcalculator.com/paypal/sn
-ci,CI,Ivory Coast,Africa,XOF,CFA ,0.044,0.3,180,0.04,false,5,false,Direction Générale des Impôts (DGI Côte d'Ivoire),https://feeflowcalculator.com/paypal/ci
-sc,SC,Seychelles,Africa,SCR,SR ,0.044,0.3,4.2,0.035,false,5,false,Seychelles Revenue Commission (SRC),https://feeflowcalculator.com/paypal/sc
-kg,KG,Kyrgyzstan,Asia-Pacific,KGS,сом ,0.044,0.3,26,0.04,false,5,false,State Tax Service under the Ministry of Finance (Kyrgyzstan),https://feeflowcalculator.com/paypal/kg
+countryId,iso2,countryName,region,currency,currencySymbol,standardRate,fixedFeeUsd,fixedFeeLocal,fxSpread,hasDomestic,withdrawalFeeAmount,withdrawalIsPercentage,taxAuthority,calculatorUrl,officialSourceUrl,rateType,verificationMethod,lastVerified
+ar,AR,Argentina,Latin America,USD,$,0.054,0.3,0.3,0.04,false,0.005,true,ARCA (ex-AFIP),https://feeflowcalculator.com/paypal/ar,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+co,CO,Colombia,Latin America,COP,$,0.054,0.3,1200,0.035,false,3500,false,DIAN,https://feeflowcalculator.com/paypal/co,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+cl,CL,Chile,Latin America,CLP,$,0.054,0.3,280,0.035,false,4.99,false,SII (Servicio de Impuestos Internos),https://feeflowcalculator.com/paypal/cl,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+pe,PE,Peru,Latin America,PEN,S/,0.054,0.3,1.15,0.035,false,10,false,SUNAT,https://feeflowcalculator.com/paypal/pe,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+uy,UY,Uruguay,Latin America,USD,$,0.054,0.3,0.3,0.04,false,4,false,DGI (Dirección General Impositiva),https://feeflowcalculator.com/paypal/uy,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+cr,CR,Costa Rica,Latin America,CRC,₡,0.054,0.3,155,0.035,false,6,false,Ministerio de Hacienda,https://feeflowcalculator.com/paypal/cr,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+do,DO,Dominican Republic,Latin America,DOP,RD$,0.054,0.3,18,0.035,false,4,false,DGII,https://feeflowcalculator.com/paypal/do,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ec,EC,Ecuador,Latin America,USD,$,0.054,0.3,0.3,0,false,5,false,SRI (Servicio de Rentas Internas),https://feeflowcalculator.com/paypal/ec,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+pa,PA,Panama,Latin America,USD,$,0.054,0.3,0.3,0,false,5,false,DGI Panamá,https://feeflowcalculator.com/paypal/pa,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+vn,VN,Vietnam,Asia-Pacific,VND,₫,0.044,0.3,7500,0.04,false,60000,false,Tổng cục Thuế (GDT Vietnam),https://feeflowcalculator.com/paypal/vn,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+tw,TW,Taiwan,Asia-Pacific,TWD,NT$,0.044,0.3,10,0.04,false,0,false,財政部賦稅署 (Ministry of Finance),https://feeflowcalculator.com/paypal/tw,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+kr,KR,South Korea,Asia-Pacific,KRW,₩,0.044,0.3,400,0.04,false,1500,false,국세청 (NTS),https://feeflowcalculator.com/paypal/kr,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bd,BD,Bangladesh,Asia-Pacific,BDT,৳,0.044,0.3,35,0.04,false,0,false,NBR (National Board of Revenue),https://feeflowcalculator.com/paypal/bd,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+kz,KZ,Kazakhstan,Asia-Pacific,KZT,₸,0.044,0.3,150,0.04,false,5,false,КГД МФ РК (State Revenue Committee),https://feeflowcalculator.com/paypal/kz,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ge,GE,Georgia,Eastern Europe,GEL,₾,0.044,0.3,0.85,0.035,false,5,false,Revenue Service (RS Georgia),https://feeflowcalculator.com/paypal/ge,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+am,AM,Armenia,Eastern Europe,AMD,֏,0.044,0.3,120,0.035,false,5,false,State Revenue Committee (SRC Armenia),https://feeflowcalculator.com/paypal/am,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+il,IL,Israel,MENA,ILS,₪,0.034,0.3,1.2,0.035,true,8,false,רשות המסים (Israel Tax Authority),https://feeflowcalculator.com/paypal/il,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ma,MA,Morocco,MENA,MAD,د.م.,0.044,0.3,3,0.04,false,5,false,DGI Maroc (Direction Générale des Impôts),https://feeflowcalculator.com/paypal/ma,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+jo,JO,Jordan,MENA,JOD,JD,0.044,0.3,0.21,0.035,false,5,false,دائرة ضريبة الدخل والمبيعات (ISTD Jordan),https://feeflowcalculator.com/paypal/jo,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ua,UA,Ukraine,Eastern Europe,UAH,₴,0.044,0.3,12.5,0.035,false,0,false,Державна податкова служба України (DПС),https://feeflowcalculator.com/paypal/ua,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+rs,RS,Serbia,Eastern Europe,RSD,din.,0.044,0.3,35,0.04,true,5,false,Poreska uprava Republike Srbije,https://feeflowcalculator.com/paypal/rs,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+is,IS,Iceland,Eastern Europe,ISK,kr,0.039,0.3,42,0.04,false,350,false,Skatturinn (Iceland Revenue and Customs),https://feeflowcalculator.com/paypal/is,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ke,KE,Kenya,Africa,KES,KSh,0.044,0.3,39,0.03,false,0.03,true,Kenya Revenue Authority (KRA),https://feeflowcalculator.com/paypal/ke,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mu,MU,Mauritius,Africa,MUR,Rs,0.044,0.3,14,0.035,false,5,false,MRA (Mauritius Revenue Authority),https://feeflowcalculator.com/paypal/mu,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+np,NP,Nepal,Asia-Pacific,NPR,Rs. ,0.044,0.3,40,0.04,false,5,false,Inland Revenue Department (IRD Nepal),https://feeflowcalculator.com/paypal/np,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+lk,LK,Sri Lanka,Asia-Pacific,LKR,Rs. ,0.044,0.3,95,0.04,false,5,false,Inland Revenue Department (IRD Sri Lanka),https://feeflowcalculator.com/paypal/lk,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mn,MN,Mongolia,Asia-Pacific,MNT,₮,0.044,0.3,1050,0.04,false,5,false,Mongolian Tax Administration (MTA),https://feeflowcalculator.com/paypal/mn,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+kh,KH,Cambodia,Asia-Pacific,USD,$,0.044,0.3,0.3,0.035,false,5,false,General Department of Taxation (GDT),https://feeflowcalculator.com/paypal/kh,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+fj,FJ,Fiji,Asia-Pacific,FJD,FJ$ ,0.044,0.3,0.68,0.04,false,5,false,Fiji Revenue and Customs Service (FRCS),https://feeflowcalculator.com/paypal/fj,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+jm,JM,Jamaica,Latin America,JMD,J$ ,0.054,0.3,46,0.04,false,5,false,Tax Administration Jamaica (TAJ),https://feeflowcalculator.com/paypal/jm,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+tt,TT,Trinidad and Tobago,Latin America,TTD,TT$ ,0.054,0.3,2.05,0.04,false,5,false,Board of Inland Revenue (BIR TT),https://feeflowcalculator.com/paypal/tt,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bs,BS,Bahamas,Latin America,BSD,B$ ,0.054,0.3,0.3,0.035,false,5,false,Department of Inland Revenue (DIR Bahamas),https://feeflowcalculator.com/paypal/bs,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bo,BO,Bolivia,Latin America,BOB,Bs ,0.054,0.3,2.1,0.04,false,5,false,Servicio de Impuestos Nacionales (SIN),https://feeflowcalculator.com/paypal/bo,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+py,PY,Paraguay,Latin America,PYG,₲ ,0.054,0.3,2300,0.04,false,5,false,Dirección Nacional de Ingresos Tributarios (DNIT),https://feeflowcalculator.com/paypal/py,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+gt,GT,Guatemala,Latin America,GTQ,Q ,0.054,0.3,2.35,0.04,false,5,false,Superintendencia de Administración Tributaria (SAT Guatemala),https://feeflowcalculator.com/paypal/gt,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+gh,GH,Ghana,Africa,GHS,GH₵ ,0.044,0.3,4.6,0.04,false,5,false,Ghana Revenue Authority (GRA),https://feeflowcalculator.com/paypal/gh,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ug,UG,Uganda,Africa,UGX,USh ,0.044,0.3,1150,0.04,false,5,false,Uganda Revenue Authority (URA),https://feeflowcalculator.com/paypal/ug,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+tz,TZ,Tanzania,Africa,TZS,TSh ,0.044,0.3,800,0.04,false,5,false,Tanzania Revenue Authority (TRA),https://feeflowcalculator.com/paypal/tz,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+rw,RW,Rwanda,Africa,RWF,FRw ,0.044,0.3,400,0.04,false,5,false,Rwanda Revenue Authority (RRA),https://feeflowcalculator.com/paypal/rw,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+al,AL,Albania,Eastern Europe,ALL,Lek ,0.044,0.3,29,0.04,false,5,false,General Directorate of Taxes (Drejtoria e Përgjithshme e Tatimeve),https://feeflowcalculator.com/paypal/al,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ba,BA,Bosnia and Herzegovina,Eastern Europe,BAM,KM ,0.044,0.3,0.55,0.04,false,5,false,Porezna uprava FBiH / Poreska uprava RS,https://feeflowcalculator.com/paypal/ba,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+az,AZ,Azerbaijan,Eastern Europe,AZN,₼,0.044,0.3,0.51,0.04,false,5,false,State Tax Service under Ministry of Economy,https://feeflowcalculator.com/paypal/az,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+uz,UZ,Uzbekistan,Asia-Pacific,UZS,so'm ,0.044,0.3,3800,0.04,false,5,false,State Tax Committee of Uzbekistan,https://feeflowcalculator.com/paypal/uz,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bb,BB,Barbados,Latin America,BBD,Bds$ ,0.054,0.3,0.6,0.04,false,5,false,Barbados Revenue Authority (BRA),https://feeflowcalculator.com/paypal/bb,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bz,BZ,Belize,Latin America,BZD,BZ$ ,0.054,0.3,0.6,0.04,false,5,false,Belize Tax Service (BTS),https://feeflowcalculator.com/paypal/bz,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+hn,HN,Honduras,Latin America,HNL,L ,0.054,0.3,7.4,0.04,false,5,false,Servicio de Administración de Rentas (SAR),https://feeflowcalculator.com/paypal/hn,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ni,NI,Nicaragua,Latin America,NIO,C$ ,0.054,0.3,11,0.04,false,5,false,Dirección General de Ingresos (DGI),https://feeflowcalculator.com/paypal/ni,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+sv,SV,El Salvador,Latin America,USD,$,0.054,0.3,0.3,0.035,false,5,false,Ministerio de Hacienda de El Salvador,https://feeflowcalculator.com/paypal/sv,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+gy,GY,Guyana,Latin America,GYD,G$ ,0.054,0.3,63,0.04,false,5,false,Guyana Revenue Authority (GRA),https://feeflowcalculator.com/paypal/gy,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+sr,SR,Suriname,Latin America,SRD,Sr$ ,0.054,0.3,10.5,0.04,false,5,false,Belastingdienst Suriname,https://feeflowcalculator.com/paypal/sr,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ag,AG,Antigua and Barbuda,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Department (IRD Antigua),https://feeflowcalculator.com/paypal/ag,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+lc,LC,Saint Lucia,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Department (IRD Saint Lucia),https://feeflowcalculator.com/paypal/lc,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+gd,GD,Grenada,Latin America,XCD,EC$ ,0.054,0.3,0.81,0.04,false,5,false,Inland Revenue Division (IRD Grenada),https://feeflowcalculator.com/paypal/gd,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bm,BM,Bermuda,Latin America,BMD,BM$ ,0.054,0.3,0.3,0.035,false,5,false,Office of the Tax Commissioner (Bermuda),https://feeflowcalculator.com/paypal/bm,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ky,KY,Cayman Islands,Latin America,KYD,CI$ ,0.054,0.3,0.25,0.035,false,5,false,Tax Information Authority (TIA Cayman),https://feeflowcalculator.com/paypal/ky,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+me,ME,Montenegro,Eastern Europe,EUR,€,0.044,0.3,0.35,0.04,false,5,false,Uprava prihoda i carina Crne Gore,https://feeflowcalculator.com/paypal/me,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mk,MK,North Macedonia,Eastern Europe,MKD,den ,0.044,0.3,17,0.04,false,5,false,Public Revenue Office (UJP Macedonia),https://feeflowcalculator.com/paypal/mk,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+md,MD,Moldova,Eastern Europe,MDL,L ,0.044,0.3,5.5,0.04,false,5,false,Serviciul Fiscal de Stat (SFS Moldova),https://feeflowcalculator.com/paypal/md,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ad,AD,Andorra,Eastern Europe,EUR,€,0.039,0.3,0.35,0.035,false,5,false,Departament de Tributs i Fronteres d'Andorra,https://feeflowcalculator.com/paypal/ad,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mc,MC,Monaco,Eastern Europe,EUR,€,0.039,0.3,0.35,0.035,false,5,false,Direction des Services Fiscaux de Monaco,https://feeflowcalculator.com/paypal/mc,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+li,LI,Liechtenstein,Eastern Europe,CHF,CHF ,0.034,0.3,0.3,0.035,false,5,false,Steuerverwaltung Fürstentum Liechtenstein,https://feeflowcalculator.com/paypal/li,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+gi,GI,Gibraltar,Eastern Europe,GIP,£,0.029,0.3,0.2,0.035,false,5,false,Income Tax Office (Gibraltar),https://feeflowcalculator.com/paypal/gi,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mv,MV,Maldives,Asia-Pacific,MVR,Rf ,0.044,0.3,4.6,0.04,false,5,false,Maldives Inland Revenue Authority (MIRA),https://feeflowcalculator.com/paypal/mv,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bt,BT,Bhutan,Asia-Pacific,BTN,Nu. ,0.044,0.3,25,0.04,false,5,false,Department of Revenue and Customs (DRC Bhutan),https://feeflowcalculator.com/paypal/bt,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+la,LA,Laos,Asia-Pacific,LAK,₭ ,0.044,0.3,6500,0.04,false,5,false,Tax Department of Ministry of Finance (Laos),https://feeflowcalculator.com/paypal/la,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bn,BN,Brunei,Asia-Pacific,BND,B$ ,0.044,0.3,0.4,0.035,false,5,false,"Revenue Division, Ministry of Finance (Brunei)",https://feeflowcalculator.com/paypal/bn,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+pg,PG,Papua New Guinea,Asia-Pacific,PGK,K ,0.044,0.3,1.15,0.04,false,5,false,Internal Revenue Commission (IRC PNG),https://feeflowcalculator.com/paypal/pg,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+bw,BW,Botswana,Africa,BWP,P ,0.044,0.3,4,0.04,false,5,false,Botswana Unified Revenue Service (BURS),https://feeflowcalculator.com/paypal/bw,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+na,NA,Namibia,Africa,NAD,N$ ,0.044,0.3,5.5,0.04,false,5,false,Namibia Revenue Agency (NamRA),https://feeflowcalculator.com/paypal/na,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+zm,ZM,Zambia,Africa,ZMW,ZK ,0.044,0.3,7.8,0.04,false,5,false,Zambia Revenue Authority (ZRA),https://feeflowcalculator.com/paypal/zm,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mw,MW,Malawi,Africa,MWK,MK ,0.044,0.3,520,0.04,false,5,false,Malawi Revenue Authority (MRA),https://feeflowcalculator.com/paypal/mw,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mz,MZ,Mozambique,Africa,MZN,MT ,0.044,0.3,19,0.04,false,5,false,Autoridade Tributária de Moçambique (AT),https://feeflowcalculator.com/paypal/mz,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+mg,MG,Madagascar,Africa,MGA,Ar ,0.044,0.3,1350,0.04,false,5,false,Direction Générale des Impôts (DGI Madagascar),https://feeflowcalculator.com/paypal/mg,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+sn,SN,Senegal,Africa,XOF,CFA ,0.044,0.3,180,0.04,false,5,false,Direction Générale des Impôts et des Domaines (DGID),https://feeflowcalculator.com/paypal/sn,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+ci,CI,Ivory Coast,Africa,XOF,CFA ,0.044,0.3,180,0.04,false,5,false,Direction Générale des Impôts (DGI Côte d'Ivoire),https://feeflowcalculator.com/paypal/ci,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+sc,SC,Seychelles,Africa,SCR,SR ,0.044,0.3,4.2,0.035,false,5,false,Seychelles Revenue Commission (SRC),https://feeflowcalculator.com/paypal/sc,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22
+kg,KG,Kyrgyzstan,Asia-Pacific,KGS,сом ,0.044,0.3,26,0.04,false,5,false,State Tax Service under the Ministry of Finance (Kyrgyzstan),https://feeflowcalculator.com/paypal/kg,https://www.paypal.com/us/business/paypal-business-fees,published_schedule,official_pricing_page,2026-12-22

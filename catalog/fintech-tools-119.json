@@ -50,9 +50,9 @@
     },
     {
       "slug": "tools/apple-iap-vs-web-stripe-calculator",
-      "name": "Apple IAP vs Web Stripe Calculator 2026 | App Store Fee & Surcharge Engine",
+      "name": "Apple IAP vs Web Stripe Calculator 2026 | Conversion-Drop Breakeven & Dual Pricing",
       "category": "Creator Economy",
-      "description": "Audit Apple IAP 30% & 15% commissions vs Web Stripe (2.9% + 30¢). Calculate net revenue deltas (+38% on web), external link 27% rules, and dual pricing parity.",
+      "description": "Audit Apple IAP 30% & 15% Small Business Program commissions vs Web Stripe (2.9% + 30Â¢). Model exact web checkout conversion-drop breakeven and dual pricing parity.",
       "url": "https://feeflowcalculator.com/tools/apple-iap-vs-web-stripe-calculator"
     },
     {
@@ -330,9 +330,9 @@
     },
     {
       "slug": "tools/google-play-user-choice-billing-calculator",
-      "name": "Google Play User Choice Billing Calculator 2026 | UCB Fee & Arbitrage Audit",
+      "name": "Google Play User Choice Billing Calculator 2026 | 4% Discount & Break-Even Rate",
       "category": "Creator Economy",
-      "description": "Audit Google Play User Choice Billing (UCB) fees (11% & 26% reduced Google cut) + third-party gateway stacking (Stripe/Adyen) vs standard Play Billing.",
+      "description": "Calculate Google Play User Choice Billing (11% or 26% reduced service fee) + external processor fees. Find your exact 4.00% processor ceiling and $27.27 Stripe breakeven.",
       "url": "https://feeflowcalculator.com/tools/google-play-user-choice-billing-calculator"
     },
     {
@@ -526,9 +526,9 @@
     },
     {
       "slug": "tools/retail-dual-pricing-compliance-calculator",
-      "name": "Retail Dual Pricing & Surcharge Calculator 2026 | Visa 3.0% Cap & Cash Discount Audit",
+      "name": "Retail Dual Pricing & Surcharge Compliance Calculator 2026 | Visa 3% Cap",
       "category": "Compliance / Surcharge",
-      "description": "Audit compliant dual pricing tags and cash discount programs: calculate Visa 3.0% surcharge caps, Durbin debit ban rules, and zero-fee processing margins.",
+      "description": "Calculate compliant US dual pricing tags, Visa 3.0% / Mastercard 4.0% surcharge caps, 30-day notice rules, state bans (CT, ME, MA, CO 2%), and margin recovery.",
       "url": "https://feeflowcalculator.com/tools/retail-dual-pricing-compliance-calculator"
     },
     {
@@ -554,9 +554,9 @@
     },
     {
       "slug": "tools/saas-failed-payment-recovery-calculator",
-      "name": "SaaS Failed Payment Recovery Calculator 2026 | Involuntary Churn ROI",
+      "name": "SaaS Failed Payment Recovery Calculator 2026 | Stripe Smart Retries vs Dunning ROI",
       "category": "SaaS / MoR",
-      "description": "Audit SaaS credit card failure rates (5%–9%), compare Stripe Smart Retries vs Churnkey recovery (35% vs 65%), and calculate recovered MRR, ARR, and retained LTV.",
+      "description": "Calculate SaaS involuntary churn recovery ROI. Compare Stripe Smart Retries (57% official avg) vs full-funnel dunning tools after monthly tool fees and preserved LTV.",
       "url": "https://feeflowcalculator.com/tools/saas-failed-payment-recovery-calculator"
     },
     {
@@ -708,9 +708,9 @@
     },
     {
       "slug": "tools/toast-pos-tco-calculator",
-      "name": "Toast POS TCO Calculator 2026 | Hardware, SaaS & Processing Fee Audit",
+      "name": "Toast POS TCO Calculator 2026 | Starter Kit vs Core POS, Hardware & Fees",
       "category": "B2B / Vertical",
-      "description": "Audit true Toast POS Total Cost of Ownership: 2.49% + 15¢ card present vs 3.09% online, $69/mo SaaS, hardware amortization, and effective ticket drag.",
+      "description": "Audit true Toast POS Total Cost of Ownership in 2026: $0/mo Starter Kit PAYG vs $69/mo Core POS crossover, hardware amortization, and card-present vs online processing.",
       "url": "https://feeflowcalculator.com/tools/toast-pos-tco-calculator"
     },
     {
@@ -787,7 +787,7 @@
       "slug": "tools/wise-vs-paypal-fx-spread-calculator",
       "name": "Wise vs PayPal FX Spread Comparison Calculator (2026) | True Savings Auditor",
       "category": "Cross-Border FX",
-      "description": "Audit PayPal's 3.75% foreign exchange spread markup vs Wise's 0.43% zero-markup mid-market rate: calculate exact dollar savings on international invoices.",
+      "description": "Interactive FX spread auditor comparing PayPal's hidden 3.75% currency conversion markup against Wise Business mid-market rates, with GAAP/ASC 606 journal entries and multi-currency savings math.",
       "url": "https://feeflowcalculator.com/tools/wise-vs-paypal-fx-spread-calculator"
     },
     {

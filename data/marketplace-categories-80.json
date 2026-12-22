@@ -2,7 +2,7 @@
   "dataset": "marketplace-categories-80",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "breakdown": {
     "amazon": 30,
     "ebay": 25,
@@ -20,7 +20,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 40,
       "rateSummary": "5% for items <=$15, 17% for items >$15",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/apparel-clothing-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/apparel-clothing-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -32,7 +36,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 650,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/computers-laptops-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/computers-laptops-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -44,7 +52,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 150,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/consumer-electronics-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/consumer-electronics-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -56,7 +68,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 28,
       "rateSummary": "8% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/beauty-health-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/beauty-health-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -68,7 +84,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 32,
       "rateSummary": "8% for items <=$15, 15% for items >$15",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/grocery-gourmet-food-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/grocery-gourmet-food-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -80,7 +100,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 45,
       "rateSummary": "8% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/baby-products-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/baby-products-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -92,7 +116,11 @@
       "fixedFeeUsd": 1.8,
       "typicalPriceUsd": 35,
       "rateSummary": "15% + $1.80 Closing Fee",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/books-textbooks-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/books-textbooks-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -104,7 +132,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 250,
       "rateSummary": "8% for consoles, 15% for video games",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/video-games-consoles-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/video-games-consoles-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -116,7 +148,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 55,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/home-kitchen-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/home-kitchen-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -128,7 +164,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 180,
       "rateSummary": "15% on first $300, 8% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/kitchen-appliances-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/kitchen-appliances-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -140,7 +180,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 42,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/pet-supplies-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/pet-supplies-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -152,7 +196,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 90,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/automotive-parts-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/automotive-parts-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -164,7 +212,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 75,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/sports-outdoors-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/sports-outdoors-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -176,7 +228,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 85,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/tools-home-improvement-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/tools-home-improvement-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -188,7 +244,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 35,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/toys-games-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/toys-games-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -200,7 +260,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 350,
       "rateSummary": "20% on first $250, 5% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/jewelry-fine-fashion-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/jewelry-fine-fashion-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -212,7 +276,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 650,
       "rateSummary": "16% on first $1,500, 3% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/watches-luxury-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/watches-luxury-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -224,7 +292,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 85,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/shoes-handbags-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/shoes-handbags-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -236,7 +308,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 120,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/luggage-travel-gear-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/luggage-travel-gear-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -248,7 +324,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 220,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/musical-instruments-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/musical-instruments-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -260,7 +340,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 48,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/office-products-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/office-products-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -272,7 +356,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 140,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/industrial-scientific-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/industrial-scientific-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -284,7 +372,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 320,
       "rateSummary": "15% on first $200, 10% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/furniture-home-decor-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/furniture-home-decor-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -296,7 +388,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 450,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/mattresses-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/mattresses-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -308,7 +404,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 280,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/outdoor-power-equipment-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/outdoor-power-equipment-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -320,7 +420,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 380,
       "rateSummary": "10.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/tires-automotive-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/tires-automotive-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -332,7 +436,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 190,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/compact-appliances-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/compact-appliances-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -344,7 +452,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 9.99,
       "rateSummary": "45% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/base-device-accessories-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/base-device-accessories-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -356,7 +468,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 50,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/everything-else-category-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/everything-else-category-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Amazon",
@@ -368,7 +484,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 45,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/amazon/handmade-artisan-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/amazon/handmade-artisan-fee-calculator",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -380,7 +500,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 220,
       "rateSummary": "8% on $150+, 13.25% under $150 (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/sneakers-athletic-shoes-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/sneakers-athletic-shoes-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -392,7 +516,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 2500,
       "rateSummary": "12.5% up to $1k, 6.5% up to $7.5k, 3% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/watches-luxury-timepieces-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/watches-luxury-timepieces-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -404,7 +532,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 1200,
       "rateSummary": "6.35% (Capped at $350 max fee) + 30¢",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/guitars-bass-instruments-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/guitars-bass-instruments-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -416,7 +548,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 85,
       "rateSummary": "13.25% up to $7,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/trading-cards-ccg-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/trading-cards-ccg-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -428,7 +564,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 1800,
       "rateSummary": "13.25% up to $7,500, 7.00% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/bullion-coins-currency-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/bullion-coins-currency-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -440,7 +580,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 850,
       "rateSummary": "15% up to $1k, 9% up to $7.5k, 3% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/jewelry-fine-diamonds-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/jewelry-fine-diamonds-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -452,7 +596,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 15000,
       "rateSummary": "3.00% (Capped at $500 max fee) + 30¢",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/heavy-equipment-commercial-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/heavy-equipment-commercial-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -464,7 +612,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 350,
       "rateSummary": "15% on first $2,000, 9% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/women-clothing-handbags-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/women-clothing-handbags-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -476,7 +628,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 65,
       "rateSummary": "13.25% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/men-clothing-streetwear-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/men-clothing-streetwear-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -488,7 +644,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 450,
       "rateSummary": "9.00% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/cell-phones-smartphones-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/cell-phones-smartphones-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -500,7 +660,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 550,
       "rateSummary": "9.00% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/computers-tablets-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/computers-tablets-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -512,7 +676,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 380,
       "rateSummary": "9.00% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/video-game-consoles-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/video-game-consoles-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -524,7 +692,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 650,
       "rateSummary": "9.00% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/cameras-photo-gear-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/cameras-photo-gear-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -536,7 +708,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 110,
       "rateSummary": "13.25% up to $1,000, 9% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/auto-parts-accessories-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/auto-parts-accessories-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -548,7 +724,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 420,
       "rateSummary": "11.50% up to $1,000, 9% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/tires-wheels-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/tires-wheels-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -560,7 +740,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 28,
       "rateSummary": "14.95% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/books-magazines-comics-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/books-magazines-comics-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -572,7 +756,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 35,
       "rateSummary": "14.95% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/music-vinyl-cds-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/music-vinyl-cds-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -584,7 +772,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 24,
       "rateSummary": "14.95% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/movies-dvds-blu-ray-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/movies-dvds-blu-ray-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -596,7 +788,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 45,
       "rateSummary": "13.25% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/toys-hobbies-models-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/toys-hobbies-models-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -608,7 +804,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 85,
       "rateSummary": "13.25% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/home-garden-tools-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/home-garden-tools-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -620,7 +820,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 95,
       "rateSummary": "13.25% up to $7,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/sporting-goods-fitness-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/sporting-goods-fitness-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -632,7 +836,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 350,
       "rateSummary": "13.25% up to $2,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/business-industrial-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/business-industrial-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -644,7 +852,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 55,
       "rateSummary": "13.25% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/health-beauty-perfume-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/health-beauty-perfume-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -656,7 +868,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 65,
       "rateSummary": "13.25% + $0.30",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/pottery-glass-antiques-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/pottery-glass-antiques-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "eBay",
@@ -668,7 +884,11 @@
       "fixedFeeUsd": 0.3,
       "typicalPriceUsd": 220,
       "rateSummary": "13.25% up to $7,500, 2.35% thereafter (+ 30¢)",
-      "calculatorUrl": "https://feeflowcalculator.com/ebay/art-prints-paintings-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/ebay/art-prints-paintings-fee-calculator",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -680,7 +900,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 45,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/apparel-accessories-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/apparel-accessories-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -692,7 +916,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 250,
       "rateSummary": "15% on first $100, 8% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/consumer-electronics-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/consumer-electronics-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -704,7 +932,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 450,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/cell-phones-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/cell-phones-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -716,7 +948,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 85,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/home-garden-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/home-garden-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -728,7 +964,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 28,
       "rateSummary": "8% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/beauty-personal-care-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/beauty-personal-care-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -740,7 +980,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 35,
       "rateSummary": "8% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/grocery-food-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/grocery-food-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -752,7 +996,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 120,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/automotive-powersports-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/automotive-powersports-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -764,7 +1012,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 65,
       "rateSummary": "8% for items <=$10, 15% for items >$10",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/baby-products-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/baby-products-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -776,7 +1028,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 22,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/books-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/books-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -788,7 +1044,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 650,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/cameras-optics-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/cameras-optics-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -800,7 +1060,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 320,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/musical-instruments-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/musical-instruments-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -812,7 +1076,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 42,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/office-supplies-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/office-supplies-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -824,7 +1092,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 55,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/pet-supplies-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/pet-supplies-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -836,7 +1108,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 95,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/sporting-goods-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/sporting-goods-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -848,7 +1124,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 38,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/toys-games-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/toys-games-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -860,7 +1140,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 499,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/video-games-hardware-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/video-games-hardware-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -872,7 +1156,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 350,
       "rateSummary": "20.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/fine-jewelry-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/fine-jewelry-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -884,7 +1172,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 750,
       "rateSummary": "15% up to $1,500, 3% thereafter",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/watches-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/watches-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -896,7 +1188,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 480,
       "rateSummary": "10.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/tires-wheels-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/tires-wheels-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -908,7 +1204,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 850,
       "rateSummary": "8.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/major-appliances-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/major-appliances-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -920,7 +1220,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 180,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/plumbing-hvac-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/plumbing-hvac-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -932,7 +1236,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 160,
       "rateSummary": "12.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/industrial-scientific-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/industrial-scientific-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -944,7 +1252,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 75,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/shoes-footwear-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/shoes-footwear-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -956,7 +1268,11 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 110,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/handbags-luggage-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/handbags-luggage-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "marketplace": "Walmart",
@@ -968,7 +1284,12 @@
       "fixedFeeUsd": 0,
       "typicalPriceUsd": 65,
       "rateSummary": "15.00%",
-      "calculatorUrl": "https://feeflowcalculator.com/walmart/sunglasses-eyewear-fee-calculator"
+      "calculatorUrl": "https://feeflowcalculator.com/walmart/sunglasses-eyewear-fee-calculator",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

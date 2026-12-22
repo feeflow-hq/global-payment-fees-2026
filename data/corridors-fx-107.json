@@ -2,7 +2,7 @@
   "dataset": "corridors-fx-107",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "note": "Standardized benchmark FX spread schedules across G10 and emerging corridors.",
   "count": 107,
   "rows": [
@@ -22,7 +22,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "SEPA / SEPA Instant",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-eur"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-eur",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-gbp",
@@ -40,7 +44,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Faster Payments System (FPS) / BACS",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-gbp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-gbp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-cad",
@@ -58,7 +66,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "EFT / Interac e-Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-cad"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-cad",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-gbp",
@@ -76,7 +88,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Faster Payments System (FPS)",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-gbp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-gbp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-chf",
@@ -94,7 +110,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SIC (Swiss Interbank Clearing)",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-chf"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-chf",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-cad",
@@ -112,7 +132,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "EFT / ACSS",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-cad"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-cad",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-nzd",
@@ -130,7 +154,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BECS NZ / Bulk Electronic Clearing System",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-nzd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-nzd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-inr",
@@ -148,7 +176,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "IMPS / UPI / NEFT",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-inr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-inr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-php",
@@ -166,7 +198,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "InstaPay / PESONet / GCash / Maya",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-php"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-php",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-mxn",
@@ -184,7 +220,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "SPEI / OXXO / STP",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-mxn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-mxn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-brl",
@@ -202,7 +242,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Pix / TED Instant Clearing",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-brl"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-brl",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-ngn",
@@ -220,7 +264,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "NIBSS Instant Payments / Paystack",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ngn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ngn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-sgd",
@@ -238,7 +286,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "FAST / PayNow Direct Bank Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-sgd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-sgd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-vnd",
@@ -256,7 +308,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "NAPAS 247 / Vietcombank Inward Remittance",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-vnd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-vnd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-idr",
@@ -274,7 +330,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "BI-FAST / QRIS / BCA Virtual Account",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-idr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-idr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-egp",
@@ -292,7 +352,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "InstaPay Egypt / National Bank of Egypt Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-egp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-egp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-kes",
@@ -310,7 +374,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "M-Pesa Paybill / Pesalink / Equity Bank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-kes"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-kes",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-cop",
@@ -328,7 +396,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Transfiya / PSE Direct Banking",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-cop"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-cop",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-ars",
@@ -346,7 +418,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Transferencias 3.0 / Mercado Pago CVU",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ars"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ars",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-zar",
@@ -364,7 +440,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "PayShap / SARB Electronic Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-zar"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-zar",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-bdt",
@@ -382,7 +462,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "BEFTN / bKash / Nagad Mobile Money",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-bdt"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-bdt",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-myr",
@@ -400,7 +484,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "DuitNow Instant Transfer / PayNet",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-myr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-myr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-thb",
@@ -418,7 +506,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "PromptPay Instant Clearing / SCB",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-thb"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-thb",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-pln",
@@ -436,7 +528,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "BLIK / Elixir / Przelewy24",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-pln"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-pln",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-jpy",
@@ -454,7 +550,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Zengin System / Bank of Japan Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-jpy"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-jpy",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-ron",
@@ -472,7 +572,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Recon / Transfond Instant Payments",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ron"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ron",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-uah",
@@ -490,7 +594,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "SEP-4 NBU / Privat24 / Monobank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-uah"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-uah",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-mad",
@@ -508,7 +616,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Attijariwafa / Office des Changes Clearing",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-mad"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-mad",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-clp",
@@ -526,7 +638,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "TEF / Webpay / BancoEstado",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-clp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-clp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-pen",
@@ -544,7 +660,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Yape / Plin / BCRP Interbank Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-pen"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-pen",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-ghs",
@@ -562,7 +682,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "MTN Mobile Money / GhIPSS Instant Pay",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ghs"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-ghs",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "usd-to-aed",
@@ -580,7 +704,11 @@
       "fixedWireFeeSource": 25,
       "localRail": "Aani Instant Payments / UAE Central Bank IPI",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-aed"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/usd-to-aed",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-inr",
@@ -598,7 +726,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "IMPS / UPI / NEFT",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-inr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-inr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-php",
@@ -616,7 +748,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "InstaPay / PESONet / GCash / Maya",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-php"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-php",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-mxn",
@@ -634,7 +770,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SPEI / OXXO / STP",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-mxn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-mxn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-brl",
@@ -652,7 +792,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Pix / TED Instant Clearing",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-brl"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-brl",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-ngn",
@@ -670,7 +814,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "NIBSS Instant Payments / Paystack",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ngn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ngn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-sgd",
@@ -688,7 +836,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "FAST / PayNow Direct Bank Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-sgd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-sgd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-vnd",
@@ -706,7 +858,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "NAPAS 247 / Vietcombank Inward Remittance",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-vnd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-vnd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-idr",
@@ -724,7 +880,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BI-FAST / QRIS / BCA Virtual Account",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-idr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-idr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-egp",
@@ -742,7 +902,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "InstaPay Egypt / National Bank of Egypt Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-egp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-egp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-kes",
@@ -760,7 +924,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "M-Pesa Paybill / Pesalink / Equity Bank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-kes"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-kes",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-cop",
@@ -778,7 +946,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Transfiya / PSE Direct Banking",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-cop"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-cop",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-ars",
@@ -796,7 +968,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Transferencias 3.0 / Mercado Pago CVU",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ars"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ars",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-zar",
@@ -814,7 +990,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "PayShap / SARB Electronic Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-zar"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-zar",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-bdt",
@@ -832,7 +1012,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BEFTN / bKash / Nagad Mobile Money",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-bdt"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-bdt",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-myr",
@@ -850,7 +1034,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "DuitNow Instant Transfer / PayNet",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-myr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-myr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-thb",
@@ -868,7 +1056,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "PromptPay Instant Clearing / SCB",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-thb"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-thb",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-pln",
@@ -886,7 +1078,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BLIK / Elixir / Przelewy24",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-pln"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-pln",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-jpy",
@@ -904,7 +1100,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Zengin System / Bank of Japan Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-jpy"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-jpy",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-ron",
@@ -922,7 +1122,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Recon / Transfond Instant Payments",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ron"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ron",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-uah",
@@ -940,7 +1144,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SEP-4 NBU / Privat24 / Monobank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-uah"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-uah",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-mad",
@@ -958,7 +1166,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Attijariwafa / Office des Changes Clearing",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-mad"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-mad",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-clp",
@@ -976,7 +1188,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "TEF / Webpay / BancoEstado",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-clp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-clp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-pen",
@@ -994,7 +1210,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Yape / Plin / BCRP Interbank Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-pen"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-pen",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-ghs",
@@ -1012,7 +1232,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "MTN Mobile Money / GhIPSS Instant Pay",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ghs"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-ghs",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "eur-to-usd",
@@ -1030,7 +1254,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "FedNow / RTP / ACH Direct Deposit",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-usd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/eur-to-usd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-inr",
@@ -1048,7 +1276,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "IMPS / UPI / NEFT",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-inr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-inr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-php",
@@ -1066,7 +1298,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "InstaPay / PESONet / GCash / Maya",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-php"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-php",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-ngn",
@@ -1084,7 +1320,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "NIBSS Instant Payments / Paystack",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ngn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ngn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-sgd",
@@ -1102,7 +1342,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "FAST / PayNow Direct Bank Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-sgd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-sgd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-zar",
@@ -1120,7 +1364,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "PayShap / SARB Electronic Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-zar"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-zar",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-bdt",
@@ -1138,7 +1386,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BEFTN / bKash / Nagad Mobile Money",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-bdt"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-bdt",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-usd",
@@ -1156,7 +1408,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "FedNow / RTP / ACH Direct Deposit",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-usd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-usd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-eur",
@@ -1174,7 +1430,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SEPA Instant Credit Transfer",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-eur"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-eur",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-aud",
@@ -1192,7 +1452,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "New Payments Platform (NPP) / Osko",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-aud"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-aud",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-cad",
@@ -1210,7 +1474,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Interac e-Transfer / EFT Bulk Direct Deposit",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-cad"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-cad",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-mxn",
@@ -1228,7 +1496,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SPEI / OXXO / STP",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-mxn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-mxn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-brl",
@@ -1246,7 +1518,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Pix / TED Instant Clearing",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-brl"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-brl",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-vnd",
@@ -1264,7 +1540,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "NAPAS 247 / Vietcombank Inward Remittance",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-vnd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-vnd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-idr",
@@ -1282,7 +1562,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BI-FAST / QRIS / BCA Virtual Account",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-idr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-idr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-egp",
@@ -1300,7 +1584,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "InstaPay Egypt / National Bank of Egypt Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-egp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-egp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-kes",
@@ -1318,7 +1606,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "M-Pesa Paybill / Pesalink / Equity Bank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-kes"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-kes",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-cop",
@@ -1336,7 +1628,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Transfiya / PSE Direct Banking",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-cop"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-cop",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-myr",
@@ -1354,7 +1650,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "DuitNow Instant Transfer / PayNet",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-myr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-myr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-thb",
@@ -1372,7 +1672,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "PromptPay Instant Clearing / SCB",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-thb"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-thb",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-pln",
@@ -1390,7 +1694,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "BLIK / Elixir / Przelewy24",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-pln"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-pln",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-jpy",
@@ -1408,7 +1716,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Zengin System / Bank of Japan Wire",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-jpy"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-jpy",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-ron",
@@ -1426,7 +1738,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Recon / Transfond Instant Payments",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ron"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ron",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-uah",
@@ -1444,7 +1760,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "SEP-4 NBU / Privat24 / Monobank",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-uah"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-uah",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-ghs",
@@ -1462,7 +1782,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "MTN Mobile Money / GhIPSS Instant Pay",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ghs"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-ghs",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "gbp-to-aed",
@@ -1480,7 +1804,11 @@
       "fixedWireFeeSource": 20,
       "localRail": "Aani Instant Payments / UAE Central Bank IPI",
       "defaultAmount": 1000,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-aed"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/gbp-to-aed",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-usd",
@@ -1498,7 +1826,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "FedNow / RTP / ACH Direct Deposit",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-usd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-usd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-inr",
@@ -1516,7 +1848,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "IMPS / UPI / NEFT",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-inr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-inr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-php",
@@ -1534,7 +1870,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "InstaPay / PESONet / GCash / Maya",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-php"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-php",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-mxn",
@@ -1552,7 +1892,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "SPEI / OXXO / STP",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-mxn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-mxn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-ngn",
@@ -1570,7 +1914,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "NIBSS Instant Payments / Paystack",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-ngn"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-ngn",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-jpy",
@@ -1588,7 +1936,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "Zengin System / Bank of Japan Wire",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-jpy"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-jpy",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-eur",
@@ -1606,7 +1958,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "SEPA Instant Credit Transfer",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-eur"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-eur",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-gbp",
@@ -1624,7 +1980,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "Faster Payments Service (FPS) / Bacs",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-gbp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-gbp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-aud",
@@ -1642,7 +2002,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "New Payments Platform (NPP) / Osko",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-aud"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-aud",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "cad-to-jmd",
@@ -1660,7 +2024,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "JamClear-CSD / Lynk / NCB Inward Wire",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-jmd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/cad-to-jmd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-nzd",
@@ -1678,7 +2046,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "BECS / Payments NZ Bulk Clearing",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-nzd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-nzd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-inr",
@@ -1696,7 +2068,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "IMPS / UPI / NEFT",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-inr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-inr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-php",
@@ -1714,7 +2090,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "InstaPay / PESONet / GCash / Maya",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-php"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-php",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-idr",
@@ -1732,7 +2112,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "BI-FAST / QRIS / BCA Virtual Account",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-idr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-idr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-myr",
@@ -1750,7 +2134,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "DuitNow Instant Transfer / PayNet",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-myr"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-myr",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-usd",
@@ -1768,7 +2156,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "FedNow / RTP / ACH Direct Deposit",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-usd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-usd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-gbp",
@@ -1786,7 +2178,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "Faster Payments Service (FPS) / Bacs",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-gbp"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-gbp",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-thb",
@@ -1804,7 +2200,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "PromptPay Instant Clearing / SCB",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-thb"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-thb",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-vnd",
@@ -1822,7 +2222,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "NAPAS 247 / Vietcombank Inward Remittance",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-vnd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-vnd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-jpy",
@@ -1840,7 +2244,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "Zengin System / Bank of Japan Wire",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-jpy"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-jpy",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-fjd",
@@ -1858,7 +2266,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "FIJICLEAR / Vodafone M-PAiSA",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-fjd"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-fjd",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-pgk",
@@ -1876,7 +2288,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "KinaFast / Bank of South Pacific Inward",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-pgk"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-pgk",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-wst",
@@ -1894,7 +2310,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "National Payment System / Digicel MyCash",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-wst"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-wst",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-top",
@@ -1912,7 +2332,11 @@
       "fixedWireFeeSource": 30,
       "localRail": "Tonga National Payment System",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-top"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-top",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     },
     {
       "slug": "aud-to-zar",
@@ -1930,7 +2354,12 @@
       "fixedWireFeeSource": 30,
       "localRail": "PayShap / SARB Electronic Transfer",
       "defaultAmount": 1500,
-      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-zar"
+      "calculatorUrl": "https://feeflowcalculator.com/corridor/aud-to-zar",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "illustrative_benchmark",
+      "verificationMethod": "modeled_fx_benchmark",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

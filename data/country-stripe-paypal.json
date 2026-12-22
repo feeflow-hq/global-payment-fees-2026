@@ -2,7 +2,7 @@
   "dataset": "country-stripe-paypal",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 43,
   "excludedNonDirectStripeCount": 7,
   "excludedNonDirectStripeCountries": [
@@ -67,7 +67,11 @@
       "paypalFixedFeeLocal": 0.49,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/us"
+      "calculatorUrl": "https://feeflowcalculator.com/us",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "uk",
@@ -86,7 +90,11 @@
       "paypalFixedFeeLocal": 0.3,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.035,
-      "calculatorUrl": "https://feeflowcalculator.com/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/uk",
+      "officialSourceUrl": "https://stripe.com/en-gb/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ca",
@@ -99,13 +107,17 @@
       "notes": "",
       "stripeDomesticRate": 0.029,
       "stripeFixedFeeLocal": 0.3,
-      "stripeIntlSurcharge": 0.01,
+      "stripeIntlSurcharge": 0.008,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.029,
       "paypalFixedFeeLocal": 0.3,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/ca",
+      "officialSourceUrl": "https://stripe.com/en-ca/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "au",
@@ -116,15 +128,19 @@
       "currencySymbol": "A$",
       "stripeOfficialStatus": "direct_supported",
       "notes": "",
-      "stripeDomesticRate": 0.0175,
+      "stripeDomesticRate": 0.0165,
       "stripeFixedFeeLocal": 0.3,
-      "stripeIntlSurcharge": 0.0175,
+      "stripeIntlSurcharge": 0.0185,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.026,
       "paypalFixedFeeLocal": 0.3,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/au"
+      "calculatorUrl": "https://feeflowcalculator.com/au",
+      "officialSourceUrl": "https://stripe.com/en-au/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "de",
@@ -143,7 +159,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/de"
+      "calculatorUrl": "https://feeflowcalculator.com/de",
+      "officialSourceUrl": "https://stripe.com/en-de/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "fr",
@@ -162,7 +182,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/fr"
+      "calculatorUrl": "https://feeflowcalculator.com/fr",
+      "officialSourceUrl": "https://stripe.com/en-fr/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "nl",
@@ -181,7 +205,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/nl"
+      "calculatorUrl": "https://feeflowcalculator.com/nl",
+      "officialSourceUrl": "https://stripe.com/en-nl/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ie",
@@ -200,7 +228,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/ie",
+      "officialSourceUrl": "https://stripe.com/en-ie/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sg",
@@ -213,13 +245,17 @@
       "notes": "",
       "stripeDomesticRate": 0.034,
       "stripeFixedFeeLocal": 0.5,
-      "stripeIntlSurcharge": 0.015,
+      "stripeIntlSurcharge": 0.005,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.039,
       "paypalFixedFeeLocal": 0.5,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/sg",
+      "officialSourceUrl": "https://stripe.com/en-sg/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ae",
@@ -238,7 +274,11 @@
       "paypalFixedFeeLocal": 1.1,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/ae",
+      "officialSourceUrl": "https://stripe.com/en-ae/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "jp",
@@ -257,7 +297,11 @@
       "paypalFixedFeeLocal": 40,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/jp"
+      "calculatorUrl": "https://feeflowcalculator.com/jp",
+      "officialSourceUrl": "https://stripe.com/en-jp/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ch",
@@ -268,15 +312,19 @@
       "currencySymbol": "CHF ",
       "stripeOfficialStatus": "direct_supported",
       "notes": "",
-      "stripeDomesticRate": 0.015,
+      "stripeDomesticRate": 0.029,
       "stripeFixedFeeLocal": 0.3,
-      "stripeIntlSurcharge": 0.014,
+      "stripeIntlSurcharge": 0.0035,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.034,
       "paypalFixedFeeLocal": 0.55,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ch"
+      "calculatorUrl": "https://feeflowcalculator.com/ch",
+      "officialSourceUrl": "https://stripe.com/en-ch/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "in",
@@ -288,14 +336,18 @@
       "stripeOfficialStatus": "invite_only",
       "notes": "Invite-only Stripe India merchant onboarding; 18% GST applies to domestic processing fees.",
       "stripeDomesticRate": 0.02,
-      "stripeFixedFeeLocal": 3,
+      "stripeFixedFeeLocal": 0,
       "stripeIntlSurcharge": 0.01,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.044,
       "paypalFixedFeeLocal": 3,
       "paypalIntlSurcharge": 0.005,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/in"
+      "calculatorUrl": "https://feeflowcalculator.com/in",
+      "officialSourceUrl": "https://stripe.com/en-in/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mx",
@@ -308,13 +360,17 @@
       "notes": "",
       "stripeDomesticRate": 0.036,
       "stripeFixedFeeLocal": 3,
-      "stripeIntlSurcharge": 0.015,
+      "stripeIntlSurcharge": 0.005,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.0395,
       "paypalFixedFeeLocal": 4,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/mx",
+      "officialSourceUrl": "https://stripe.com/en-mx/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "br",
@@ -333,7 +389,11 @@
       "paypalFixedFeeLocal": 0.6,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/br"
+      "calculatorUrl": "https://feeflowcalculator.com/br",
+      "officialSourceUrl": "https://stripe.com/en-br/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "nz",
@@ -344,15 +404,19 @@
       "currencySymbol": "NZ$",
       "stripeOfficialStatus": "direct_supported",
       "notes": "",
-      "stripeDomesticRate": 0.029,
+      "stripeDomesticRate": 0.0265,
       "stripeFixedFeeLocal": 0.3,
-      "stripeIntlSurcharge": 0.015,
+      "stripeIntlSurcharge": 0.0085,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.034,
       "paypalFixedFeeLocal": 0.45,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/nz",
+      "officialSourceUrl": "https://stripe.com/en-nz/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "hk",
@@ -371,7 +435,11 @@
       "paypalFixedFeeLocal": 2.35,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/hk"
+      "calculatorUrl": "https://feeflowcalculator.com/hk",
+      "officialSourceUrl": "https://stripe.com/en-hk/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "se",
@@ -390,7 +458,11 @@
       "paypalFixedFeeLocal": 3.25,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/se"
+      "calculatorUrl": "https://feeflowcalculator.com/se",
+      "officialSourceUrl": "https://stripe.com/en-se/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "no",
@@ -403,13 +475,17 @@
       "notes": "",
       "stripeDomesticRate": 0.024,
       "stripeFixedFeeLocal": 2,
-      "stripeIntlSurcharge": 0.015,
+      "stripeIntlSurcharge": 0.0085,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.029,
       "paypalFixedFeeLocal": 2.8,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/no"
+      "calculatorUrl": "https://feeflowcalculator.com/no",
+      "officialSourceUrl": "https://stripe.com/en-no/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "dk",
@@ -428,7 +504,11 @@
       "paypalFixedFeeLocal": 2.6,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/dk"
+      "calculatorUrl": "https://feeflowcalculator.com/dk",
+      "officialSourceUrl": "https://stripe.com/en-dk/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "pl",
@@ -439,7 +519,7 @@
       "currencySymbol": "zł ",
       "stripeOfficialStatus": "direct_supported",
       "notes": "",
-      "stripeDomesticRate": 0.014,
+      "stripeDomesticRate": 0.015,
       "stripeFixedFeeLocal": 1,
       "stripeIntlSurcharge": 0.0175,
       "stripeFxSpread": 0.02,
@@ -447,7 +527,11 @@
       "paypalFixedFeeLocal": 1.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/pl"
+      "calculatorUrl": "https://feeflowcalculator.com/pl",
+      "officialSourceUrl": "https://stripe.com/en-pl/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "my",
@@ -460,13 +544,17 @@
       "notes": "",
       "stripeDomesticRate": 0.03,
       "stripeFixedFeeLocal": 1,
-      "stripeIntlSurcharge": 0.015,
+      "stripeIntlSurcharge": 0.01,
       "stripeFxSpread": 0.02,
       "paypalDomesticRate": 0.039,
       "paypalFixedFeeLocal": 2,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/my"
+      "calculatorUrl": "https://feeflowcalculator.com/my",
+      "officialSourceUrl": "https://stripe.com/en-my/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "es",
@@ -485,7 +573,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/es"
+      "calculatorUrl": "https://feeflowcalculator.com/es",
+      "officialSourceUrl": "https://stripe.com/en-es/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "it",
@@ -504,7 +596,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/it"
+      "calculatorUrl": "https://feeflowcalculator.com/it",
+      "officialSourceUrl": "https://stripe.com/en-it/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "pt",
@@ -523,7 +619,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/pt"
+      "calculatorUrl": "https://feeflowcalculator.com/pt",
+      "officialSourceUrl": "https://stripe.com/en-pt/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "be",
@@ -542,7 +642,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/be"
+      "calculatorUrl": "https://feeflowcalculator.com/be",
+      "officialSourceUrl": "https://stripe.com/en-be/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "at",
@@ -561,7 +665,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/at"
+      "calculatorUrl": "https://feeflowcalculator.com/at",
+      "officialSourceUrl": "https://stripe.com/en-at/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "fi",
@@ -580,7 +688,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/fi"
+      "calculatorUrl": "https://feeflowcalculator.com/fi",
+      "officialSourceUrl": "https://stripe.com/en-fi/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "gr",
@@ -599,7 +711,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/gr"
+      "calculatorUrl": "https://feeflowcalculator.com/gr",
+      "officialSourceUrl": "https://stripe.com/en-gr/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "cz",
@@ -618,7 +734,11 @@
       "paypalFixedFeeLocal": 10,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/cz"
+      "calculatorUrl": "https://feeflowcalculator.com/cz",
+      "officialSourceUrl": "https://stripe.com/en-cz/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ro",
@@ -637,7 +757,11 @@
       "paypalFixedFeeLocal": 1.9,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ro"
+      "calculatorUrl": "https://feeflowcalculator.com/ro",
+      "officialSourceUrl": "https://stripe.com/en-ro/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "hu",
@@ -656,7 +780,11 @@
       "paypalFixedFeeLocal": 110,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/hu"
+      "calculatorUrl": "https://feeflowcalculator.com/hu",
+      "officialSourceUrl": "https://stripe.com/en-hu/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "bg",
@@ -675,7 +803,11 @@
       "paypalFixedFeeLocal": 0.7,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/bg"
+      "calculatorUrl": "https://feeflowcalculator.com/bg",
+      "officialSourceUrl": "https://stripe.com/en-bg/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "hr",
@@ -694,7 +826,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/hr"
+      "calculatorUrl": "https://feeflowcalculator.com/hr",
+      "officialSourceUrl": "https://stripe.com/en-hr/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "lu",
@@ -713,7 +849,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/lu"
+      "calculatorUrl": "https://feeflowcalculator.com/lu",
+      "officialSourceUrl": "https://stripe.com/en-lu/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "ee",
@@ -732,7 +872,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/ee"
+      "calculatorUrl": "https://feeflowcalculator.com/ee",
+      "officialSourceUrl": "https://stripe.com/en-ee/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "lv",
@@ -751,7 +895,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/lv"
+      "calculatorUrl": "https://feeflowcalculator.com/lv",
+      "officialSourceUrl": "https://stripe.com/en-lv/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "lt",
@@ -770,7 +918,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/lt"
+      "calculatorUrl": "https://feeflowcalculator.com/lt",
+      "officialSourceUrl": "https://stripe.com/en-lt/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "sk",
@@ -789,7 +941,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/sk"
+      "calculatorUrl": "https://feeflowcalculator.com/sk",
+      "officialSourceUrl": "https://stripe.com/en-sk/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "si",
@@ -808,7 +964,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/si"
+      "calculatorUrl": "https://feeflowcalculator.com/si",
+      "officialSourceUrl": "https://stripe.com/en-si/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "cy",
@@ -827,7 +987,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/cy"
+      "calculatorUrl": "https://feeflowcalculator.com/cy",
+      "officialSourceUrl": "https://stripe.com/en-cy/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "mt",
@@ -846,7 +1010,11 @@
       "paypalFixedFeeLocal": 0.35,
       "paypalIntlSurcharge": 0.0199,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/mt"
+      "calculatorUrl": "https://feeflowcalculator.com/mt",
+      "officialSourceUrl": "https://stripe.com/en-mt/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "countryId": "th",
@@ -865,7 +1033,12 @@
       "paypalFixedFeeLocal": 11,
       "paypalIntlSurcharge": 0.015,
       "paypalFxSpread": 0.04,
-      "calculatorUrl": "https://feeflowcalculator.com/th"
+      "calculatorUrl": "https://feeflowcalculator.com/th",
+      "officialSourceUrl": "https://stripe.com/en-th/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

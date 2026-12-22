@@ -1,28 +1,28 @@
-provider,countryId,iso2,countryName,currency,standardRatePct,fixedFeeLocal,altTierRatePct,calculatorUrl
-Klarna,us,US,United States,USD,0.0599,0.3,0.0329,https://feeflowcalculator.com/klarna/us
-Klarna,uk,GB,United Kingdom,GBP,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/uk
-Klarna,de,DE,Germany,EUR,0.045,0.2,0.0275,https://feeflowcalculator.com/klarna/de
-Klarna,fr,FR,France,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/fr
-Klarna,it,IT,Italy,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/it
-Klarna,es,ES,Spain,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/es
-Klarna,se,SE,Sweden,SEK,0.035,3.5,0.025,https://feeflowcalculator.com/klarna/se
-Klarna,nl,NL,Netherlands,EUR,0.045,0.2,0.0275,https://feeflowcalculator.com/klarna/nl
-Klarna,au,AU,Australia,AUD,0.0499,0.3,0.0329,https://feeflowcalculator.com/klarna/au
-Afterpay,us,US,United States,USD,0.06,0.3,0.06,https://feeflowcalculator.com/afterpay/us
-Clearpay (Afterpay),uk,GB,United Kingdom,GBP,0.05,0.3,0.05,https://feeflowcalculator.com/afterpay/uk
-Afterpay Canada,ca,CA,Canada,CAD,0.06,0.3,0.06,https://feeflowcalculator.com/afterpay/ca
-Afterpay Australia,au,AU,Australia,AUD,0.0418,0.3,0.0418,https://feeflowcalculator.com/afterpay/au
-Afterpay New Zealand,nz,NZ,New Zealand,NZD,0.0495,0.3,0.0495,https://feeflowcalculator.com/afterpay/nz
-Affirm,us,US,United States,USD,0.0599,0.3,0.08,https://feeflowcalculator.com/affirm/us
-Affirm,ca,CA,Canada,CAD,0.0599,0.3,0.08,https://feeflowcalculator.com/affirm/ca
-Sezzle,us,US,United States,USD,0.06,0.3,0.06,https://feeflowcalculator.com/sezzle/us
-Sezzle,ca,CA,Canada,CAD,0.06,0.3,0.06,https://feeflowcalculator.com/sezzle/ca
-Zip Pay,us,US,United States,USD,0.059,0.3,0.059,https://feeflowcalculator.com/zip/us
-Zip Pay,au,AU,Australia,AUD,0.04,0.3,0.04,https://feeflowcalculator.com/zip/au
-Zip Pay,nz,NZ,New Zealand,NZD,0.0495,0.3,0.0495,https://feeflowcalculator.com/zip/nz
-Tabby,ae,AE,United Arab Emirates,AED,0.0499,1,0.0499,https://feeflowcalculator.com/tabby/ae
-Tabby,sa,SA,Saudi Arabia,SAR,0.0549,1.5,0.0549,https://feeflowcalculator.com/tabby/sa
-Tabby,kw,KW,Kuwait,KWD,0.0499,0.1,0.0499,https://feeflowcalculator.com/tabby/kw
-Tamara,sa,SA,Saudi Arabia,SAR,0.05,1.5,0.05,https://feeflowcalculator.com/tamara/sa
-Tamara,ae,AE,United Arab Emirates,AED,0.055,1,0.055,https://feeflowcalculator.com/tamara/ae
-Tamara,kw,KW,Kuwait,KWD,0.05,0.15,0.05,https://feeflowcalculator.com/tamara/kw
+provider,countryId,iso2,countryName,currency,standardRatePct,fixedFeeLocal,altTierRatePct,calculatorUrl,officialSourceUrl,rateType,verificationMethod,lastVerified
+Klarna,us,US,United States,USD,0.0599,0.3,0.0329,https://feeflowcalculator.com/klarna/us,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,uk,GB,United Kingdom,GBP,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/uk,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,de,DE,Germany,EUR,0.045,0.2,0.0275,https://feeflowcalculator.com/klarna/de,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,fr,FR,France,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/fr,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,it,IT,Italy,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/it,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,es,ES,Spain,EUR,0.0499,0.2,0.0299,https://feeflowcalculator.com/klarna/es,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,se,SE,Sweden,SEK,0.035,3.5,0.025,https://feeflowcalculator.com/klarna/se,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,nl,NL,Netherlands,EUR,0.045,0.2,0.0275,https://feeflowcalculator.com/klarna/nl,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Klarna,au,AU,Australia,AUD,0.0499,0.3,0.0329,https://feeflowcalculator.com/klarna/au,https://www.klarna.com/us/business/pricing/,published_schedule,official_pricing_page,2026-12-22
+Afterpay,us,US,United States,USD,0.06,0.3,0.06,https://feeflowcalculator.com/afterpay/us,https://www.afterpay.com/en-US/for-retailers,published_schedule,official_pricing_page,2026-12-22
+Clearpay (Afterpay),uk,GB,United Kingdom,GBP,0.05,0.3,0.05,https://feeflowcalculator.com/afterpay/uk,https://www.afterpay.com/en-US/for-retailers,published_schedule,official_pricing_page,2026-12-22
+Afterpay Canada,ca,CA,Canada,CAD,0.06,0.3,0.06,https://feeflowcalculator.com/afterpay/ca,https://www.afterpay.com/en-US/for-retailers,published_schedule,official_pricing_page,2026-12-22
+Afterpay Australia,au,AU,Australia,AUD,0.0418,0.3,0.0418,https://feeflowcalculator.com/afterpay/au,https://www.afterpay.com/en-US/for-retailers,published_schedule,official_pricing_page,2026-12-22
+Afterpay New Zealand,nz,NZ,New Zealand,NZD,0.0495,0.3,0.0495,https://feeflowcalculator.com/afterpay/nz,https://www.afterpay.com/en-US/for-retailers,published_schedule,official_pricing_page,2026-12-22
+Affirm,us,US,United States,USD,0.0599,0.3,0.08,https://feeflowcalculator.com/affirm/us,https://www.affirm.com/business,published_schedule,official_pricing_page,2026-12-22
+Affirm,ca,CA,Canada,CAD,0.0599,0.3,0.08,https://feeflowcalculator.com/affirm/ca,https://www.affirm.com/business,published_schedule,official_pricing_page,2026-12-22
+Sezzle,us,US,United States,USD,0.06,0.3,0.06,https://feeflowcalculator.com/sezzle/us,https://sezzle.com/merchants,published_schedule,official_pricing_page,2026-12-22
+Sezzle,ca,CA,Canada,CAD,0.06,0.3,0.06,https://feeflowcalculator.com/sezzle/ca,https://sezzle.com/merchants,published_schedule,official_pricing_page,2026-12-22
+Zip Pay,us,US,United States,USD,0.059,0.3,0.059,https://feeflowcalculator.com/zip/us,https://zip.co/us/business,published_schedule,official_pricing_page,2026-12-22
+Zip Pay,au,AU,Australia,AUD,0.04,0.3,0.04,https://feeflowcalculator.com/zip/au,https://zip.co/us/business,published_schedule,official_pricing_page,2026-12-22
+Zip Pay,nz,NZ,New Zealand,NZD,0.0495,0.3,0.0495,https://feeflowcalculator.com/zip/nz,https://zip.co/us/business,published_schedule,official_pricing_page,2026-12-22
+Tabby,ae,AE,United Arab Emirates,AED,0.0499,1,0.0499,https://feeflowcalculator.com/tabby/ae,https://tabby.ai/en-AE/business,published_schedule,official_pricing_page,2026-12-22
+Tabby,sa,SA,Saudi Arabia,SAR,0.0549,1.5,0.0549,https://feeflowcalculator.com/tabby/sa,https://tabby.ai/en-AE/business,published_schedule,official_pricing_page,2026-12-22
+Tabby,kw,KW,Kuwait,KWD,0.0499,0.1,0.0499,https://feeflowcalculator.com/tabby/kw,https://tabby.ai/en-AE/business,published_schedule,official_pricing_page,2026-12-22
+Tamara,sa,SA,Saudi Arabia,SAR,0.05,1.5,0.05,https://feeflowcalculator.com/tamara/sa,https://tamara.co/en/business,published_schedule,official_pricing_page,2026-12-22
+Tamara,ae,AE,United Arab Emirates,AED,0.055,1,0.055,https://feeflowcalculator.com/tamara/ae,https://tamara.co/en/business,published_schedule,official_pricing_page,2026-12-22
+Tamara,kw,KW,Kuwait,KWD,0.05,0.15,0.05,https://feeflowcalculator.com/tamara/kw,https://tamara.co/en/business,published_schedule,official_pricing_page,2026-12-22

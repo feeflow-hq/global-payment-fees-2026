@@ -1,54 +1,54 @@
-provider,scope,currency,primaryRatePct,fixedFeeLocal,fxOrAltPct,feeNote,calculatorUrl
-QuickBooks Payments,United States,USD,0.0299,0,0.01,$10.00 Max Cap,https://feeflowcalculator.com/quickbooks/us
-QuickBooks Payments,United Kingdom,GBP,0.0145,0.2,0.01,£4.00 Max Cap,https://feeflowcalculator.com/quickbooks/uk
-QuickBooks Payments,Canada,CAD,0.0299,0,0.01,Flat CA$ 1.00 Fee,https://feeflowcalculator.com/quickbooks/ca
-QuickBooks Payments,Australia,AUD,0.0175,0.3,0.01,A$ 3.50 Max Cap,https://feeflowcalculator.com/quickbooks/au
-QuickBooks Payments,New Zealand,NZD,0.027,0.3,0.01,NZ$ 4.00 Max Cap,https://feeflowcalculator.com/quickbooks/nz
-QuickBooks Payments,Ireland / Europe,EUR,0.014,0.2,0.01,€5.00 Max Cap,https://feeflowcalculator.com/quickbooks/ie
-QuickBooks Payments,Singapore,SGD,0.029,0.3,0.01,Low-Rate Transfer,https://feeflowcalculator.com/quickbooks/sg
-QuickBooks Payments,South Africa,ZAR,0.029,2,0.01,Low-Fee Bank Debit,https://feeflowcalculator.com/quickbooks/za
-QuickBooks Payments,India,INR,0.02,0,0.01,Zero-MDR & Flat Rail,https://feeflowcalculator.com/quickbooks/in
-QuickBooks Payments,Mexico,MXN,0.029,2.5,0.01,Flat MX$ 8.00 Fee,https://feeflowcalculator.com/quickbooks/mx
-QuickBooks Payments,Brazil,BRL,0.0299,0.39,0.01,0.99% Flat Instant Rail,https://feeflowcalculator.com/quickbooks/br
-QuickBooks Payments,United Arab Emirates,AED,0.025,1,0.01,Direct Invoicing,https://feeflowcalculator.com/quickbooks/ae
-Xero Payments,New Zealand,NZD,0.027,0.3,0,NZ$ 4.00 Max Cap,https://feeflowcalculator.com/xero/nz
-Xero Payments,Australia,AUD,0.0175,0.3,0,A$ 4.00 Max Cap,https://feeflowcalculator.com/xero/au
-Xero Payments,United Kingdom,GBP,0.015,0.2,0,£4.00 Max Cap,https://feeflowcalculator.com/xero/uk
-Xero Payments,United States,USD,0.029,0.3,0,$5.00 Max Cap,https://feeflowcalculator.com/xero/us
-Xero Payments,Canada,CAD,0.029,0.3,0,CA$ 5.00 Max Cap,https://feeflowcalculator.com/xero/ca
-Xero Payments,Singapore,SGD,0.029,0.3,0,Instant Bank Rail,https://feeflowcalculator.com/xero/sg
-Xero Payments,South Africa,ZAR,0.029,2,0,Direct EFT Rail,https://feeflowcalculator.com/xero/za
-Xero Payments,Ireland / Europe,EUR,0.014,0.2,0,€5.00 Max Cap,https://feeflowcalculator.com/xero/ie
-FreshBooks Payments,Canada (Global HQ),CAD,0.029,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/ca
-FreshBooks Payments,United States,USD,0.029,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/us
-FreshBooks Payments,United Kingdom,GBP,0.014,0.2,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/uk
-FreshBooks Payments,Australia,AUD,0.0175,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/au
-FreshBooks Payments,New Zealand,NZD,0.027,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/nz
-FreshBooks Payments,Ireland / Europe,EUR,0.014,0.2,0.01,1.00% + €0.20,https://feeflowcalculator.com/freshbooks/ie
-Wave Payments,United States,USD,0.029,0.6,0.01,1.00% ($1.00 Minimum),https://feeflowcalculator.com/wave/us
-Wave Payments,Canada (Global HQ),CAD,0.029,0.6,0.01,1.00% (CA$ 1.00 Minimum),https://feeflowcalculator.com/wave/ca
-Wise Business,USD->EUR,USD,0.0041,0.54,0.032,Mid-market rate (Under 2 hours (SEPA Instant)),https://feeflowcalculator.com/wise-business
-Wise Business,USD->GBP,USD,0.0043,0.57,0.035,Mid-market rate (Within seconds (Faster Payments)),https://feeflowcalculator.com/wise-business
-Wise Business,USD->INR,USD,0.0055,1.1,0.038,Mid-market rate (Instant via UPI / IMPS),https://feeflowcalculator.com/wise-business
-Wise Business,USD->CAD,USD,0.0044,0.6,0.03,Mid-market rate (Same day (EFT Direct)),https://feeflowcalculator.com/wise-business
-Wise Business,USD->AUD,USD,0.0042,0.58,0.032,Mid-market rate (Instant via NPP / Osko),https://feeflowcalculator.com/wise-business
-Wise Business,USD->PHP,USD,0.0059,1.25,0.042,Mid-market rate (Instant to GCash / Maya / BDO),https://feeflowcalculator.com/wise-business
-Wise Business,GBP->USD,GBP,0.0039,0.45,0.034,Mid-market rate (Same day (ACH FedNow)),https://feeflowcalculator.com/wise-business
-Wise Business,EUR->USD,EUR,0.0038,0.48,0.033,Mid-market rate (Same day (ACH Clearing)),https://feeflowcalculator.com/wise-business
-Revolut Business,Basic Plan ($0/mo),USD,0.006,0,0.006,Free FX allowance: $1000; intl wire after free tier: $5,https://feeflowcalculator.com/revolut-business
-Revolut Business,Grow Plan ($30/mo),USD,0.004,30,0.004,Free FX allowance: $10000; intl wire after free tier: $4,https://feeflowcalculator.com/revolut-business
-Revolut Business,Scale Plan ($119/mo),USD,0.004,119,0.004,Free FX allowance: $50000; intl wire after free tier: $3,https://feeflowcalculator.com/revolut-business
-Revolut Business,Enterprise ($499/mo),USD,0.002,499,0.002,Free FX allowance: $250000; intl wire after free tier: $2,https://feeflowcalculator.com/revolut-business
-Airwallex Treasury,United States,USD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Airwallex Treasury,United Kingdom,GBP,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Airwallex Treasury,Eurozone,EUR,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Airwallex Treasury,Australia,AUD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Airwallex Treasury,Singapore,SGD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Airwallex Treasury,Hong Kong,HKD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex
-Payoneer,United States (Request a Payment (Credit Card Invoice)),USD,0.03,0,0.02,"3.00% flat fee charged to your client when paying via Visa, Mastercard, or Amex.",https://feeflowcalculator.com/payoneer
-Payoneer,United Kingdom (Withdrawal to UK Bank Account (GBP)),GBP,0.02,1.5,0.02,Up to 2.0% FX markup when converting USD balances to GBP bank accounts.,https://feeflowcalculator.com/payoneer
-Payoneer,Eurozone (Withdrawal to European Bank (EUR)),EUR,0.02,1.5,0.02,2.0% FX conversion spread.,https://feeflowcalculator.com/payoneer
-Payoneer,India (Client Credit Card Invoice),INR,0.03,0,0.02,3.00% card payment fee.,https://feeflowcalculator.com/payoneer
-Payoneer,Philippines (Withdrawal to BDO / BPI / UnionBank),PHP,0.02,0,0.02,Up to 2.0% currency exchange rate markup.,https://feeflowcalculator.com/payoneer
-Payoneer,Canada (Withdrawal to Canadian Bank (CAD)),CAD,0.02,1.5,0.02,Up to 2.0% FX spread on USD to CAD conversions.,https://feeflowcalculator.com/payoneer
-Payoneer,Australia (Withdrawal to Australian Bank (AUD)),AUD,0.02,1.5,0.02,Up to 2.0% FX spread on USD to AUD transfers.,https://feeflowcalculator.com/payoneer
+provider,scope,currency,primaryRatePct,fixedFeeLocal,fxOrAltPct,feeNote,calculatorUrl,officialSourceUrl,rateType,verificationMethod,lastVerified
+QuickBooks Payments,United States,USD,0.0299,0,0.01,$10.00 Max Cap,https://feeflowcalculator.com/quickbooks/us,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,United Kingdom,GBP,0.0145,0.2,0.01,£4.00 Max Cap,https://feeflowcalculator.com/quickbooks/uk,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Canada,CAD,0.0299,0,0.01,Flat CA$ 1.00 Fee,https://feeflowcalculator.com/quickbooks/ca,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Australia,AUD,0.0175,0.3,0.01,A$ 3.50 Max Cap,https://feeflowcalculator.com/quickbooks/au,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,New Zealand,NZD,0.027,0.3,0.01,NZ$ 4.00 Max Cap,https://feeflowcalculator.com/quickbooks/nz,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Ireland / Europe,EUR,0.014,0.2,0.01,€5.00 Max Cap,https://feeflowcalculator.com/quickbooks/ie,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Singapore,SGD,0.029,0.3,0.01,Low-Rate Transfer,https://feeflowcalculator.com/quickbooks/sg,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,South Africa,ZAR,0.029,2,0.01,Low-Fee Bank Debit,https://feeflowcalculator.com/quickbooks/za,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,India,INR,0.02,0,0.01,Zero-MDR & Flat Rail,https://feeflowcalculator.com/quickbooks/in,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Mexico,MXN,0.029,2.5,0.01,Flat MX$ 8.00 Fee,https://feeflowcalculator.com/quickbooks/mx,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,Brazil,BRL,0.0299,0.39,0.01,0.99% Flat Instant Rail,https://feeflowcalculator.com/quickbooks/br,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+QuickBooks Payments,United Arab Emirates,AED,0.025,1,0.01,Direct Invoicing,https://feeflowcalculator.com/quickbooks/ae,https://quickbooks.intuit.com/payments/payment-rates/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,New Zealand,NZD,0.027,0.3,0,NZ$ 4.00 Max Cap,https://feeflowcalculator.com/xero/nz,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,Australia,AUD,0.0175,0.3,0,A$ 4.00 Max Cap,https://feeflowcalculator.com/xero/au,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,United Kingdom,GBP,0.015,0.2,0,£4.00 Max Cap,https://feeflowcalculator.com/xero/uk,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,United States,USD,0.029,0.3,0,$5.00 Max Cap,https://feeflowcalculator.com/xero/us,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,Canada,CAD,0.029,0.3,0,CA$ 5.00 Max Cap,https://feeflowcalculator.com/xero/ca,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,Singapore,SGD,0.029,0.3,0,Instant Bank Rail,https://feeflowcalculator.com/xero/sg,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,South Africa,ZAR,0.029,2,0,Direct EFT Rail,https://feeflowcalculator.com/xero/za,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+Xero Payments,Ireland / Europe,EUR,0.014,0.2,0,€5.00 Max Cap,https://feeflowcalculator.com/xero/ie,https://www.xero.com/us/pricing-plans/,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,Canada (Global HQ),CAD,0.029,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/ca,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,United States,USD,0.029,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/us,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,United Kingdom,GBP,0.014,0.2,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/uk,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,Australia,AUD,0.0175,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/au,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,New Zealand,NZD,0.027,0.3,0.01,1.00% Uncapped,https://feeflowcalculator.com/freshbooks/nz,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+FreshBooks Payments,Ireland / Europe,EUR,0.014,0.2,0.01,1.00% + €0.20,https://feeflowcalculator.com/freshbooks/ie,https://www.freshbooks.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Wave Payments,United States,USD,0.029,0.6,0.01,1.00% ($1.00 Minimum),https://feeflowcalculator.com/wave/us,https://www.waveapps.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Wave Payments,Canada (Global HQ),CAD,0.029,0.6,0.01,1.00% (CA$ 1.00 Minimum),https://feeflowcalculator.com/wave/ca,https://www.waveapps.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->EUR,USD,0.0041,0.54,0.032,Mid-market rate (Under 2 hours (SEPA Instant)),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->GBP,USD,0.0043,0.57,0.035,Mid-market rate (Within seconds (Faster Payments)),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->INR,USD,0.0055,1.1,0.038,Mid-market rate (Instant via UPI / IMPS),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->CAD,USD,0.0044,0.6,0.03,Mid-market rate (Same day (EFT Direct)),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->AUD,USD,0.0042,0.58,0.032,Mid-market rate (Instant via NPP / Osko),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,USD->PHP,USD,0.0059,1.25,0.042,Mid-market rate (Instant to GCash / Maya / BDO),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,GBP->USD,GBP,0.0039,0.45,0.034,Mid-market rate (Same day (ACH FedNow)),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Wise Business,EUR->USD,EUR,0.0038,0.48,0.033,Mid-market rate (Same day (ACH Clearing)),https://feeflowcalculator.com/wise-business,https://wise.com/us/pricing/business,published_schedule,official_pricing_page,2026-12-22
+Revolut Business,Basic Plan ($0/mo),USD,0.006,0,0.006,Free FX allowance: $1000; intl wire after free tier: $5,https://feeflowcalculator.com/revolut-business,https://www.revolut.com/business/business-account-plans/,published_schedule,official_pricing_page,2026-12-22
+Revolut Business,Grow Plan ($30/mo),USD,0.004,30,0.004,Free FX allowance: $10000; intl wire after free tier: $4,https://feeflowcalculator.com/revolut-business,https://www.revolut.com/business/business-account-plans/,published_schedule,official_pricing_page,2026-12-22
+Revolut Business,Scale Plan ($119/mo),USD,0.004,119,0.004,Free FX allowance: $50000; intl wire after free tier: $3,https://feeflowcalculator.com/revolut-business,https://www.revolut.com/business/business-account-plans/,published_schedule,official_pricing_page,2026-12-22
+Revolut Business,Enterprise ($499/mo),USD,0.002,499,0.002,Free FX allowance: $250000; intl wire after free tier: $2,https://feeflowcalculator.com/revolut-business,https://www.revolut.com/business/business-account-plans/,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,United States,USD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,United Kingdom,GBP,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,Eurozone,EUR,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,Australia,AUD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,Singapore,SGD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Airwallex Treasury,Hong Kong,HKD,0.004,0,0.004,Interbank FX + local payouts,https://feeflowcalculator.com/airwallex,https://www.airwallex.com/us/pricing,published_schedule,official_pricing_page,2026-12-22
+Payoneer,United States (Request a Payment (Credit Card Invoice)),USD,0.03,0,0.02,"3.00% flat fee charged to your client when paying via Visa, Mastercard, or Amex.",https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,United Kingdom (Withdrawal to UK Bank Account (GBP)),GBP,0.02,1.5,0.02,Up to 2.0% FX markup when converting USD balances to GBP bank accounts.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,Eurozone (Withdrawal to European Bank (EUR)),EUR,0.02,1.5,0.02,2.0% FX conversion spread.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,India (Client Credit Card Invoice),INR,0.03,0,0.02,3.00% card payment fee.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,Philippines (Withdrawal to BDO / BPI / UnionBank),PHP,0.02,0,0.02,Up to 2.0% currency exchange rate markup.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,Canada (Withdrawal to Canadian Bank (CAD)),CAD,0.02,1.5,0.02,Up to 2.0% FX spread on USD to CAD conversions.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22
+Payoneer,Australia (Withdrawal to Australian Bank (AUD)),AUD,0.02,1.5,0.02,Up to 2.0% FX spread on USD to AUD transfers.,https://feeflowcalculator.com/payoneer,https://www.payoneer.com/about/fees/,published_schedule,official_pricing_page,2026-12-22

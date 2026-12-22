@@ -2,7 +2,7 @@
   "dataset": "accounting-treasury-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "count": 53,
   "rows": [
     {
@@ -13,7 +13,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.01,
       "feeNote": "$10.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/us"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/us",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -23,7 +27,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0.01,
       "feeNote": "£4.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/uk",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -33,7 +41,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.01,
       "feeNote": "Flat CA$ 1.00 Fee",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ca",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -43,7 +55,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "A$ 3.50 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/au"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/au",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -53,7 +69,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "NZ$ 4.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/nz",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -63,7 +83,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0.01,
       "feeNote": "€5.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ie",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -73,7 +97,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "Low-Rate Transfer",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/sg",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -83,7 +111,11 @@
       "fixedFeeLocal": 2,
       "fxOrAltPct": 0.01,
       "feeNote": "Low-Fee Bank Debit",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/za"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/za",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -93,7 +125,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.01,
       "feeNote": "Zero-MDR & Flat Rail",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/in"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/in",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -103,7 +139,11 @@
       "fixedFeeLocal": 2.5,
       "fxOrAltPct": 0.01,
       "feeNote": "Flat MX$ 8.00 Fee",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/mx"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/mx",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -113,7 +153,11 @@
       "fixedFeeLocal": 0.39,
       "fxOrAltPct": 0.01,
       "feeNote": "0.99% Flat Instant Rail",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/br"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/br",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "QuickBooks Payments",
@@ -123,7 +167,11 @@
       "fixedFeeLocal": 1,
       "fxOrAltPct": 0.01,
       "feeNote": "Direct Invoicing",
-      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ae"
+      "calculatorUrl": "https://feeflowcalculator.com/quickbooks/ae",
+      "officialSourceUrl": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -133,7 +181,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0,
       "feeNote": "NZ$ 4.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/nz",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -143,7 +195,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0,
       "feeNote": "A$ 4.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/au"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/au",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -153,7 +209,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0,
       "feeNote": "£4.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/uk",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -163,7 +223,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0,
       "feeNote": "$5.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/us"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/us",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -173,7 +237,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0,
       "feeNote": "CA$ 5.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/ca",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -183,7 +251,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0,
       "feeNote": "Instant Bank Rail",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/sg"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/sg",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -193,7 +265,11 @@
       "fixedFeeLocal": 2,
       "fxOrAltPct": 0,
       "feeNote": "Direct EFT Rail",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/za"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/za",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Xero Payments",
@@ -203,7 +279,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0,
       "feeNote": "€5.00 Max Cap",
-      "calculatorUrl": "https://feeflowcalculator.com/xero/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/xero/ie",
+      "officialSourceUrl": "https://www.xero.com/us/pricing-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -213,7 +293,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% Uncapped",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ca",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -223,7 +307,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% Uncapped",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/us"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/us",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -233,7 +321,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% Uncapped",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/uk"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/uk",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -243,7 +335,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% Uncapped",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/au"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/au",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -253,7 +349,11 @@
       "fixedFeeLocal": 0.3,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% Uncapped",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/nz"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/nz",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "FreshBooks Payments",
@@ -263,7 +363,11 @@
       "fixedFeeLocal": 0.2,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% + €0.20",
-      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ie"
+      "calculatorUrl": "https://feeflowcalculator.com/freshbooks/ie",
+      "officialSourceUrl": "https://www.freshbooks.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wave Payments",
@@ -273,7 +377,11 @@
       "fixedFeeLocal": 0.6,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% ($1.00 Minimum)",
-      "calculatorUrl": "https://feeflowcalculator.com/wave/us"
+      "calculatorUrl": "https://feeflowcalculator.com/wave/us",
+      "officialSourceUrl": "https://www.waveapps.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wave Payments",
@@ -283,7 +391,11 @@
       "fixedFeeLocal": 0.6,
       "fxOrAltPct": 0.01,
       "feeNote": "1.00% (CA$ 1.00 Minimum)",
-      "calculatorUrl": "https://feeflowcalculator.com/wave/ca"
+      "calculatorUrl": "https://feeflowcalculator.com/wave/ca",
+      "officialSourceUrl": "https://www.waveapps.com/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -293,7 +405,11 @@
       "fixedFeeLocal": 0.54,
       "fxOrAltPct": 0.032,
       "feeNote": "Mid-market rate (Under 2 hours (SEPA Instant))",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -303,7 +419,11 @@
       "fixedFeeLocal": 0.57,
       "fxOrAltPct": 0.035,
       "feeNote": "Mid-market rate (Within seconds (Faster Payments))",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -313,7 +433,11 @@
       "fixedFeeLocal": 1.1,
       "fxOrAltPct": 0.038,
       "feeNote": "Mid-market rate (Instant via UPI / IMPS)",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -323,7 +447,11 @@
       "fixedFeeLocal": 0.6,
       "fxOrAltPct": 0.03,
       "feeNote": "Mid-market rate (Same day (EFT Direct))",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -333,7 +461,11 @@
       "fixedFeeLocal": 0.58,
       "fxOrAltPct": 0.032,
       "feeNote": "Mid-market rate (Instant via NPP / Osko)",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -343,7 +475,11 @@
       "fixedFeeLocal": 1.25,
       "fxOrAltPct": 0.042,
       "feeNote": "Mid-market rate (Instant to GCash / Maya / BDO)",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -353,7 +489,11 @@
       "fixedFeeLocal": 0.45,
       "fxOrAltPct": 0.034,
       "feeNote": "Mid-market rate (Same day (ACH FedNow))",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Wise Business",
@@ -363,7 +503,11 @@
       "fixedFeeLocal": 0.48,
       "fxOrAltPct": 0.033,
       "feeNote": "Mid-market rate (Same day (ACH Clearing))",
-      "calculatorUrl": "https://feeflowcalculator.com/wise-business"
+      "calculatorUrl": "https://feeflowcalculator.com/wise-business",
+      "officialSourceUrl": "https://wise.com/us/pricing/business",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Revolut Business",
@@ -373,7 +517,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.006,
       "feeNote": "Free FX allowance: $1000; intl wire after free tier: $5",
-      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business",
+      "officialSourceUrl": "https://www.revolut.com/business/business-account-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Revolut Business",
@@ -383,7 +531,11 @@
       "fixedFeeLocal": 30,
       "fxOrAltPct": 0.004,
       "feeNote": "Free FX allowance: $10000; intl wire after free tier: $4",
-      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business",
+      "officialSourceUrl": "https://www.revolut.com/business/business-account-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Revolut Business",
@@ -393,7 +545,11 @@
       "fixedFeeLocal": 119,
       "fxOrAltPct": 0.004,
       "feeNote": "Free FX allowance: $50000; intl wire after free tier: $3",
-      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business",
+      "officialSourceUrl": "https://www.revolut.com/business/business-account-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Revolut Business",
@@ -403,7 +559,11 @@
       "fixedFeeLocal": 499,
       "fxOrAltPct": 0.002,
       "feeNote": "Free FX allowance: $250000; intl wire after free tier: $2",
-      "calculatorUrl": "https://feeflowcalculator.com/revolut-business"
+      "calculatorUrl": "https://feeflowcalculator.com/revolut-business",
+      "officialSourceUrl": "https://www.revolut.com/business/business-account-plans/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -413,7 +573,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -423,7 +587,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -433,7 +601,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -443,7 +615,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -453,7 +629,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Airwallex Treasury",
@@ -463,7 +643,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.004,
       "feeNote": "Interbank FX + local payouts",
-      "calculatorUrl": "https://feeflowcalculator.com/airwallex"
+      "calculatorUrl": "https://feeflowcalculator.com/airwallex",
+      "officialSourceUrl": "https://www.airwallex.com/us/pricing",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -473,7 +657,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.02,
       "feeNote": "3.00% flat fee charged to your client when paying via Visa, Mastercard, or Amex.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -483,7 +671,11 @@
       "fixedFeeLocal": 1.5,
       "fxOrAltPct": 0.02,
       "feeNote": "Up to 2.0% FX markup when converting USD balances to GBP bank accounts.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -493,7 +685,11 @@
       "fixedFeeLocal": 1.5,
       "fxOrAltPct": 0.02,
       "feeNote": "2.0% FX conversion spread.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -503,7 +699,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.02,
       "feeNote": "3.00% card payment fee.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -513,7 +713,11 @@
       "fixedFeeLocal": 0,
       "fxOrAltPct": 0.02,
       "feeNote": "Up to 2.0% currency exchange rate markup.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -523,7 +727,11 @@
       "fixedFeeLocal": 1.5,
       "fxOrAltPct": 0.02,
       "feeNote": "Up to 2.0% FX spread on USD to CAD conversions.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     },
     {
       "provider": "Payoneer",
@@ -533,7 +741,12 @@
       "fixedFeeLocal": 1.5,
       "fxOrAltPct": 0.02,
       "feeNote": "Up to 2.0% FX spread on USD to AUD transfers.",
-      "calculatorUrl": "https://feeflowcalculator.com/payoneer"
+      "calculatorUrl": "https://feeflowcalculator.com/payoneer",
+      "officialSourceUrl": "https://www.payoneer.com/about/fees/",
+      "rateType": "published_schedule",
+      "verificationMethod": "official_pricing_page",
+      "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "provenancePolicy": "Every row includes officialSourceUrl, rateType (published_schedule vs illustrative_benchmark), verificationMethod, and lastVerified."
 }

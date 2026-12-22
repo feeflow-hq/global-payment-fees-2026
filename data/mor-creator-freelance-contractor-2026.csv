@@ -1,18 +1,18 @@
-segment,id,name,status,baseRatePct,fixedFeeUsd,addOnOrFxPct,buyerOrMonthlyFeeUsd,note,calculatorUrl
-MoR,lemon_squeezy,Lemon Squeezy,closed_to_new_sellers_nov_2026,0.05,0.5,0.015,2.5,Acquired by Stripe in 2024; closed to new sellers in Nov 2026.,https://feeflowcalculator.com/lemon-squeezy-fee-calculator
-MoR,paddle,Paddle,active,0.05,0.5,0,0,The Complete Merchant of Record & Billing Platform for B2B & B2C SaaS,https://feeflowcalculator.com/paddle-fee-calculator
-MoR,fastspring,FastSpring,active,0.089,0,0,5,"Enterprise Global MoR for Desktop Software, Gaming & Global SaaS",https://feeflowcalculator.com/fastspring-fee-calculator
-MoR,dodo_payments,Dodo Payments,active,0.04,0.4,0.01,1,Dec 2026 verified schedule: 4.0% + $0.40 base.,https://feeflowcalculator.com/tools/saas-mor-calculator
-MoR,polar,Polar.sh,active,0.05,0.5,0.015,0,"Tiered plans: Starter 5.0%+$0.50 ($0/mo), Pro 3.8%+$0.40 ($20/mo), Scale 3.4%+$0.30.",https://feeflowcalculator.com/tools/saas-mor-calculator
-Creator,gumroad,Gumroad,active,0.129,0.3,0.01,0,Platform 10.0% + processing 2.9%,https://feeflowcalculator.com/gumroad-fee-calculator
-Creator,whop,Whop,active,0.059,0.3,0.015,0,Platform 3.0% + processing 2.9%,https://feeflowcalculator.com/whop-fee-calculator
-Creator,patreon,Patreon,active,0.109,0.3,0.025,0,Platform 8.0% + processing 2.9%,https://feeflowcalculator.com/patreon-fee-calculator
-Creator,substack,Substack,active,0.129,0.3,0.005,0,Platform 10.0% + processing 2.9%,https://feeflowcalculator.com/substack-fee-calculator
-Creator,buy_me_a_coffee,Buy Me a Coffee,active,0.079,0.3,0.015,0,Platform 5.0% + processing 2.9%,https://feeflowcalculator.com/buy-me-a-coffee-fee-calculator
-Creator,beehiiv,beehiiv,active,0.029,0.3,0.015,0,Platform 0.0% + processing 2.9%,https://feeflowcalculator.com/beehiiv-fee-calculator
-Creator,fourthwall,Fourthwall,active,0.029,0.3,0.015,0,Platform 0.0% + processing 2.9%,https://feeflowcalculator.com/tools/fourthwall-profit-margin-calculator
-Freelance,upwork,Upwork,active,0.1,0,0.05,0,Seller 10.0% + Buyer 5.0%,https://feeflowcalculator.com/upwork-fee-calculator
-Freelance,fiverr,Fiverr,active,0.2,0,0.055,3,Seller 20.0% + Buyer 5.5%,https://feeflowcalculator.com/fiverr-fee-calculator
-Freelance,freelancer_com,Freelancer.com,active,0.1,5,0.03,0,Seller 10.0% + Buyer 3.0%,https://feeflowcalculator.com/freelancer-fee-calculator
-Contractor/EOR,deel,Deel,active,0.015,29,0.015,599,Contractor $29/mo | EOR $599/mo,https://feeflowcalculator.com/deel-fee-calculator
-Contractor/EOR,remote_com,Remote.com,active,0.012,29,0.012,599,Contractor $29/mo | EOR $599/mo,https://feeflowcalculator.com/remote-com-fee-calculator
+segment,id,name,status,baseRatePct,fixedFeeUsd,addOnOrFxPct,buyerOrMonthlyFeeUsd,note,calculatorUrl,officialSourceUrl,rateType,verificationMethod,lastVerified
+MoR,lemon_squeezy,Lemon Squeezy,closed_to_new_sellers_nov_2026,0.05,0.5,0.015,2.5,Acquired by Stripe in 2024; closed to new sellers in Nov 2026.,https://feeflowcalculator.com/lemon-squeezy-fee-calculator,https://www.lemonsqueezy.com/pricing,published_schedule,official_pricing_page,2026-12-22
+MoR,paddle,Paddle,active,0.05,0.5,0,0,The Complete Merchant of Record & Billing Platform for B2B & B2C SaaS,https://feeflowcalculator.com/paddle-fee-calculator,https://www.paddle.com/pricing,published_schedule,official_pricing_page,2026-12-22
+MoR,fastspring,FastSpring,active,0.089,0,0,5,"Enterprise Global MoR for Desktop Software, Gaming & Global SaaS",https://feeflowcalculator.com/fastspring-fee-calculator,https://fastspring.com/pricing/,published_schedule,official_pricing_page,2026-12-22
+MoR,dodo_payments,Dodo Payments,active,0.04,0.4,0.01,1,Dec 2026 verified schedule: 4.0% + $0.40 base.,https://feeflowcalculator.com/tools/saas-mor-calculator,https://dodopayments.com/pricing,published_schedule,official_pricing_page,2026-12-22
+MoR,polar,Polar.sh,active,0.05,0.5,0.015,0,"Tiered plans: Starter 5.0%+$0.50 ($0/mo), Pro 3.8%+$0.40 ($20/mo), Scale 3.4%+$0.30.",https://feeflowcalculator.com/tools/saas-mor-calculator,https://dodopayments.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Creator,gumroad,Gumroad,active,0.129,0.3,0.01,0,Platform 10.0% + processing 2.9%,https://feeflowcalculator.com/gumroad-fee-calculator,https://gumroad.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Creator,whop,Whop,active,0.059,0.3,0.015,0,Platform 3.0% + processing 2.9%,https://feeflowcalculator.com/whop-fee-calculator,https://whop.com/pricing/,published_schedule,official_pricing_page,2026-12-22
+Creator,patreon,Patreon,active,0.109,0.3,0.025,0,Platform 8.0% + processing 2.9%,https://feeflowcalculator.com/patreon-fee-calculator,https://www.patreon.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Creator,substack,Substack,active,0.129,0.3,0.005,0,Platform 10.0% + processing 2.9%,https://feeflowcalculator.com/substack-fee-calculator,https://substack.com/going-paid,published_schedule,official_pricing_page,2026-12-22
+Creator,buy_me_a_coffee,Buy Me a Coffee,active,0.079,0.3,0.015,0,Platform 5.0% + processing 2.9%,https://feeflowcalculator.com/buy-me-a-coffee-fee-calculator,https://www.buymeacoffee.com/faq,published_schedule,official_pricing_page,2026-12-22
+Creator,beehiiv,beehiiv,active,0.029,0.3,0.015,0,Platform 0.0% + processing 2.9%,https://feeflowcalculator.com/beehiiv-fee-calculator,https://www.beehiiv.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Creator,fourthwall,Fourthwall,active,0.029,0.3,0.015,0,Platform 0.0% + processing 2.9%,https://feeflowcalculator.com/tools/fourthwall-profit-margin-calculator,https://fourthwall.com/pricing,published_schedule,official_pricing_page,2026-12-22
+Freelance,upwork,Upwork,active,0.1,0,0.05,0,Seller 10.0% + Buyer 5.0%,https://feeflowcalculator.com/upwork-fee-calculator,https://www.upwork.com/legal#fees,published_schedule,official_pricing_page,2026-12-22
+Freelance,fiverr,Fiverr,active,0.2,0,0.055,3,Seller 20.0% + Buyer 5.5%,https://feeflowcalculator.com/fiverr-fee-calculator,https://www.fiverr.com/legal-portal/legal-terms/terms-of-service,published_schedule,official_pricing_page,2026-12-22
+Freelance,freelancer_com,Freelancer.com,active,0.1,5,0.03,0,Seller 10.0% + Buyer 3.0%,https://feeflowcalculator.com/freelancer-fee-calculator,https://www.freelancer.com/feesandcharges,published_schedule,official_pricing_page,2026-12-22
+Contractor/EOR,deel,Deel,active,0.015,29,0.015,599,Contractor $29/mo | EOR $599/mo,https://feeflowcalculator.com/deel-fee-calculator,https://www.deel.com/pricing/,published_schedule,official_pricing_page,2026-12-22
+Contractor/EOR,remote_com,Remote.com,active,0.012,29,0.012,599,Contractor $29/mo | EOR $599/mo,https://feeflowcalculator.com/remote-com-fee-calculator,https://remote.com/pricing,published_schedule,official_pricing_page,2026-12-22
