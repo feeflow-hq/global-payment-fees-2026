@@ -77,3 +77,11 @@ print(df[["slug", "bankSpreadPct", "wiseFeePct", "paypalCombinedPct"]].head())
 - **[Credit Card Surcharge Compliance Calculator](https://feeflowcalculator.com/tools/credit-card-surcharge-compliance-calculator)** — 50-state legal caps, Visa 3.0% limits, PSD2 & RBA rules.
 - **[Payment Outage Financial Loss Simulator](https://feeflowcalculator.com/status/stripe-outage-financial-calculator)** — Model revenue burn and abandoned carts per minute of gateway downtime.
 - **[Payout Reconciliation Ledger](https://feeflowcalculator.com/tools/payout-reconciliation-ledger)** — Generate ASC 606 / IFRS double-entry accounting journals and CSV exports.
+
+---
+
+## 5. Developer & Discovery Links
+
+- **Python CLI / Library:** [`feeflow-calc` on PyPI](https://pypi.org/project/feeflow-calc/) (`pip install feeflow-calc`)
+- **Machine-Readable Discovery:** [`llms.txt`](https://feeflowcalculator.com/llms.txt) · [`mcp.json`](https://feeflowcalculator.com/mcp.json)
+- **Privacy Policy (Layer A / B Separation):** [`feeflowcalculator.com/privacy-policy`](https://feeflowcalculator.com/privacy-policy)
