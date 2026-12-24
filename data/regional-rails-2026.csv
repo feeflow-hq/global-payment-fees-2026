@@ -105,18 +105,18 @@ Mollie,Belgium,EUR,Bancontact (Fixed €0.39 · 0.00% Rate),0,0.39,,https://feef
 Mollie,Belgium,EUR,EU Consumer Cards (1.80% + €0.25),0.018,0.25,,https://feeflowcalculator.com/mollie/belgium,https://www.mollie.com/pricing,published_schedule,official_pricing_page,2026-12-22
 Mollie,Germany,EUR,EU Consumer Credit & Debit Cards (1.80% + €0.25),0.018,0.25,,https://feeflowcalculator.com/mollie/germany,https://www.mollie.com/pricing,published_schedule,official_pricing_page,2026-12-22
 Mollie,Germany,EUR,SEPA Direct Debit (Fixed €0.25),0,0.25,,https://feeflowcalculator.com/mollie/germany,https://www.mollie.com/pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,United States,USD,Card Processing,0.0259,0.49,5,https://feeflowcalculator.com/braintree/us,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Canada,CAD,Card Processing,0.0259,0.3,,https://feeflowcalculator.com/braintree/ca,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,United Kingdom,GBP,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/uk,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Germany,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/de,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,France,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/fr,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Spain,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/es,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Italy,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/it,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Netherlands,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/nl,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Ireland,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree/ie,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Australia,AUD,Card Processing,0.0175,0.3,,https://feeflowcalculator.com/braintree/au,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Japan,JPY,Card Processing,0.036,0,,https://feeflowcalculator.com/braintree/jp,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Singapore,SGD,Card Processing,0.034,0.5,,https://feeflowcalculator.com/braintree/sg,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Hong Kong,HKD,Card Processing,0.034,2.35,,https://feeflowcalculator.com/braintree/hk,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,New Zealand,NZD,Card Processing,0.029,0.3,,https://feeflowcalculator.com/braintree/nz,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
-Braintree,Malaysia,MYR,Card Processing,0.03,1,,https://feeflowcalculator.com/braintree/my,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,United States,USD,Card Processing,0.0259,0.49,5,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Canada,CAD,Card Processing,0.0259,0.3,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,United Kingdom,GBP,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Germany,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,France,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Spain,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Italy,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Netherlands,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Ireland,EUR,Card Processing,0.019,0.2,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Australia,AUD,Card Processing,0.0175,0.3,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Japan,JPY,Card Processing,0.036,0,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Singapore,SGD,Card Processing,0.034,0.5,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Hong Kong,HKD,Card Processing,0.034,2.35,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,New Zealand,NZD,Card Processing,0.029,0.3,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22
+Braintree,Malaysia,MYR,Card Processing,0.03,1,,https://feeflowcalculator.com/braintree,https://www.braintreepayments.com/braintree-pricing,published_schedule,official_pricing_page,2026-12-22

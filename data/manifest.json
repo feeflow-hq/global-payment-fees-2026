@@ -2,11 +2,11 @@
   "repository": "https://github.com/feeflow-hq/global-payment-fees-2026",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "version": "v2026.12.2",
+  "version": "v2026.12.4",
   "updatedAt": "2026-12-22",
   "totalDatasets": 11,
   "totalCatalogs": 2,
-  "totalInteractiveCatalogRoutes": 308,
+  "totalInteractiveCatalogRoutes": 526,
   "artifacts": [
     {
       "id": "corridors-fx-107",
@@ -87,8 +87,8 @@
       "rowCount": 49,
       "jsonFile": "data/pos-terminals-2026.json",
       "csvFile": "data/pos-terminals-2026.csv",
-      "jsonSizeBytes": 28627,
-      "csvSizeBytes": 9393,
+      "jsonSizeBytes": 28579,
+      "csvSizeBytes": 9345,
       "jsonCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/pos-terminals-2026.json",
       "csvCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/pos-terminals-2026.csv"
     },
@@ -111,8 +111,8 @@
       "rowCount": 121,
       "jsonFile": "data/regional-rails-2026.json",
       "csvFile": "data/regional-rails-2026.csv",
-      "jsonSizeBytes": 61966,
-      "csvSizeBytes": 24924,
+      "jsonSizeBytes": 61921,
+      "csvSizeBytes": 24879,
       "jsonCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/regional-rails-2026.json",
       "csvCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/data/regional-rails-2026.csv"
     },
@@ -143,12 +143,12 @@
     {
       "id": "all-calculators-index",
       "layer": "site_catalog",
-      "description": "Complete discovery index of FeeFlow root gateway, marketplace, BNPL, POS, and creator calculators.",
-      "rowCount": 191,
+      "description": "Complete discovery index of FeeFlow canonical gateway, marketplace, BNPL, POS, invoicing, and V2-verified calculators.",
+      "rowCount": 409,
       "jsonFile": "catalog/all-calculators-index.json",
       "csvFile": "catalog/all-calculators-index.csv",
-      "jsonSizeBytes": 55446,
-      "csvSizeBytes": 36216,
+      "jsonSizeBytes": 149637,
+      "csvSizeBytes": 83339,
       "jsonCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/catalog/all-calculators-index.json",
       "csvCdnUrl": "https://cdn.jsdelivr.net/gh/feeflow-hq/global-payment-fees-2026@main/catalog/all-calculators-index.csv"
     },

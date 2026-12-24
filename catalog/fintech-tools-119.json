@@ -2,7 +2,7 @@
   "catalog": "fintech-tools-119",
   "license": "CC-BY-4.0",
   "attribution": "https://feeflowcalculator.com",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-22",
   "note": "Includes all standalone interactive tools under /tools/*, /radar/*, and /status/* (excludes index hub and 79B stub).",
   "count": 117,
   "rows": [

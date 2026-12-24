@@ -44,7 +44,7 @@ Toast POS,us,US,United States,USD,0.0249,0.15,0.0299,0.15,69,https://feeflowcalc
 Toast POS,uk,GB,United Kingdom,GBP,0.0145,0.2,0.0199,0.2,50,https://feeflowcalculator.com/toast/uk,https://pos.toasttab.com/pricing,published_schedule,official_pricing_page,2026-12-22
 Toast POS,ca,CA,Canada,CAD,0.0249,0.15,0.0299,0.15,89,https://feeflowcalculator.com/toast/ca,https://pos.toasttab.com/pricing,published_schedule,official_pricing_page,2026-12-22
 Toast POS,ie,IE,Ireland,EUR,0.014,0.15,0.019,0.15,59,https://feeflowcalculator.com/toast/ie,https://pos.toasttab.com/pricing,published_schedule,official_pricing_page,2026-12-22
-Eventbrite,uk,GB,United Kingdom,GBP,0.02,0,0.055,0.49,0,https://feeflowcalculator.com/eventbrite-fee-calculator,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
-Eventbrite,ca,CA,Canada,CAD,0.029,0,0.066,1.79,0,https://feeflowcalculator.com/eventbrite-fee-calculator,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
-Eventbrite,au,AU,Australia,AUD,0.02,0,0.057,1.19,0,https://feeflowcalculator.com/eventbrite-fee-calculator,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
-Eventbrite,eu,EU,European Union (Eurozone),EUR,0.02,0,0.055,0.99,0,https://feeflowcalculator.com/eventbrite-fee-calculator,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
+Eventbrite,uk,GB,United Kingdom,GBP,0.02,0,0.055,0.49,0,https://feeflowcalculator.com/eventbrite/uk,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
+Eventbrite,ca,CA,Canada,CAD,0.029,0,0.066,1.79,0,https://feeflowcalculator.com/eventbrite/ca,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
+Eventbrite,au,AU,Australia,AUD,0.02,0,0.057,1.19,0,https://feeflowcalculator.com/eventbrite/au,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22
+Eventbrite,eu,EU,European Union (Eurozone),EUR,0.02,0,0.055,0.99,0,https://feeflowcalculator.com/eventbrite/eu,https://www.eventbrite.com/organizer/pricing/,published_schedule,official_pricing_page,2026-12-22

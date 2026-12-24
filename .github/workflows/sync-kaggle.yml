@@ -1,0 +1,68 @@
+name: Sync Dataset to Kaggle
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version_message:
+        description: 'Optional Kaggle dataset version note'
+        required: false
+        default: ''
+
+jobs:
+  publish-kaggle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Pre-flight dataset & Kaggle metadata validation
+        run: |
+          node scripts/validate-dataset.mjs
+          node auditor/test-auditor.mjs
+
+      - name: Verify Kaggle credentials are configured
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "::error::Missing KAGGLE_USERNAME or KAGGLE_KEY repository secrets."
+            exit 1
+          fi
+
+      - name: Prepare flat Kaggle bundle (matching existing root CSV layout)
+        run: |
+          rm -rf kaggle-dist
+          mkdir -p kaggle-dist
+          cp kaggle/dataset-metadata.json kaggle-dist/dataset-metadata.json
+          cp data/*.csv catalog/*.csv data/manifest.json AUDIT_LOG.md README.md LICENSE CITATION.cff kaggle-dist/
+          node -e '
+            const fs = require("fs");
+            const meta = JSON.parse(fs.readFileSync("kaggle-dist/dataset-metadata.json", "utf8"));
+            for (const r of meta.resources) {
+              if (!fs.existsSync("kaggle-dist/" + r.path)) {
+                throw new Error("Missing bundled Kaggle file: " + r.path);
+              }
+            }
+            console.log("Verified all " + meta.resources.length + " Kaggle CSV resources in kaggle-dist/");
+          '
+
+      - name: Install Kaggle CLI
+        run: pip install --quiet kaggle
+
+      - name: Push new dataset version to Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          TAG="${{ github.event.release.tag_name || 'v2026.12.4' }}"
+          CUSTOM_MSG="${{ github.event.inputs.version_message }}"
+          MSG="${CUSTOM_MSG:-Release ${TAG}: synced 708/708 verified provenance rows, live-audited 2026 payment fee schedules, and 526-route catalog from GitHub}"
+          kaggle datasets version -p ./kaggle-dist -m "$MSG" --dir-mode skip

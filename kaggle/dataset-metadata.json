@@ -1,0 +1,308 @@
+{
+  "title": "Payment Gateway Fees & Charges Dataset 2026 (FeeFlow)",
+  "id": "mihirrana15/global-payment-marketplace-pos-and-fx-fees-2026",
+  "subtitle": "708 rates, 77+ countries: Stripe, PayPal, MoR, POS, BNPL, FX | FeeFlowCalculator",
+  "description": "## Global Payment & Commerce Fee Benchmark (2026)\n\nA unified, multi-sector open dataset mapping **708 verified, publicly published fee schedules** across **11 structured CSV tables** covering **77+ regions**, plus **2 complete FinTech discovery catalogs (526 interactive calculators & tools)** — maintained by [FeeFlow](https://feeflowcalculator.com).\n\nJSON mirrors, live-source verification scripts, and the MIT-licensed client-side Stripe Statement Auditor core are maintained on GitHub: [feeflow-hq/global-payment-fees-2026](https://github.com/feeflow-hq/global-payment-fees-2026) (Zenodo DOI: `10.5281/zenodo.24860700`).\n\n### Data Integrity & 100% Per-Row Provenance\n- **708/708 Provenance:** Every Tier-A row includes `officialSourceUrl`, `lastVerified` (`YYYY-MM-DD`), `verificationMethod`, and `rateType` (`published_schedule` vs `illustrative_benchmark`).\n- **Primary-Source Audit (`v2026.12.4`):** Includes live-verified Stripe pricing across 13 major markets (including Stripe Canada `0.80%` international card surcharge), synced Square/Gumroad/Mollie schedules, and `100%` canonical calculator deep links. See the full [AUDIT_LOG.md](https://github.com/feeflow-hq/global-payment-fees-2026/blob/main/AUDIT_LOG.md).\n- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/feeflow-hq/global-payment-fees-2026/blob/main/LICENSE) — Attribution to [https://feeflowcalculator.com](https://feeflowcalculator.com).\n\n### Interactive References\n- [Stripe Fee Calculator](https://feeflowcalculator.com/stripe) · [PayPal Fee Calculator](https://feeflowcalculator.com/paypal)\n- [Walmart WFS Calculator](https://feeflowcalculator.com/wfs-fee-calculator) · [Shopee Fee Calculator](https://feeflowcalculator.com/shopee-fee-calculator) · [Trade Me Calculator](https://feeflowcalculator.com/trademe-fee-calculator)\n- [Square Australia POS](https://feeflowcalculator.com/square/au) · [Clip Mexico POS](https://feeflowcalculator.com/clip-pos-fee-calculator) · [Klarna BNPL](https://feeflowcalculator.com/klarna)\n- [FreshBooks Fees](https://feeflowcalculator.com/freshbooks-fee-calculator) · [Wave Payments](https://feeflowcalculator.com/wave) · [Upwork Fees](https://feeflowcalculator.com/upwork-fee-calculator)\n- [Private Stripe CSV Statement Auditor](https://feeflowcalculator.com/tools/stripe-statement-auditor) ([MIT Open-Source Core](https://github.com/feeflow-hq/global-payment-fees-2026/blob/main/auditor/statement-auditor-core.js))",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "business",
+    "tabular",
+    "finance",
+    "economics",
+    "e-commerce services"
+  ],
+  "resources": [
+    {
+      "path": "country-stripe-paypal.csv",
+      "description": "43 direct-supported Stripe & PayPal country markets comparing domestic card, international surcharge, fixed fee, and FX spread rates.",
+      "schema": {
+        "fields": [
+          { "name": "countryId", "type": "string", "description": "Lowercase country route slug (e.g., us, uk, ca, br)." },
+          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 country code (e.g., US, GB, CA, BR)." },
+          { "name": "countryName", "type": "string", "description": "Full English country name." },
+          { "name": "region", "type": "string", "description": "Macro geographic region (North America, Europe, APAC, LATAM, MEA)." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 3-letter local settlement currency code." },
+          { "name": "currencySymbol", "type": "string", "description": "Local currency symbol used in formatting." },
+          { "name": "stripeOfficialStatus", "type": "string", "description": "Official Stripe availability status (direct_supported or invite_only)." },
+          { "name": "notes", "type": "string", "description": "Country-specific tax, local rail, or regulatory context note." },
+          { "name": "stripeDomesticRate", "type": "number", "description": "Stripe domestic standard card percentage fee as a decimal (e.g., 0.029 = 2.9%)." },
+          { "name": "stripeFixedFeeLocal", "type": "number", "description": "Stripe per-transaction fixed fee in local currency units." },
+          { "name": "stripeIntlSurcharge", "type": "number", "description": "Stripe international card surcharge as a decimal (e.g., 0.008 = 0.8%)." },
+          { "name": "stripeFxSpread", "type": "number", "description": "Stripe currency conversion spread as a decimal (e.g., 0.01 = 1.0%)." },
+          { "name": "paypalDomesticRate", "type": "number", "description": "PayPal domestic commercial percentage fee as a decimal." },
+          { "name": "paypalFixedFeeLocal", "type": "number", "description": "PayPal per-transaction fixed fee in local currency units." },
+          { "name": "paypalIntlSurcharge", "type": "number", "description": "PayPal cross-border international surcharge as a decimal." },
+          { "name": "paypalFxSpread", "type": "number", "description": "PayPal currency conversion markup as a decimal." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow interactive calculator URL for this market." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official provider pricing page URL verified for this row." },
+          { "name": "rateType", "type": "string", "description": "Classification of rate source: published_schedule or illustrative_benchmark." },
+          { "name": "verificationMethod", "type": "string", "description": "How this row was verified (e.g., live_http_audit, manual_official_pricing_page)." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 date (YYYY-MM-DD) when the published rate was last verified." }
+        ]
+      }
+    },
+    {
+      "path": "paypal-global-77.csv",
+      "description": "77 global PayPal commercial markets with domestic/international rates, local fixed fees, FX spreads, withdrawal fees, and tax authorities.",
+      "schema": {
+        "fields": [
+          { "name": "countryId", "type": "string", "description": "Lowercase country route slug." },
+          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 country code." },
+          { "name": "countryName", "type": "string", "description": "Full English country name." },
+          { "name": "region", "type": "string", "description": "Macro geographic region." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "currencySymbol", "type": "string", "description": "Local currency symbol." },
+          { "name": "standardRate", "type": "number", "description": "Standard PayPal commercial percentage fee as a decimal." },
+          { "name": "fixedFeeUsd", "type": "number", "description": "Fixed fee equivalent in USD." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Per-transaction fixed fee in local currency units." },
+          { "name": "fxSpread", "type": "number", "description": "PayPal currency conversion spread above base rate as a decimal." },
+          { "name": "hasDomestic", "type": "boolean", "description": "Whether PayPal supports domestic merchant commercial transactions in this country." },
+          { "name": "withdrawalFeeAmount", "type": "number", "description": "Standard bank/card withdrawal fee amount or percentage." },
+          { "name": "withdrawalIsPercentage", "type": "boolean", "description": "True if withdrawalFeeAmount is a percentage; false if flat local currency." },
+          { "name": "taxAuthority", "type": "string", "description": "Relevant local tax/VAT/GST authority or statutory regime." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow PayPal calculator URL for this market." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official PayPal merchant fee schedule URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification (published_schedule)." },
+          { "name": "verificationMethod", "type": "string", "description": "Audit verification method used for this row." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "corridors-fx-107.csv",
+      "description": "107 international FX remittance and B2B wire corridors comparing illustrative bank SWIFT spreads, Wise fees, and PayPal cross-border costs.",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string", "description": "Corridor identifier slug (e.g., usd-to-eur, eur-to-brl)." },
+          { "name": "sourceCurrency", "type": "string", "description": "ISO 4217 sending currency code." },
+          { "name": "sourceCountry", "type": "string", "description": "Sending country or currency zone name." },
+          { "name": "targetCurrency", "type": "string", "description": "ISO 4217 receiving currency code." },
+          { "name": "targetCountry", "type": "string", "description": "Receiving country or currency zone name." },
+          { "name": "exchangeRate", "type": "number", "description": "Reference mid-market exchange rate snapshot (target per 1 source unit)." },
+          { "name": "isZeroDecimal", "type": "boolean", "description": "True if target currency is zero-decimal (e.g., JPY, KRW, VND, CLP)." },
+          { "name": "bankSpreadPct", "type": "number", "description": "Illustrative traditional bank FX markup percentage." },
+          { "name": "wiseFeePct", "type": "number", "description": "Reference Wise transfer fee percentage for this corridor." },
+          { "name": "paypalFeePct", "type": "number", "description": "PayPal cross-border transaction fee percentage." },
+          { "name": "paypalSpreadPct", "type": "number", "description": "PayPal FX conversion spread percentage." },
+          { "name": "paypalCombinedPct", "type": "number", "description": "Combined PayPal cross-border fee plus FX spread percentage." },
+          { "name": "fixedWireFeeSource", "type": "number", "description": "Illustrative outgoing bank SWIFT wire flat fee in source currency." },
+          { "name": "localRail", "type": "string", "description": "Primary domestic receiving payment rail (e.g., SEPA, Pix, IMPS, FPS, ACH)." },
+          { "name": "defaultAmount", "type": "number", "description": "Default representative transfer amount in source currency." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow corridor calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official Wise/PayPal pricing reference URL." },
+          { "name": "rateType", "type": "string", "description": "Tagged illustrative_benchmark because live FX spreads fluctuate continuously." },
+          { "name": "verificationMethod", "type": "string", "description": "Methodology used to compile corridor benchmark." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 benchmark snapshot date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "country-gateway-rankings-109.csv",
+      "description": "109 domestic payment gateway fee schedules across 27 countries comparing local acquirers, fee caps, and settlement timelines.",
+      "schema": {
+        "fields": [
+          { "name": "countryCode", "type": "string", "description": "Lowercase country route slug." },
+          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 country code." },
+          { "name": "countryName", "type": "string", "description": "Full English country name." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "currencySymbol", "type": "string", "description": "Local currency symbol." },
+          { "name": "gatewayName", "type": "string", "description": "Local or global payment gateway brand name." },
+          { "name": "ratePct", "type": "number", "description": "Headline processing percentage rate (e.g., 2.9 = 2.9%)." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Per-transaction fixed fee in local currency." },
+          { "name": "feeCapLocal", "type": "number", "description": "Maximum per-transaction fee cap in local currency, if applicable." },
+          { "name": "settlementNote", "type": "string", "description": "Typical merchant payout settlement window or rail note." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official gateway pricing page URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used for this schedule." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "marketplace-categories-80.csv",
+      "description": "80 seller referral fee schedules across Amazon (30), Walmart (25), and eBay (25) product categories including tiered price thresholds.",
+      "schema": {
+        "fields": [
+          { "name": "marketplace", "type": "string", "description": "Marketplace platform name (Amazon, Walmart, or eBay)." },
+          { "name": "slug", "type": "string", "description": "Category route slug." },
+          { "name": "name", "type": "string", "description": "Official marketplace product category name." },
+          { "name": "referralRatePct", "type": "number", "description": "Base referral or final value fee percentage." },
+          { "name": "tierThresholdUsd", "type": "number", "description": "Price threshold in USD where marginal tiered referral rate changes." },
+          { "name": "rateAboveTierPct", "type": "number", "description": "Marginal fee percentage applied above tierThresholdUsd." },
+          { "name": "fixedFeeUsd", "type": "number", "description": "Minimum referral fee or per-order fixed fee in USD." },
+          { "name": "typicalPriceUsd", "type": "number", "description": "Representative category average selling price in USD." },
+          { "name": "rateSummary", "type": "string", "description": "Human-readable summary of the category fee rule." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow category calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official marketplace seller fee schedule URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used for this category." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "marketplace-platforms-25.csv",
+      "description": "25 global and regional e-commerce marketplace seller fee schedules (Shopee, Lazada, Mercado Libre, Etsy, Trade Me, Chrono24, etc.).",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string", "description": "Platform or country-marketplace slug." },
+          { "name": "name", "type": "string", "description": "Marketplace brand and market name." },
+          { "name": "category", "type": "string", "description": "Marketplace vertical classification." },
+          { "name": "region", "type": "string", "description": "Operating country or region." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "currencySymbol", "type": "string", "description": "Local currency symbol." },
+          { "name": "baseRatePct", "type": "number", "description": "Standard marketplace commission percentage." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Per-order or listing fixed fee in local currency." },
+          { "name": "defaultPriceLocal", "type": "number", "description": "Representative order value in local currency." },
+          { "name": "tagline", "type": "string", "description": "Concise summary of marketplace seller fee structure." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow marketplace calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official marketplace seller pricing URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used for this platform." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "pos-terminals-2026.csv",
+      "description": "49 in-person POS terminal and omnichannel card-present fee schedules (Square, SumUp, Zettle, Clover, Lightspeed, Toast, Eventbrite).",
+      "schema": {
+        "fields": [
+          { "name": "provider", "type": "string", "description": "POS hardware/software provider brand name." },
+          { "name": "countryId", "type": "string", "description": "Lowercase country slug." },
+          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 country code." },
+          { "name": "countryName", "type": "string", "description": "Full English country name." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "inPersonRatePct", "type": "number", "description": "Card-present tap/chip/swipe percentage rate." },
+          { "name": "inPersonFixedLocal", "type": "number", "description": "Card-present fixed fee per transaction in local currency." },
+          { "name": "onlineRatePct", "type": "number", "description": "Online or keyed-in card-not-present percentage rate." },
+          { "name": "onlineFixedLocal", "type": "number", "description": "Online or keyed-in fixed fee in local currency." },
+          { "name": "monthlySoftwareFeeLocal", "type": "number", "description": "Base monthly POS software plan fee in local currency (0 if pay-as-you-go)." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow POS calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official POS provider pricing page URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Audit verification method used." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "bnpl-merchant-fees-2026.csv",
+      "description": "27 Buy Now Pay Later (BNPL) merchant discount rates across Klarna, Afterpay, Affirm, Sezzle, Zip, Tabby, and Tamara.",
+      "schema": {
+        "fields": [
+          { "name": "provider", "type": "string", "description": "BNPL provider brand name." },
+          { "name": "countryId", "type": "string", "description": "Lowercase country slug." },
+          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 country code." },
+          { "name": "countryName", "type": "string", "description": "Full English country name." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "standardRatePct", "type": "number", "description": "Standard Pay-in-4 / Pay-in-3 merchant discount rate percentage." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Per-transaction fixed fee in local currency." },
+          { "name": "altTierRatePct", "type": "number", "description": "Alternative financing tier percentage (e.g., Pay Now or longer-term financing)." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow BNPL calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official BNPL merchant pricing page URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "regional-rails-2026.csv",
+      "description": "121 regional payment processor and local rail fee schedules (Paystack, Mollie, Razorpay, Adyen, Mercado Pago, PayMongo, Midtrans, GoCardless, Braintree, etc.).",
+      "schema": {
+        "fields": [
+          { "name": "provider", "type": "string", "description": "Payment processor or regional gateway name." },
+          { "name": "regionOrCountry", "type": "string", "description": "Operating country, market, or currency zone." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "railOrMethod", "type": "string", "description": "Payment rail or method (e.g., iDEAL, Pix, UPI, SEPA, Local Cards, OXXO, GCash)." },
+          { "name": "ratePct", "type": "number", "description": "Percentage processing fee for this rail." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Fixed fee per transaction in local currency." },
+          { "name": "capLocal", "type": "number", "description": "Maximum per-transaction fee cap in local currency, if any." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official processor pricing schedule URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "accounting-treasury-2026.csv",
+      "description": "53 invoicing, accounting, and business treasury fee schedules (QuickBooks, FreshBooks, Xero, Wave, Wise Business, Payoneer, Revolut, Airwallex).",
+      "schema": {
+        "fields": [
+          { "name": "provider", "type": "string", "description": "Invoicing or business treasury platform name." },
+          { "name": "scope", "type": "string", "description": "Country market or product tier scope." },
+          { "name": "currency", "type": "string", "description": "ISO 4217 local currency code." },
+          { "name": "primaryRatePct", "type": "number", "description": "Primary card or invoice payment percentage fee." },
+          { "name": "fixedFeeLocal", "type": "number", "description": "Per-transaction fixed fee in local currency." },
+          { "name": "fxOrAltPct", "type": "number", "description": "ACH/bank transfer rate or FX conversion percentage." },
+          { "name": "feeNote", "type": "string", "description": "Summary of caps, ACH rules, or plan nuances." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official provider pricing page URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "mor-creator-freelance-contractor-2026.csv",
+      "description": "17 Merchant of Record (MoR), creator commerce, freelance marketplace, and EOR fee schedules (Paddle, Lemon Squeezy, Dodo, Polar, Gumroad, Upwork, Fiverr, etc.).",
+      "schema": {
+        "fields": [
+          { "name": "segment", "type": "string", "description": "Business model segment (MoR, Creator, Freelance, or EOR)." },
+          { "name": "id", "type": "string", "description": "Unique lowercase platform identifier." },
+          { "name": "name", "type": "string", "description": "Platform brand name." },
+          { "name": "status", "type": "string", "description": "Current onboarding availability status (e.g., active, closed_to_new_sellers_nov_2026)." },
+          { "name": "baseRatePct", "type": "number", "description": "Headline platform commission or MoR percentage fee." },
+          { "name": "fixedFeeUsd", "type": "number", "description": "Fixed per-transaction fee in USD." },
+          { "name": "addOnOrFxPct", "type": "number", "description": "Additional international, discover, or FX surcharge percentage." },
+          { "name": "buyerOrMonthlyFeeUsd", "type": "number", "description": "Optional buyer fee or monthly subscription fee in USD." },
+          { "name": "note", "type": "string", "description": "Important tier, status, or payout detail." },
+          { "name": "calculatorUrl", "type": "string", "description": "Canonical FeeFlow calculator URL." },
+          { "name": "officialSourceUrl", "type": "string", "description": "Official platform pricing page URL." },
+          { "name": "rateType", "type": "string", "description": "Rate provenance classification." },
+          { "name": "verificationMethod", "type": "string", "description": "Verification method used." },
+          { "name": "lastVerified", "type": "string", "description": "ISO 8601 verification date (YYYY-MM-DD)." }
+        ]
+      }
+    },
+    {
+      "path": "all-calculators-index.csv",
+      "description": "Discovery catalog indexing 409 canonical FeeFlow interactive payment calculators across verticals, countries, and V2-verified workbenches.",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string", "description": "Canonical route slug on feeflowcalculator.com." },
+          { "name": "name", "type": "string", "description": "Human-readable calculator name." },
+          { "name": "category", "type": "string", "description": "Primary product category." },
+          { "name": "vertical", "type": "string", "description": "Assigned FeeFlow vertical silo (gateways, pos, marketplaces, bnpl, freelance, compare, tools)." },
+          { "name": "country", "type": "string", "description": "Target country code or global scope." },
+          { "name": "tier", "type": "string", "description": "Catalog tier classification (hub, spoke, standalone)." },
+          { "name": "v2Verified", "type": "boolean", "description": "True if upgraded to the FeeFlow V2 interactive workbench with live parity checks." },
+          { "name": "url", "type": "string", "description": "Canonical live HTTPS URL on feeflowcalculator.com." }
+        ]
+      }
+    },
+    {
+      "path": "fintech-tools-119.csv",
+      "description": "Discovery catalog indexing 117 standalone FinTech utility tools (statement auditors, surcharge compliance checkers, margin calculators, outage simulators).",
+      "schema": {
+        "fields": [
+          { "name": "slug", "type": "string", "description": "Canonical tool route slug." },
+          { "name": "name", "type": "string", "description": "Human-readable FinTech tool title." },
+          { "name": "category", "type": "string", "description": "Functional tool category." },
+          { "name": "description", "type": "string", "description": "Concise summary of the tool's calculation or audit purpose." },
+          { "name": "url", "type": "string", "description": "Canonical live HTTPS URL on feeflowcalculator.com." }
+        ]
+      }
+    }
+  ]
+}
